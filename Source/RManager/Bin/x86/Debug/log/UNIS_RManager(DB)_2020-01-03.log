@@ -1,0 +1,4 @@
+2020-01-03 22:14:10 [ERROR ] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:9872
+-> StackTrace :    위치: System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   위치: System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   위치: unis.socket.client.MySocket.Connect(String ip, Int32 port) 파일 d:\Project\UNIS\표준버전\Source\RManager\Source\unis.socket\client\MySocket.cs:줄 48

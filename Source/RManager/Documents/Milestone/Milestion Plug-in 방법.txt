@@ -1,0 +1,6 @@
+XProtect_AccessControl 폴더를 해당 폴더에 복사
+C:\Program Files\Milestone\XProtect Event Server\MIPPlugins\
+
+
+XProtect_AdminPlugin 폴더를 해당 폴더에 복사
+C:\Program Files (x86)\Milestone\MIPPlugins\

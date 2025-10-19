@@ -1,0 +1,37 @@
+; RNativeLib.def : Declares the module parameters for the DLL.
+
+LIBRARY      "RNativeLib"
+DESCRIPTION  'RNativeLib Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
+
+;Initialize Function
+	RNativeAPI_SetCallbackFunc
+
+;Configration	
+	RNativeAPI_SetSystemConfig
+
+;Database Function
+	RNativeAPI_UDBConnect
+	RNativeAPI_UDBDisconnect
+
+;TNA Function
+	RNativeAPI_SetProcResultEnv
+	RNativeAPI_ProcResultOneEmployee
+	RNativeAPI_ProcSummaryOneEmployee
+	RNativeAPI_ProcWorkTimeForModify
+
+;Code Name List
+	RNativeAPI_CreateAllCodeNameList
+	RNativeAPI_RemoveAllCodeNameList
+	RNativeAPI_CreateCodeNameList
+	RNativeAPI_RemoveCodeNameList
+
+;Utilities
+	RNativeAPI_EncrytoString
+	RNativeAPI_DecrytoString
+	RNativeAPI_SeedEncrypt
+	RNativeAPI_SeedDecrypt
+
+;Dialog Function

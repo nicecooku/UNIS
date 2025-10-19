@@ -1,0 +1,193 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\UDBTest.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\UDBTest.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_UDBTEST_DIALOG DIALOGEX 0, 0, 326, 318
+STYLE DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | 
+    WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "UDBTest"
+FONT 9, "굴림"
+BEGIN
+    PUSHBUTTON      "서버접속",IDC_BT_SVRCONNECT,194,8,53,15
+    PUSHBUTTON      "서버해지",IDC_BT_SVRDISCONNECT,259,8,53,15
+    PUSHBUTTON      "DB 연결",IDC_BT_DBCONNECT,262,57,53,15
+    PUSHBUTTON      "DB 해지",IDC_BT_DBDISCONNECT,262,82,53,15
+    PUSHBUTTON      "Record Read",IDC_BT_RECORDREAD,262,106,53,15
+    PUSHBUTTON      "Fetch Read",IDC_BT_FETCHREAD,262,126,53,15
+    PUSHBUTTON      "Record Write",IDC_BT_RECORDWRITE,262,149,53,15
+    PUSHBUTTON      "Fetch Write",IDC_BT_FETCHWRITE,262,168,53,15
+    CONTROL         "IPAddress1",IDC_SERVERIP,"SysIPAddress32",WS_TABSTOP,45,
+                    10,75,12
+    LTEXT           "Server IP",IDC_STATIC,10,12,31,8
+    LTEXT           "PortNum",IDC_STATIC,128,11,34,8
+    EDITTEXT        IDC_ED_SERVERPORT,162,9,23,12,ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,12,90,240,172
+    EDITTEXT        IDC_ED_MESSAGE,45,69,205,12,ES_AUTOHSCROLL
+    LTEXT           "Message",IDC_STATIC,10,71,31,8
+    LTEXT           "aaa",IDC_STATIC,12,51,15,8
+    EDITTEXT        IDC_ED_AAA,29,50,82,12,ES_AUTOHSCROLL
+    LTEXT           "bbb",IDC_STATIC,119,51,15,8
+    EDITTEXT        IDC_ED_BBB,137,50,114,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Record Update",IDC_BT_RECORDUPDATE,262,194,53,15
+    PUSHBUTTON      "Record Delete",IDC_BT_RECORDDELETE,262,218,53,15
+    PUSHBUTTON      "Execute",IDC_BT_EXECUTE,262,244,53,15
+    PUSHBUTTON      "Get Source",IDC_BT_GETSOURCE,14,275,53,15
+    PUSHBUTTON      "Set Entry",IDC_BT_SETENTRY,72,275,53,15
+    PUSHBUTTON      "Loop Start",IDC_BT_LOOP_START,131,275,53,15
+    PUSHBUTTON      "Test",IDC_BT_TEST,263,273,53,15
+    PUSHBUTTON      "Loop Stop",IDC_BT_LOOP_STOP,191,275,53,15
+    LTEXT           "DNS Name",IDC_STATIC,11,29,39,12,SS_CENTERIMAGE
+    LTEXT           "ID",IDC_STATIC,104,29,9,12,SS_CENTERIMAGE
+    LTEXT           "PWD",IDC_STATIC,175,29,14,12,SS_CENTERIMAGE
+    EDITTEXT        IDC_ED_DNS,52,29,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_ID,114,29,55,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PWD,195,29,55,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "서버접속2",IDC_BT_SVRCONNECT2,13,297,53,15
+    PUSHBUTTON      "서버해지2",IDC_BT_SVRDISCONNECT2,72,297,53,15
+    PUSHBUTTON      "DB 연결2",IDC_BT_DBCONNECT2,131,297,53,15
+    PUSHBUTTON      "DB 해지2",IDC_BT_DBDISCONNECT2,189,297,53,15
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204B0"
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "UDBTest MFC 응용 프로그램\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "UDBTest\0"
+            VALUE "LegalCopyright", "Copyright (C) 2007\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "UDBTest.EXE\0"
+            VALUE "ProductName", "UDBTest 응용 프로그램\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+#endif    // !_MAC
+
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\UDBTest.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

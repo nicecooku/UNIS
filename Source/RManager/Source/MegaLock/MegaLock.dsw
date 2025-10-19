@@ -1,0 +1,37 @@
+Microsoft Developer Studio Workspace File, Format Version 6.00
+# WARNING: DO NOT EDIT OR DELETE THIS WORKSPACE FILE!
+
+###############################################################################
+
+Project: "MegaLock"=.\MegaLock.dsp - Package Owner=<4>
+
+
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "MegaLockTest"=.\MegaLockTest\MegaLockTest.dsp - Package Owner=<4>
+
+
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MegaLock
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Global:
+
+
+Package=<3>
+{{{
+}}}
+
+###############################################################################
+

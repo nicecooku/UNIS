@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{82DE155D-101F-4EF4-BF1B-EB2DB6170BF9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>XProtect_AdminPlugin</RootNamespace>
+    <AssemblyName>XProtect_AdminPlugin</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>..\..\bin\Milestone\AdminPlugin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>..\..\bin\Milestone\AdminPlugin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VideoOS.Platform, Version=1.0.0.0, Culture=neutral, PublicKeyToken=bc60fba4a7969f89, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Milestone\MIPSDK\Bin\VideoOS.Platform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\XProtect_AdminPluginAddUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginAddUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginAddUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginHelpPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginHelpPage.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginHelpPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginItemManager.cs" />
+    <Compile Include="Admin\XProtect_AdminPluginUserControl_InUnis.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginUserControl_InUnis.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginUserControl_InUnis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\XProtect_AdminPluginUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Background\XProtect_AdminPluginBackgroundPlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginOptionsDialogPlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginOptionsDialogUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginOptionsDialogUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginOptionsDialogUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginSidePanelPlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginSidePanelUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginSidePanelUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginSidePanelUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginViewItemPlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginViewItemUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginViewItemUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginViewItemUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginPropertiesUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginPropertiesUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginPropertiesUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginViewItemManager.cs" />
+    <Compile Include="Client\XProtect_AdminPluginWorkSpacePlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginWorkSpaceViewItemManager.cs" />
+    <Compile Include="Client\XProtect_AdminPluginWorkSpaceViewItemPlugin.cs" />
+    <Compile Include="Client\XProtect_AdminPluginWorkSpaceViewItemUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Client\XProtect_AdminPluginWorkSpaceViewItemUserControl.Designer.cs">
+      <DependentUpon>XProtect_AdminPluginWorkSpaceViewItemUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="XProtect_AdminPluginDefinition.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\XProtect_AdminPluginAddUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginAddUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\XProtect_AdminPluginUserControl_InUnis.resx">
+      <DependentUpon>XProtect_AdminPluginUserControl_InUnis.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Client\XProtect_AdminPluginViewItemUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginViewItemUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Client\XProtect_AdminPluginPropertiesUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginPropertiesUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Client\XProtect_AdminPluginWorkSpaceViewItemUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginWorkSpaceViewItemUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\Server.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\XProtect_AdminPluginHelpPage.resx">
+      <DependentUpon>XProtect_AdminPluginHelpPage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\XProtect_AdminPluginUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Client\XProtect_AdminPluginOptionsDialogUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginOptionsDialogUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Client\XProtect_AdminPluginSidePanelUserControl.resx">
+      <DependentUpon>XProtect_AdminPluginSidePanelUserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\XProtect_AdminPlugin.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="plugin.def">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\virdi.png" />
+    <EmbeddedResource Include="Resources\XProtect_AdminPluginWorkSpace.bmp" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2008 sp1 (http://www.altova.com) by a (ECO Inc.) -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:documentation>RManager Start Configudation</xs:documentation>
+  </xs:annotation>
+  <xs:element name="RManager">
+    <xs:annotation>
+      <xs:documentation>RManager configuration</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence minOccurs="0">
+        <xs:element name="General" type="GeneralConfig"/>
+        <xs:element name="Connection" type="ConnectionConfig"/>
+        <xs:element name="PicturePopup" type="PicturePopupConfig"/>
+        <xs:element name="AlarmPopup" type="AlarmPopupConfig"/>
+        <xs:element name="CardSerialFormat" type="CardSerialFormatConfig"/>
+        <xs:element name="WorkLastProc" type="WorkLastProcConfig"/>
+        <xs:element name="AutoUpdate" type="AutoUpdateConfig"/>
+        <xs:element name="Other" type="OtherConfig"/>        
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="GeneralConfig">
+    <xs:sequence>
+      <xs:element name="Language" type="xs:int">
+        <xs:annotation>
+          <xs:documentation>0:Default, 1:English, 2:Korean, 3:Japanese</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="FontName" type="xs:string"/>
+      <xs:element name="FontSize" type="xs:float"/>
+      <xs:element name="FontColor" type="xs:string"/>
+      <xs:element name="FontBold" type="xs:boolean"/>
+      <xs:element name="DoorRemoteCtrol" type="xs:int"/>
+      <xs:element name="MonitorLstMaxCnt" type="xs:int"/>
+      <xs:element name="SearchLstMaxCnt" type="xs:int"/>
+      <xs:element name="ClientMonitor" type="xs:boolean"/>
+      <xs:element name="TerminalMonitor" type="xs:boolean"/>
+      <xs:element name="SystemSyncMonitor" type="xs:boolean"/>
+      <xs:element name="MapDisplayName" type="xs:boolean"/>
+      <xs:element name="InitMonitorLstViewCnt" type="xs:int"/>
+      <xs:element name="Encoding" type="xs:string"/>
+      <xs:element name="AutoUpdate" type="xs:int">
+      <xs:element name="CaptureQulity" type="xs:int"/>
+      <xs:element name="FaceRegTerminal" type="xs:int"/>
+      <xs:element name="FPRegTerminal" type="xs:int"/>
+      <xs:element name="AuthFailListColor" type="xs:string"/>
+      <xs:element name="NoAuthUserListColor" type="xs:string"/>
+        <xs:annotation>
+          <xs:documentation>0:Used, 1:Not used</xs:documentation>
+        </xs:annotation>
+      <xs:element name="MainLogoPath" type="xs:string"/>
+      <xs:element name="LogLevel" type="xs:string"/>
+      <xs:element name="MenuCollapsed" type="xs:boolean"/>        
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ConnectionConfig">
+    <xs:annotation>
+      <xs:documentation>Server configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="UDBServerIP" type="xs:string"/>
+      <xs:element name="UDBServerPort" type="xs:int"/>
+      <xs:element name="UNIS_ServerIP" type="xs:string"/>
+      <xs:element name="UNIS_ServerPort" type="xs:int"/>
+      <xs:element name="ServiceManagerPort" type="xs:int"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="PicturePopupConfig">
+    <xs:annotation>
+      <xs:documentation>Picture popup configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="MaxPopup" type="xs:int"/>
+      <xs:element name="CloseTime" type="xs:int"/>
+      <xs:element name="PopupSize" type="xs:int"/>
+      <xs:element name="TerminalList" type="xs:string"/>
+      <xs:element name="RegPictureMain" type="xs:boolean"/>
+      <xs:element name="TopMost" type="xs:boolean"/>
+      <xs:element name="AutoPostion" type="xs:boolean"/>
+      <xs:element name="PosX" type="xs:int"/>
+      <xs:element name="PosY" type="xs:int"/>
+      <xs:element name="OnlySuccess" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="AlarmPopupConfig">
+    <xs:annotation>
+      <xs:documentation>Alarm Option</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="PopupMax" type="xs:int"/>
+      <xs:element name="PopupSize" type="xs:int"/>
+      <xs:element name="PopupTime" type="xs:int"/>
+      <xs:element name="SoundType" type="xs:int"/>
+      <xs:element name="SoundFile" type="xs:string"/>
+      <xs:element name="Disconnect" type="xs:boolean"/>
+      <xs:element name="MatchingFail" type="xs:boolean"/>
+      <xs:element name="CoverOpen" type="xs:boolean"/>
+      <xs:element name="DoorPick" type="xs:boolean"/>
+      <xs:element name="NotClose" type="xs:boolean"/>
+      <xs:element name="LockError" type="xs:boolean"/>
+      <xs:element name="Blacklist" type="xs:boolean"/>
+      <xs:element name="DuressFinger" type="xs:boolean"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CardSerialFormatConfig">
+    <xs:annotation>
+      <xs:documentation>Card serial format configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="TotalSerialByteNum" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_0" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_1" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_2" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_3" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_4" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_5" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_6" type="xs:unsignedByte"/>
+      <xs:element name="ByteIndex_7" type="xs:unsignedByte"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="WorkLastProcConfig">
+    <xs:annotation>
+      <xs:documentation>Work result configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="LastProcResultDate" type="xs:string"/>
+      <xs:element name="LastProcSummDate" type="xs:string"/>
+      <xs:element name="LastProcSummWeek" type="xs:string"/>
+      <xs:element name="LastTransDate" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="AutoUpdateConfig">
+    <xs:annotation>
+      <xs:documentation>Auto Update</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="UpdateAddress" type="xs:string"/>
+      <xs:element name="UpdateList" type="xs:string"/>
+      <xs:element name="AfterExeFile" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="OtherConfig">
+    <xs:annotation>
+      <xs:documentation>Other Config Paxton,Avigilon,Etc</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>     
+      <xs:element name="Paxton" type="PaxtonConfig"/>
+      <xs:element name="Avigilon" type="AvigilonConfig"/>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="PaxtonConfig">
+    <xs:annotation>
+      <xs:documentation>Paxton configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Used" type="xs:boolean"/>
+      <xs:element name="IPAddress" type="xs:string"/>
+      <xs:element name="Port" type="xs:int"/>
+      <xs:element name="UserId" type="xs:string"/>
+      <xs:element name="UserPw" type="xs:string"/>      
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="AvigilonConfig">
+    <xs:annotation>
+      <xs:documentation>Avigilon configuration</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Used" type="xs:boolean"/>
+      <xs:element name="Address" type="xs:string"/>
+      <xs:element name="Port" type="xs:int"/>
+      <xs:element name="UserId" type="xs:string"/>
+      <xs:element name="UserPw" type="xs:string"/>
+      <xs:element name="CertificateFile" type="xs:string"/>
+      <xs:element name="CertificateFile_PFX" type="xs:string"/>
+      <xs:element name="CertificateFilePwd" type="xs:string"/>      
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

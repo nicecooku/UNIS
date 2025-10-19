@@ -1,0 +1,2606 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\AceAccess.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#include ""l.kor\\afxprint.rc""        // printing/print preview resources\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS PRELOAD MOVEABLE PURE 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WAVE
+//
+
+IDR_WAV_CARD1           WAVE    DISCARDABLE     "res\\CARD_1.wav"
+IDR_WAV_CARD2           WAVE    DISCARDABLE     "res\\CARD_2.wav"
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_GUI_MDIICONS        BITMAP  MOVEABLE PURE   "res\\guimdiicons.bmp"
+IDB_GUI_DOCKBAROFFICE   BITMAP  MOVEABLE PURE   "res\\guidockoffice.bmp"
+IDB_GUI_DOCKBAR         BITMAP  MOVEABLE PURE   "res\\guidockbar.bmp"
+IDB_MENU_01             BITMAP  DISCARDABLE     "res\\01_Menu.bmp"
+IDB_INIT_VISUAL         BITMAP  DISCARDABLE     "res\\init_visual.bmp"
+IDB_MENU_02             BITMAP  DISCARDABLE     "res\\02_Menu.bmp"
+IDB_MENU_03             BITMAP  DISCARDABLE     "res\\03_Menu.bmp"
+IDB_MENU_04             BITMAP  DISCARDABLE     "res\\04_Menu.bmp"
+IDB_SCANNER             BITMAP  DISCARDABLE     "res\\scanner.bmp"
+IDB_MENU_05             BITMAP  DISCARDABLE     "res\\05_menu.bmp"
+IDB_MAPITEM_ACCESS      BITMAP  DISCARDABLE     "res\\item_access.bmp"
+IDB_MAPITEM_MEAL        BITMAP  DISCARDABLE     "res\\item_meal.bmp"
+IDB_MAPITEM_SCHOOL      BITMAP  DISCARDABLE     "res\\item_school.bmp"
+IDB_MAPITEM_DRAWING     BITMAP  DISCARDABLE     "res\\item_drawing.bmp"
+IDB_MENU_06             BITMAP  DISCARDABLE     "res\\06_menu.bmp"
+IDB_MAPITEM_WORK        BITMAP  DISCARDABLE     "res\\Item_work.bmp"
+IDB_MAPICON_ERROR       BITMAP  DISCARDABLE     "res\\sign_error.bmp"
+IDB_MAPICON_WORN        BITMAP  DISCARDABLE     "res\\sign_worn.bmp"
+IDB_MAPSIGN_CHECK       BITMAP  DISCARDABLE     "res\\sign_check.bmp"
+IDB_MAPICON_NORMAL      BITMAP  DISCARDABLE     "res\\sign_normal.bmp"
+IDB_MAPSIGN_DISCONN     BITMAP  DISCARDABLE     "res\\sign_disconn.bmp"
+IDB_MAPSIGN_FIRE        BITMAP  DISCARDABLE     "res\\sign_fire.bmp"
+IDB_MAPSIGN_COVER       BITMAP  DISCARDABLE     "res\\sign_cover.bmp"
+IDB_MAPSIGN_DOOR        BITMAP  DISCARDABLE     "res\\sign_door.bmp"
+IDB_MAPSIGN_LOCK        BITMAP  DISCARDABLE     "res\\sign_lock.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\AceAccess.ico"
+IDI_TNL_OPEN            ICON    DISCARDABLE     "res\\icon_open.ico"
+IDI_TNL_LOCK            ICON    DISCARDABLE     "res\\icon_lock.ico"
+IDI_TNL_DISCONNECT      ICON    DISCARDABLE     "res\\icon_dis.ico"
+IDI_TNL_CONNECT         ICON    DISCARDABLE     "res\\icon_con.ico"
+IDI_TNL_CLOSE           ICON    DISCARDABLE     "res\\icon_close.ico"
+IDI_LOGON               ICON    DISCARDABLE     "res\\icon_logon.ico"
+IDI_TNL_CAMERA          ICON    DISCARDABLE     "res\\idr_came.ico"
+IDI_TNL_NOCAMERA        ICON    DISCARDABLE     "res\\tnl_noca.ico"
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,1,3,6
+ PRODUCTVERSION 1,1,3,6
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000004b0"
+        BEGIN
+            VALUE "Comments", "\0"
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "Remote Manager\0"
+            VALUE "FileVersion", "1, 1, 3, 6\0"
+            VALUE "InternalName", "Remote Manager\0"
+            VALUE "LegalCopyright", "Copyright (C) 2009\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "UNIS_Access.EXE\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "UNIS Remote Manager\0"
+            VALUE "ProductVersion", "1, 1, 3, 6\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_EVENT_PICTURE, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 112
+        TOPMARGIN, 5
+        BOTTOMMARGIN, 246
+    END
+
+    IDD_TERMINAL_USER_MGR, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 285
+    END
+
+    IDD_REG_POST, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 217
+    END
+
+    IDD_REG_HOLIDAY, DIALOG
+    BEGIN
+        RIGHTMARGIN, 338
+    END
+
+    IDD_MASTER_MODIFY, DIALOG
+    BEGIN
+        RIGHTMARGIN, 177
+    END
+
+    IDD_LOGON, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 122
+    END
+
+    IDD_INFO_VISITOR, DIALOG
+    BEGIN
+        RIGHTMARGIN, 426
+        BOTTOMMARGIN, 357
+    END
+
+    IDD_SET_TERMINAL_CFG3, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 500
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+
+    IDD_SET_TERMINAL, DIALOG
+    BEGIN
+        RIGHTMARGIN, 514
+        BOTTOMMARGIN, 285
+    END
+
+    IDD_AC_ACCESSTIME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 340
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 239
+    END
+
+    IDD_AC_ACCESSGROUP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 383
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 292
+    END
+
+    IDD_AC_ACCESSAREA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 292
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 292
+    END
+
+    IDD_CREATE_FPCARD, DIALOG
+    BEGIN
+        RIGHTMARGIN, 212
+        BOTTOMMARGIN, 310
+    END
+
+    IDD_LOG_ADMINLOGON, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 384
+    END
+
+    IDD_SYNC_TERMINAL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 315
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+
+    IDD_LOG_SEARCH, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 500
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 422
+    END
+
+    IDD_REG_COMPANY_INFO, DIALOG
+    BEGIN
+        RIGHTMARGIN, 222
+        BOTTOMMARGIN, 261
+    END
+
+    IDD_EVENT_ALARM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 178
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 61
+    END
+
+    IDD_AC_TIMEZONE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 368
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_FIND_ITEM, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 103
+        TOPMARGIN, 5
+        BOTTOMMARGIN, 19
+    END
+
+    IDD_EVENT_PEOPLE_COUNT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 152
+    END
+
+    IDD_PEOPLE_COUNT_TAB2, DIALOG
+    BEGIN
+        RIGHTMARGIN, 273
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_VIEW_VISITOR DIALOG DISCARDABLE  0, 0, 243, 239
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,5,40,224,189
+    LTEXT           "#방문객 등록 정보",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,153,25,70,15
+    EDITTEXT        IDC_EDIT_FIND_USER,5,27,124,12,ES_AUTOHSCROLL
+END
+
+IDD_VIEW_TERMINAL DIALOG DISCARDABLE  0, 0, 247, 187
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,5,40,229,141
+    LTEXT           "#단말기 등록 정보",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,161,25,70,15
+    EDITTEXT        IDC_EDIT_FIND_USER,5,27,124,12,ES_AUTOHSCROLL
+END
+
+IDD_VIEW_MONITOR DIALOG DISCARDABLE  0, 0, 257, 219
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "#인증 기록 리스트",IDC_ST_RESULT,98,30,65,8
+    CONTROL         "List1",IDC_LC_RESULT,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,100,40,147,164
+    LTEXT           "#실시간 모니터링",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,177,25,70,15
+    CONTROL         "List1",IDC_LC_TERMINAL,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,5,134,82,66
+    CONTROL         "List1",IDC_LC_CLIENT,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,5,40,81,69
+    LTEXT           "#단말기 상태",IDC_ST_TERMINAL,7,123,65,8
+    LTEXT           "#클라이언트 상태",IDC_ST_CLIENT,5,31,65,8
+END
+
+IDD_VIEW_EMPLOYE DIALOG DISCARDABLE  0, 0, 235, 260
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,5,40,218,197
+    EDITTEXT        IDC_EDIT_FIND_USER,5,27,124,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "#항목초기화",IDC_BT_RESET_COLUMN,153,25,70,15
+    LTEXT           "#사원 등록 정보",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+END
+
+IDD_EVENT_PICTURE DIALOG DISCARDABLE  0, 0, 119, 254
+STYLE WS_CHILD | WS_BORDER
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#확인",IDOK,9,230,95,15
+    PUSHBUTTON      "Cancel",IDCANCEL,9,229,95,17,NOT WS_VISIBLE
+    CONTROL         "",IDC_USER_PICTURE,"Static",SS_BLACKFRAME,10,9,95,132
+    CONTROL         "",IDC_USER_REGPICTURE,"Static",SS_BLACKFRAME,83,152,17,
+                    25
+END
+
+IDD_TERMINAL_USER_MGR DIALOGEX 0, 0, 477, 297
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "#단말기 사용자 관리"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_CB_GATE,68,11,148,162,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "List1",IDC_LC_USER,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,17,55,377,200
+    PUSHBUTTON      "#삭제",IDC_BT_SELDELETE,409,67,60,18
+    PUSHBUTTON      "#새로고침",IDC_BT_VIEW,409,44,60,18
+    PUSHBUTTON      "#가져오기",IDC_BT_UPLOAD,409,90,60,18
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,409,113,60,18
+    LTEXT           "#단말기",IDC_ST_TERMINAL,9,14,53,10
+    EDITTEXT        IDC_ED_MESSAGE,0,281,403,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+    GROUPBOX        "#사원 등록 정보",IDC_FR_USER,10,41,392,227,BS_CENTER
+    EDITTEXT        IDC_ED_COUNT,406,281,69,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+END
+
+IDD_SET_WIEGAND DIALOG DISCARDABLE  0, 0, 294, 254
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#??? ?? ??"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "#??(&S)",IDC_BT_SET,"Button",BS_OWNERDRAW | WS_TABSTOP,
+                    73,226,59,19
+    CONTROL         "#??(&C)",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | 
+                    WS_TABSTOP,145,226,59,19
+END
+
+IDD_SET_SERVER DIALOG DISCARDABLE  0, 0, 393, 301
+STYLE DS_CENTER | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "#사원번호는 사용자 ID를 그대로 사용함 (자동생성)",
+                    IDC_CH_UNIQUETYPE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    16,24,194,10
+    CONTROL         "#단말기 인증기록 단말 연결시 자동으로 받기",
+                    IDC_CH_AUTOUP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,
+                    56,209,10
+    CONTROL         "#??? ?? ??? ???? ?? ???",IDC_CH_AUTODOWN,"Button",
+                    BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,16,213,169,
+                    10
+    CONTROL         "#?? ???",IDC_RB_DOWNTYPE0,"Button",BS_AUTORADIOBUTTON | 
+                    NOT WS_VISIBLE | WS_GROUP,30,239,60,10
+    CONTROL         "#????? ???",IDC_RB_DOWNTYPE1,"Button",
+                    BS_AUTORADIOBUTTON | NOT WS_VISIBLE,29,225,79,10
+    CONTROL         "DateTimePicker1",IDC_DT_DOWNTIME,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | NOT WS_VISIBLE | WS_GROUP | 
+                    WS_TABSTOP | 0x8,128,224,41,12
+    CONTROL         "#인증 성공 기록만 저장",IDC_CH_SAVEMODE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,16,72,212,10
+    COMBOBOX        IDC_CB_REG_FPNUM,184,87,28,136,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDC_ED_TIDCIPHER,183,104,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_UIDCIPHER,183,120,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_UNIQUECIPHER,183,137,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_MINVISITID,127,250,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER | NOT WS_VISIBLE | WS_GROUP
+    EDITTEXT        IDC_ED_MAXVISITID,181,250,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER | NOT WS_VISIBLE
+    EDITTEXT        IDC_ED_TSOCKPORT,320,32,43,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_POLLTIME,320,47,43,12,ES_CENTER | ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "#적용(&M)",IDC_BT_MODIFY,323,281,62,16
+    PUSHBUTTON      "#??(&C)",IDC_BT_CANCEL,319,153,62,15,NOT WS_VISIBLE
+    LTEXT           "#*최대 지문 등록 갯수",IDC_ST_FPCOUNT,16,88,165,10
+    GROUPBOX        "#기본 옵션",IDC_FR_SERVER_OPTION,9,11,222,266
+    LTEXT           "#방문객 ID 범위",IDC_ST_VISITID,15,252,87,9,NOT 
+                    WS_VISIBLE
+    LTEXT           "-",IDC_STATIC,171,252,8,9,NOT WS_VISIBLE
+    LTEXT           "#*단말기 ID 자릿수(1..8)",IDC_ST_TIDLENGTH,16,104,142,
+                    10
+    LTEXT           "#*사용자 ID 자릿수(1..8)",IDC_ST_USERIDLENGTH,16,120,
+                    142,10
+    LTEXT           "#고유번호 자릿수(1..20)",IDC_ST_UNIQUE,16,136,142,10
+    GROUPBOX        "#단말기 연결 설정",IDC_FR_TREMINAL,242,11,143,266,
+                    WS_GROUP
+    LTEXT           "#접속 포트:",IDC_ST_TEMINALPORT,250,34,64,9
+    LTEXT           "#연결상태 체크 간격:",IDC_ST_POLLINGTIME,250,49,64,29
+    LTEXT           "sec",IDC_ST_SECOND,367,49,14,9
+    LTEXT           "ea",IDC_ST_COUNT,214,89,8,10
+    CONTROL         "#유사지문 등록 허용함",IDC_CH_REGSAMEFP,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,16,40,194,10
+    EDITTEXT        IDC_ED_PICTURE_PATH,16,167,191,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_BT_FIND,212,166,14,15
+    LTEXT           "#사진 로그 저장 경로",IDC_ST_PICTURE_PATH,16,152,112,9
+END
+
+IDD_SET_LOCAL DIALOG DISCARDABLE  0, 0, 395, 301
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "IPAddress1",IDC_IP_UDBSERVERIP,"SysIPAddress32",
+                    WS_TABSTOP,105,25,78,12
+    EDITTEXT        IDC_ED_UDBSERVERPORT,105,42,78,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    CONTROL         "IPAddress1",IDC_IP_ACESERVERIP,"SysIPAddress32",
+                    WS_TABSTOP,297,25,78,12
+    EDITTEXT        IDC_ED_ACESERVERPORT,297,42,78,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    CONTROL         "#트레이아이콘 열때 다시 로그온 함",IDC_CH_TRAYLOGON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,87,159,10
+    EDITTEXT        IDC_ED_MAXLISTNUM,148,102,31,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_MAXSEARCHNUM,148,120,31,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "#전체 도면 리스트 보기",IDC_CH_MAPDRAWINGLIST,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,12,159,174,10
+    CONTROL         "#원격 관리자 접속 감시 함",IDC_CH_MONITOR_CLIENT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,12,174,174,10
+    CONTROL         "#단말기 접속 감시 함",IDC_CH_MONITOR_TERMINAL,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,12,188,174,10
+    LTEXT           "#실시간 감시창 크기(50~500)",IDC_ST_MONITOR_WIDTH,12,
+                    204,118,8
+    EDITTEXT        IDC_ED_MONITORWIDTH,137,201,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_PRINTFONTNAME,96,241,54,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PRINTFONTSIZE,96,258,54,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    PUSHBUTTON      "...",IDC_BT_PRINTFONT,159,241,21,14
+    EDITTEXT        IDC_ED_MAXPOPUP,319,83,43,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_CLOSETIME,319,100,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_POPUPSIZE,319,116,43,12,ES_CENTER | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,212,147,164,117
+    DEFPUSHBUTTON   "#적용(&A)",IDC_BT_MODIFY,324,280,62,17
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,42,286,54,15,NOT WS_VISIBLE
+    LTEXT           "#화면표시 최대 갯수 (0..6)",IDC_ST_POPUPMAX,211,85,103,
+                    10
+    LTEXT           "#자동 사라짐 시간 (0..100)",IDC_ST_POPUPTIME,211,102,
+                    103,10
+    LTEXT           "sec",IDC_ST_SECOND,366,103,14,9
+    GROUPBOX        "#팝업(사진/알람)",IDC_FR_POPUP,203,68,183,209
+    LTEXT           "#적용 단말기",IDC_ST_POPUPTERMINAL,211,135,97,10
+    LTEXT           "#윈도우 크기 (0..2)",IDC_ST_POPUPSIZE,211,118,97,10
+    GROUPBOX        "#데이터베이스 서버",IDC_FR_DATABASE_CONNECT,9,11,191,51,
+                    WS_GROUP
+    LTEXT           "#접속 포트",IDC_ST_ACESERVERPORT,214,42,81,10
+    LTEXT           "#IP 주소",IDC_ST_ACESERVERIP,214,25,81,10
+    LTEXT           "#IP 주소",IDC_ST_UDBSERVERIP,12,25,81,10
+    LTEXT           "#접속 포트",IDC_ST_UDBSERVERPORT,12,42,81,10
+    GROUPBOX        "#프린팅 폰트",IDC_FR_FONT,8,229,191,48
+    LTEXT           "#폰트명",IDC_ST_FONTNAME,12,243,77,10
+    GROUPBOX        "#인증 서버",IDC_FR_SERVER_CONNECT,202,11,183,51,
+                    WS_GROUP
+    LTEXT           "#모니터링 리스트 최대 갯수",IDC_ST_MONITERMAX,12,104,
+                    134,8
+    LTEXT           "#조회 리스트 출력 최대 갯수",IDC_ST_LISTMAX,12,121,134,
+                    8
+    LTEXT           "ea",IDC_ST_COUNT1,184,103,10,9
+    LTEXT           "ea",IDC_ST_COUNT2,184,122,10,9
+    GROUPBOX        "#제한",IDC_FR_LOCAL_OPTION,7,68,191,68,WS_GROUP
+    LTEXT           "#폰트 크기",IDC_ST_FONTSIZE,12,260,77,10
+    GROUPBOX        "#실시간 감시 항목",IDC_FR_MONITOR,7,145,191,76,WS_GROUP
+END
+
+IDD_SET_ADMIN DIALOG DISCARDABLE  0, 0, 290, 240
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#관리 단말기 지정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_ABLE,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,11,65,117,144
+    PUSHBUTTON      ">",IDC_BT_LISTADD1,132,93,24,16
+    PUSHBUTTON      "<",IDC_BT_LISTDEL1,132,110,24,16
+    PUSHBUTTON      ">>",IDC_BT_LISTADD2,132,134,24,16
+    PUSHBUTTON      "<<",IDC_BT_LISTDEL2,132,151,24,16
+    CONTROL         "List2",IDC_LC_SELECT,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,160,65,117,144
+    DEFPUSHBUTTON   "#적용(&S)",IDC_BT_SET,161,219,59,15
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,224,219,59,15
+    CTEXT           "#관리 가능한 단말기",IDC_ST_POSSIBLETID,11,53,117,11
+    CTEXT           "#관리 대상 단말기",IDC_ST_SELECTIONTID,160,53,117,11
+    GROUPBOX        "#관리 단말기 지정",IDC_FR_SETTING,6,43,277,172,
+                    BS_CENTER
+    COMBOBOX        IDC_CB_ADMIN,74,15,171,162,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#관리자",IDC_ST_ADMIN,25,17,47,8
+END
+
+IDD_REG_STAFF DIALOG DISCARDABLE  0, 0, 211, 227
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#추가",IDC_BT_REGIST,148,75,50,17
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,148,98,50,17
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,148,123,50,17
+    CONTROL         "#? ?",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,148,196,50,17
+    EDITTEXT        IDC_ED_CODE,71,24,88,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,71,43,88,12,ES_AUTOHSCROLL
+    LTEXT           "#이름",IDC_ST_NAME,34,45,33,8
+    LTEXT           "#코드",IDC_ST_CODE,34,26,33,8
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,9,74,129,137
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,9,9,189,54,BS_CENTER
+    RTEXT           "*",IDC_STATIC,22,26,8,8
+END
+
+IDD_REG_POST DIALOG DISCARDABLE  0, 0, 211, 227
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#추가",IDC_BT_REGIST,148,75,50,17
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,148,98,50,17
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,148,123,50,17
+    CONTROL         "#? ?",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,148,196,50,17
+    EDITTEXT        IDC_ED_CODE,71,24,88,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,71,43,88,12,ES_AUTOHSCROLL
+    LTEXT           "#이름",IDC_ST_NAME,34,45,33,8
+    LTEXT           "#코드",IDC_ST_CODE,34,26,33,8
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,9,74,129,137
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,9,9,189,54,BS_CENTER
+    RTEXT           "*",IDC_STATIC,22,26,8,8
+END
+
+IDD_REG_OFFICE DIALOG DISCARDABLE  0, 0, 211, 227
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#추가",IDC_BT_REGIST,148,75,50,17
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,148,98,50,17
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,148,123,50,17
+    CONTROL         "#? ?",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,148,196,50,17
+    EDITTEXT        IDC_ED_CODE,71,24,88,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,71,43,88,12,ES_AUTOHSCROLL
+    LTEXT           "#이름",IDC_ST_NAME,34,45,33,8
+    LTEXT           "#코드",IDC_ST_CODE,34,26,33,8
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,9,74,129,137
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,9,9,189,54,BS_CENTER
+    RTEXT           "*",IDC_STATIC,22,26,8,8
+END
+
+IDD_REG_HOLIDAY DIALOG DISCARDABLE  0, 0, 346, 287
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#공휴일 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_CODE,59,34,83,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,59,49,83,12,ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,15,73,128,193
+    CONTROL         "List1",IDC_LC_DAY,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,162,30,113,184
+    CONTROL         "DateTimePicker1",IDC_DT_DATE,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,162,234,52,12
+    EDITTEXT        IDC_ED_DATENAME,225,234,52,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "#추가",IDC_BT_ADDDATE,162,253,37,15
+    PUSHBUTTON      "#삭제",IDC_BT_DELDATE,240,253,37,15
+    PUSHBUTTON      "#등록",IDC_BT_REGIST,288,18,50,15
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,288,38,50,15
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,288,58,50,15
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,288,78,50,15
+    LTEXT           "#날짜",IDC_ST_SETDATE,165,221,52,12
+    LTEXT           "#이름",IDC_ST_DATENAME,225,221,52,12
+    LTEXT           "#이름",IDC_ST_NAME,22,52,33,8
+    LTEXT           "#코드",IDC_ST_CODE,22,36,33,8
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,6,14,147,264,BS_CENTER
+    RTEXT           "*",IDC_STATIC,11,36,8,8
+    GROUPBOX        "#공휴일 추가/삭제",IDC_FR_HOLIDAY_ADDDEL,157,14,126,264,
+                    BS_CENTER
+    PUSHBUTTON      "#변경",IDC_BT_MODIFYDATE,201,253,37,15
+END
+
+IDD_REG_AUTHORITY DIALOGEX 0, 0, 338, 405
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#관리 권한 등록"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_ED_CODE,61,25,101,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,61,41,101,12,ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,16,60,146,114
+    CONTROL         "#부서",IDC_RB_MGRSCOPE0,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,23,197,48,8
+    CONTROL         "#사업장",IDC_RB_MGRSCOPE1,"Button",BS_AUTORADIOBUTTON,
+                    74,197,40,8
+    CONTROL         "#저장",IDC_RB_MGRSCOPE2,"Button",BS_AUTORADIOBUTTON,120,
+                    197,34,8
+    CONTROL         "#환경 설정",IDC_HEAD_CONFIG,"Button",BS_AUTOCHECKBOX | 
+                    BS_FLAT | WS_TABSTOP,23,223,132,12,WS_EX_TRANSPARENT | 
+                    WS_EX_STATICEDGE
+    CONTROL         "#로컬 환경 설정",IDC_SET_LOCAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,30,241,127,9
+    CONTROL         "#기준 정보 관리",IDC_REG_INFO,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,30,255,127,9
+    CONTROL         "#자료 백업 및 원복",IDC_DATA_BACKUP,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,30,269,127,9
+    CONTROL         "#출입통제 관리",IDC_HEAD_ACCESS,"Button",
+                    BS_AUTOCHECKBOX | BS_FLAT | WS_TABSTOP,24,293,132,12,
+                    WS_EX_TRANSPARENT | WS_EX_STATICEDGE
+    CONTROL         "#단말기 관리",IDC_MGR_TERMINAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,29,311,127,9
+    CONTROL         "#통제구역, 시간 등록",IDC_REG_CONTROL,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,29,325,127,9
+    CONTROL         "#출입 통제 지정 및 수정",IDC_SET_CONTROL,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,29,339,127,9
+    CONTROL         "#사용자",IDC_HEAD_USER,"Button",BS_AUTOCHECKBOX | 
+                    BS_FLAT | WS_TABSTOP,181,32,132,12,WS_EX_TRANSPARENT | 
+                    WS_EX_STATICEDGE
+    CONTROL         "#사원 정보 등록",IDC_REG_EMPLOYE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,52,127,9
+    CONTROL         "#사원 정보 수정",IDC_MOD_EMPLOYE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,66,127,9
+    CONTROL         "#사원 기록 출력",IDC_OUT_EMPLOYE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,80,127,9
+    CONTROL         "#방문자 정보 등록",IDC_REG_VISITOR,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,94,127,9
+    CONTROL         "#방문자 기록 출력",IDC_OUT_VISITOR,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,108,127,9
+    CONTROL         "#근태 관리",IDC_HEAD_WORK,"Button",BS_AUTOCHECKBOX | 
+                    BS_FLAT | WS_TABSTOP,181,136,132,12,WS_EX_TRANSPARENT | 
+                    WS_EX_STATICEDGE
+    CONTROL         "#시급 정보 등록",IDC_REG_MONEY,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,154,127,9
+    CONTROL         "#근태 정보 등록",IDC_REG_WORK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,168,127,9
+    CONTROL         "#근태 설정",IDC_SET_WORK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,182,127,9
+    CONTROL         "#근태 결과 수정(시급포함)",IDC_MOD_WORK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,196,127,9
+    CONTROL         "#식수 관리",IDC_HEAD_MEAL,"Button",BS_AUTOCHECKBOX | 
+                    BS_FLAT | WS_TABSTOP,181,223,132,12,WS_EX_TRANSPARENT | 
+                    WS_EX_STATICEDGE
+    CONTROL         "#식수 정보 등록",IDC_REG_MEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,241,127,9
+    CONTROL         "#식수 설정",IDC_SET_MEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,255,127,9
+    CONTROL         "#식수 결과 수정",IDC_MOD_MEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,269,127,9
+    CONTROL         "#자료 삭제",IDC_HEAD_DELETE,"Button",BS_AUTOCHECKBOX | 
+                    BS_FLAT | WS_TABSTOP,180,294,132,12,WS_EX_TRANSPARENT | 
+                    WS_EX_STATICEDGE
+    CONTROL         "#인증 로그 삭제",IDC_DEL_RESULT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,188,311,127,9
+    CONTROL         "#근태 결과 삭제",IDC_DEL_WORK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,325,127,9
+    CONTROL         "#식수 결과 삭제",IDC_DEL_MEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,188,339,127,9
+    PUSHBUTTON      "#추가",IDC_BT_REGIST,16,374,66,16
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,93,374,66,16
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,175,374,66,16
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,253,374,66,16
+    GROUPBOX        "#< 관리 범위 지정 >",IDC_FR_MGRSCOPE,16,183,146,30
+    LTEXT           "#이 름",IDC_ST_NAME,21,43,34,8
+    LTEXT           "#코 드",IDC_ST_CODE,21,27,34,8
+    GROUPBOX        "",IDC_FR_INPUTINFO,7,10,323,354,BS_CENTER
+    GROUPBOX        "",IDC_FR_DELETE,174,297,146,57
+    GROUPBOX        "",IDC_FR_MEAL,174,227,146,57
+    GROUPBOX        "",IDC_FR_WORK,174,139,146,73
+    GROUPBOX        "",IDC_FR_ACCESS,16,297,146,57
+    GROUPBOX        "",IDC_FR_USER,174,35,146,89
+    GROUPBOX        "",IDC_FR_CONFIG,16,227,146,57
+    RTEXT           "*",IDC_STATIC,11,26,8,8
+END
+
+IDD_LOG_ACCESS DIALOG DISCARDABLE  0, 0, 520, 402
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,62,9,75,12
+    CONTROL         "DateTimePicker2",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,149,9,75,12
+    COMBOBOX        IDC_CB_TARGET,62,27,74,66,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_CB_KEY,201,27,107,114,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_RESULT,62,43,74,114,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "#조회(&S)",IDC_BT_SEARCH,363,7,70,15
+    PUSHBUTTON      "#삭제(&D)",IDC_BT_DELETE,363,26,70,15
+    PUSHBUTTON      "#파일저장(&F)",IDC_BT_FILESAVE,363,45,70,15
+    CONTROL         "#??(&C)",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,217,1,70,15
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,8,69,501,312
+    LTEXT           "#기간지정",IDC_ST_PERIOD,9,12,51,10
+    LTEXT           "#조건지정",IDC_ST_CONDITION,9,29,51,10
+    LTEXT           "#세부지정",IDC_ST_DETAIL,148,29,51,8
+    LTEXT           "~",IDC_STATIC,139,11,8,8
+    LTEXT           "#결과",IDC_ST_RESULT,9,45,51,9
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,438,45,70,15,NOT 
+                    WS_VISIBLE
+    PUSHBUTTON      "#용지",IDC_BT_PAPER,438,26,70,15
+    LTEXT           "Static",IDC_STATUS,8,384,391,8,SS_CENTERIMAGE
+    PUSHBUTTON      "#인쇄",IDC_BT_PRINT,438,7,70,15
+    PUSHBUTTON      "#단말기록 받기(&R)",IDC_BT_UPLOADLOG,431,383,78,15
+    LTEXT           "",IDC_ST_LOG_NUMBER,400,385,28,8
+    COMBOBOX        IDC_CB_MODE,201,43,74,114,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    LTEXT           "#모드",IDC_ST_MODE,148,45,51,8
+END
+
+IDD_PLEASEWAIT DIALOG DISCARDABLE  0, 0, 175, 50
+STYLE DS_MODALFRAME | DS_3DLOOK | WS_POPUP | WS_VISIBLE
+FONT 8, "MS Sans Serif"
+BEGIN
+    CTEXT           "Working. Please wait for a while",IDC_STATIC,10,18,156,
+                    12
+END
+
+IDD_MASTER_REGIST DIALOG DISCARDABLE  0, 0, 151, 92
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#마스터 등록"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_PWD0,67,14,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "#비밀번호 입력",IDC_ST_NEWPW1,10,17,55,8
+    EDITTEXT        IDC_ED_PWD1,67,31,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "#비밀번호 확인",IDC_ST_NEWPW2,10,33,55,8
+    DEFPUSHBUTTON   "#확인(&O)",IDOK,19,60,56,15
+    PUSHBUTTON      "#취소(&C)",IDCANCEL,78,60,56,15
+END
+
+IDD_MASTER_MODIFY DIALOG DISCARDABLE  0, 0, 178, 105
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#마스터 비밀번호 변경"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_PWD,96,15,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PWD0,96,32,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PWD1,96,49,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "#??(&O)",IDOK,53,80,58,15
+    PUSHBUTTON      "#??(&C)",IDCANCEL,114,80,58,15
+    LTEXT           "#새 비밀번호",IDC_ST_NEWPW1,39,35,55,8
+    LTEXT           "#비밀번호 확인",IDC_ST_NEWPW2,39,51,55,8
+    LTEXT           "#기존 비밀번호",IDC_ST_OLDPW,39,17,55,8
+    ICON            IDI_LOGON,IDC_STATIC,11,21,20,20
+    GROUPBOX        "",IDC_STATIC,7,4,165,67
+END
+
+IDD_LOGON DIALOGEX 0, 0, 179, 123
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "#서버 관리자 로그온"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_ED_ID,91,34,67,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PWD,91,50,67,12,ES_PASSWORD | ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "#확인(&O)",IDOK,56,78,55,15
+    PUSHBUTTON      "#취소(&C)",IDCANCEL,115,78,55,15
+    LTEXT           "#관리자 ID",IDC_ST_ADMINID,45,36,36,9
+    EDITTEXT        IDC_ED_MESSAGE,0,107,179,15,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+    LTEXT           "#비밀번호",IDC_ST_PASSWORD,45,52,36,9
+    ICON            IDI_LOGON,IDC_STATIC,16,30,20,20
+    CONTROL         "#마스터 관리자 로그온",IDC_CH_MASTER,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,45,18,111,9
+    GROUPBOX        "",IDC_STATIC,6,6,164,64
+END
+
+IDD_ISSUE_CARD DIALOG DISCARDABLE  0, 0, 242, 121
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "카드 발급"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#발급",IDC_BT_START,88,90,70,15
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,161,90,70,15
+    CONTROL         "Progress1",IDC_PROGRESS,"msctls_progress32",0x0,15,54,
+                    215,11
+    LTEXT           "#Message",IDC_TXT_MESSAGE,55,26,176,9
+    LTEXT           "0",IDC_STATIC,13,71,8,10
+    LTEXT           "100",IDC_STATIC,222,71,14,8
+    CONTROL         157,IDC_STATIC,"Static",SS_BITMAP,16,17,23,31
+END
+
+IDD_INFO_VISITOR DIALOG DISCARDABLE  0, 0, 427, 363
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#방문객 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_ID,76,41,106,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_NAME,76,56,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_UNIQUE,76,71,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_COMPANY,76,87,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_INFO,76,103,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_PHONE,76,119,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_EMAIL,76,135,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_ADDRESS,76,151,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_REMARK,76,167,106,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker1",IDC_DT_REGDATE,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,76,183,106,12
+    COMBOBOX        IDC_CB_OFFICE,76,234,106,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_POST,76,251,106,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_TARGET,76,268,106,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_GOAL,76,284,106,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker2",IDC_DT_DATE1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,76,317,48,13
+    CONTROL         "DateTimePicker3",IDC_DT_DATE2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,135,317,48,13
+    COMBOBOX        IDC_CB_ACCESSTYPE,201,41,117,119,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_REGISTLEVEL,253,90,67,67,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_VERIFYLEVEL,253,106,67,67,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "#1:N",IDC_CH_IDENTIFY,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,202,130,58,8
+    PUSHBUTTON      "#지문등록(&F)",IDC_BT_FPINPUT,266,125,55,15
+    EDITTEXT        IDC_ED_PWD0,268,180,53,12,ES_PASSWORD | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_PWD1,268,194,53,12,ES_PASSWORD | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_CARDNUM,205,234,143,12,ES_UPPERCASE | 
+                    ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_CARDNUM,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SORTASCENDING | LVS_NOCOLUMNHEADER | 
+                    WS_BORDER | WS_TABSTOP,205,250,142,72
+    PUSHBUTTON      "#카드읽기",IDC_BT_CARD_READ,359,242,55,15
+    PUSHBUTTON      "#추가",IDC_BT_CARD_INSERT,359,271,55,15
+    PUSHBUTTON      "#삭제",IDC_BT_CARD_DELETE,359,300,55,15
+    CONTROL         "",IDC_PICTURE,"Static",SS_BLACKFRAME,339,50,77,110
+    PUSHBUTTON      "#추가(&P)",IDC_BT_REGPICTURE,340,168,36,15
+    PUSHBUTTON      "#삭제(&U)",IDC_BT_DELPICTURE,380,168,36,15
+    PUSHBUTTON      "#방문종료(&O)",IDC_BT_FINISH,4,340,82,15
+    PUSHBUTTON      "#프로세스(&P)",IDC_BT_PROCESS,253,340,82,15
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,337,340,82,15
+    PUSHBUTTON      "#방문자 조회(&S)",IDC_BT_GETVISITED,7,7,178,15
+    LTEXT           "#전화번호",IDC_ST_PHONE,9,123,63,8
+    LTEXT           "#등록 일시",IDC_ST_REGDATE,9,186,63,8
+    LTEXT           "#주민번호",IDC_ST_SOCIALID,15,74,57,8
+    LTEXT           "#기타 사항",IDC_ST_REMARK,9,170,63,8
+    LTEXT           "#거주주소",IDC_ST_ADDRESS,9,154,63,8
+    LTEXT           "#EMal 주소",IDC_ST_EMAIL,9,139,63,8,NOT WS_GROUP
+    LTEXT           "#방문객 정보",IDC_ST_VISITORINFO,9,106,63,8
+    LTEXT           "#방문객 회사",IDC_ST_VISITORCOMPANY,9,90,63,8
+    GROUPBOX        "#인증방식 선택",IDC_FR_METHOD,195,27,132,37,BS_CENTER
+    GROUPBOX        "#지문 정보",IDC_FR_FP,194,76,134,73,BS_CENTER | 
+                    WS_GROUP
+    GROUPBOX        "#비밀번호 정보",IDC_FR_PW,195,163,134,51,BS_CENTER
+    LTEXT           "#비밀번호 입력",IDC_ST_PWD0,201,182,65,8
+    LTEXT           "#비밀번호 확인",IDC_ST_PWD1,201,197,65,8
+    LTEXT           "#인증 Level",IDC_ST_VERIFYLEVEL,202,108,51,8
+    LTEXT           "#등록 Level",IDC_ST_REGISTLEVEL,202,92,51,8
+    GROUPBOX        "#카드 정보",IDC_FR_CARD,196,220,224,115,BS_CENTER
+    GROUPBOX        "#사진 정보",IDC_FR_PICTURE,334,27,86,187,BS_CENTER
+    GROUPBOX        "#기본 정보",IDC_FR_BASICVISITOR,4,27,187,188,BS_CENTER
+    LTEXT           "#이 름",IDC_ST_NAME,15,57,57,8
+    LTEXT           "#방문 부서",IDC_ST_VISITPOST,9,253,63,8
+    LTEXT           "#방문 사업장",IDC_ST_VISITOFFICE,9,236,63,8
+    LTEXT           "#방문 대상",IDC_ST_VISITTARGET,9,269,63,8
+    LTEXT           "#방문 목적",IDC_ST_VISITGOAL,9,286,63,8
+    GROUPBOX        "#방문 정보",IDC_FR_VISIT,4,220,187,115,BS_CENTER
+    LTEXT           "#방문 기간",IDC_ST_VISITPERIOD,9,319,63,8
+    LTEXT           "-",IDC_STATIC,127,319,8,8
+    COMBOBOX        IDC_CB_ACCESSGROUP,76,299,106,119,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#출입 그룹",IDC_ST_ACCESSGROUP,9,303,63,8
+    LTEXT           "#ID",IDC_ST_ID,15,42,57,8
+    RTEXT           "*",IDC_STATIC,5,42,8,8
+    RTEXT           "*",IDC_STATIC,5,57,8,8
+    RTEXT           "*",IDC_STATIC,5,74,8,8
+    LTEXT           "#현재 위치",IDC_ST_LOCATION,9,200,63,8,NOT WS_GROUP
+    COMBOBOX        IDC_CB_PASSBACKSTATUS,76,197,106,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "#??(&P)",IDC_BT_MODIFYSTATUS,98,342,31,15,NOT 
+                    WS_VISIBLE
+END
+
+IDD_INFO_TERMINAL DIALOG DISCARDABLE  0, 0, 398, 374
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#단말기 기능"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_ID,74,31,113,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_NAME,74,47,113,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CB_OFFICE,74,66,113,84,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDC_ED_PLACE,74,82,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_REMARK,74,98,113,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker1",IDC_DT_REGDATE,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,74,116,113,12
+    CONTROL         "#근태 관리",IDC_CH_FNWORK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,210,34,52,14
+    CONTROL         "#식수 관리",IDC_CH_FNMEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,270,33,52,14
+    CONTROL         "#출결 관리",IDC_CH_FNSCHOOL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,329,33,52,14
+    COMBOBOX        IDC_CB_PASSBACK,61,350,113,84,CBS_DROPDOWNLIST | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_AREAIN,269,89,113,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_AREAOUT,269,107,113,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "List1",IDC_LC_ABLE,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,15,185,167,148
+    CONTROL         "List2",IDC_LC_SELECT,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,213,185,167,148
+    PUSHBUTTON      ">",IDC_BT_LISTADD1,185,213,25,15
+    PUSHBUTTON      "<",IDC_BT_LISTDEL1,185,235,25,15
+    PUSHBUTTON      ">>",IDC_BT_LISTADD2,185,271,25,15
+    PUSHBUTTON      "<<",IDC_BT_LISTDEL2,185,293,25,15
+    LTEXT           "#등록일시",IDC_ST_REGDATE,14,118,58,8
+    LTEXT           "#사업장",IDC_ST_OFFICE,14,68,58,8
+    LTEXT           "#이 름",IDC_ST_NAME,21,47,46,8
+    GROUPBOX        "#기본 정보",IDC_FR_BASICTERMINAL,9,15,187,124,BS_CENTER
+    LTEXT           "#기타사항",IDC_ST_REMARK,14,100,58,8
+    GROUPBOX        "#안티패스백",IDC_FR_PASSBACK,201,67,187,73,BS_CENTER
+    LTEXT           "#??? ??",IDC_ST_PASSBACK,1,352,58,8,NOT WS_VISIBLE
+    LTEXT           "#구역입구",IDC_ST_AREAIN,209,93,58,8
+    LTEXT           "#구역출구",IDC_ST_AREAOUT,209,111,58,8
+    CTEXT           "#관리 가능한 관리자",IDC_ST_ABLEADMIN,15,173,167,10
+    CTEXT           "#관리 지정된 관리자",IDC_ST_SELECTADMIN,213,171,167,10
+    GROUPBOX        "#단말기 관리자 지정",IDC_FR_ADMIN,9,151,379,193,
+                    BS_CENTER
+    PUSHBUTTON      "#프로세스(&P)",IDC_BT_PROCESS,218,351,83,15
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,305,351,83,15
+    LTEXT           "#설치장소",IDC_ST_PLACE,14,84,58,8
+    GROUPBOX        "#기능 구분",IDC_FR_FUNCTION,201,16,187,41,BS_CENTER
+    LTEXT           "#ID",IDC_ST_ID,21,33,46,8
+    RTEXT           "*",IDC_STATIC,12,33,8,8
+    RTEXT           "*",IDC_STATIC,12,46,8,8
+END
+
+IDD_GET_VISITED DIALOG DISCARDABLE  0, 0, 395, 348
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#??? ??"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,6,8,382,304
+    PUSHBUTTON      "#??(&S)",IDC_BT_SELECT,175,320,70,15
+    PUSHBUTTON      "#??(&D)",IDC_BT_DELETE,247,320,70,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,319,320,70,15
+END
+
+IDD_IMPORT_USER DIALOG DISCARDABLE  0, 0, 555, 329
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#파일에서 사용자 가져오기"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "#파일 포맷 설정",IDC_BT_SET_FORMAT,502,10,50,15
+    DEFPUSHBUTTON   "#가져오기",IDC_BT_GET,502,28,50,15
+    PUSHBUTTON      "#저장하기",IDC_BT_SAVE,502,47,50,15,WS_DISABLED
+    PUSHBUTTON      "#종료",IDC_CANCEL,502,67,50,15
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER,13,23,477,
+                    288
+    GROUPBOX        "",IDC_FR_NONE,6,5,492,317
+END
+
+IDD_TERMINAL_USER DIALOG DISCARDABLE  0, 0, 622, 379
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#??? ?? ??? ??"
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_GATE,48,10,124,176,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "#??(&S)",IDC_BT_SEARCH,189,9,70,15
+    PUSHBUTTON      "#??? ??(&F)",IDC_BT_FILESAVE,261,9,70,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,333,9,70,15
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,7,35,610,320
+    LTEXT           "#? ? ?",IDC_STATIC,9,12,32,9
+    EDITTEXT        IDC_ED_MESSAGE,7,362,611,13,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY
+END
+
+IDD_LOG_TERMINALLOGON DIALOG DISCARDABLE  0, 0, 520, 394
+STYLE DS_CENTER | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,62,15,87,12
+    CONTROL         "DateTimePicker1",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,166,15,87,12
+    COMBOBOX        IDC_CB_GATE,62,32,113,176,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "#??(&S)",IDC_BT_SEARCH,322,15,55,15
+    PUSHBUTTON      "#??(&D)",IDC_BT_DELETE,380,15,55,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,222,31,55,15,NOT WS_VISIBLE
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,8,53,501,272
+    LTEXT           "#??? ??",IDC_ST_TERMINAL,7,34,51,9
+    LTEXT           "#?? ??",IDC_ST_PERIOD,7,18,51,10
+    LTEXT           "-",IDC_STATIC,155,18,8,8
+END
+
+IDD_DOWN_WAITLIST DIALOG DISCARDABLE  0, 0, 315, 326
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION
+CAPTION "#??? ???? ??? ??? ??"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | 
+                    WS_BORDER | WS_TABSTOP,5,5,306,271
+    PUSHBUTTON      "#?? ??",IDC_BT_SEARCH,5,283,75,15
+    PUSHBUTTON      "#?? ??? ??",IDC_BT_DELETE,82,283,75,15
+    PUSHBUTTON      "#?? ??",IDC_BT_DELETEALL,159,283,75,15
+    PUSHBUTTON      "#? ?",IDCANCEL,236,283,75,15
+    EDITTEXT        IDC_ED_MESSAGE,5,309,306,13,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY
+END
+
+IDD_CONNECT_SERVER DIALOGEX 0, 0, 286, 46
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#인증 서버 접속"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "IPAddress1",IDC_IPADDRESS1,"SysIPAddress32",WS_TABSTOP,
+                    68,8,98,11
+    DEFPUSHBUTTON   "#확인",IDOK,172,7,50,15
+    PUSHBUTTON      "#취소",IDCANCEL,225,7,50,15
+    LTEXT           "#인증서버 IP :",IDC_ST_SERVERIP,6,10,56,9
+    EDITTEXT        IDC_ED_MESSAGE,0,31,286,12,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER,WS_EX_STATICEDGE
+END
+
+IDD_CONNECT_DATABASE DIALOG DISCARDABLE  0, 0, 207, 156
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#서버 설정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "IPAddress1",IDC_IP_UDBSERVERIP,"SysIPAddress32",
+                    WS_TABSTOP,105,25,78,12
+    EDITTEXT        IDC_ED_UDBSERVERPORT,105,42,78,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    CONTROL         "IPAddress1",IDC_IP_ACESERVERIP,"SysIPAddress32",
+                    WS_TABSTOP,105,83,78,12
+    EDITTEXT        IDC_ED_ACESERVERPORT,105,100,78,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "#적용(&A)",IDOK,74,132,62,17
+    PUSHBUTTON      "#취소(&C)",IDCANCEL,137,132,62,17
+    GROUPBOX        "#데이터베이스 서버",IDC_FR_DATABASE_CONNECT,9,11,191,51,
+                    WS_GROUP
+    LTEXT           "#UDB 서버 IP",IDC_ST_UDBSERVERIP,12,25,81,10
+    LTEXT           "#UDB 서버 포트",IDC_ST_UDBSERVERPORT,12,42,81,10
+    LTEXT           "#접속 포트",IDC_ST_ACESERVERPORT,12,100,81,10
+    LTEXT           "#IP 주소",IDC_ST_ACESERVERIP,12,83,81,10
+    GROUPBOX        "#인증 서버",IDC_FR_SERVER_CONNECT,9,69,191,51,WS_GROUP
+END
+
+IDD_LOG_AUDITTERMINAL DIALOG DISCARDABLE  0, 0, 520, 398
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,73,16,88,12
+    CONTROL         "DateTimePicker2",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,175,16,88,12
+    DEFPUSHBUTTON   "#조회(&S)",IDC_BT_SEARCH,402,14,51,15
+    PUSHBUTTON      "#삭제(&D)",IDC_BT_DELETE,458,14,51,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,279,0,51,15,NOT WS_VISIBLE
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,8,41,501,339
+    LTEXT           "#기간지정",IDC_ST_PERIOD,13,18,57,10
+    LTEXT           "-",IDC_STATIC,165,18,8,8
+    LTEXT           "Static",IDC_STATUS,8,383,347,8,SS_CENTERIMAGE
+    PUSHBUTTON      "#단말기록 받기(&R)",IDC_BT_UPLOADLOG,431,382,78,15
+    LTEXT           "",IDC_ST_LOG_NUMBER,400,385,28,8
+END
+
+IDD_LOG_AUDITSERVER DIALOG DISCARDABLE  0, 0, 520, 394
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,73,16,88,12
+    CONTROL         "DateTimePicker2",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,175,16,88,12
+    DEFPUSHBUTTON   "#조회(&S)",IDC_BT_SEARCH,402,14,51,15
+    PUSHBUTTON      "#삭제(&D)",IDC_BT_DELETE,458,14,51,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,279,0,51,15,NOT WS_VISIBLE
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,8,41,501,339
+    LTEXT           "#기간지정",IDC_ST_PERIOD,13,18,57,10
+    LTEXT           "-",IDC_STATIC,165,18,8,8
+    LTEXT           "Static",IDC_STATUS,8,383,428,8,SS_CENTERIMAGE
+    LTEXT           "",IDC_ST_LOG_NUMBER,400,385,28,8
+END
+
+IDD_SET_FPCARD DIALOG DISCARDABLE  0, 0, 228, 260
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_TEMPLATESIZE,76,25,28,63,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TEMPLATECOUNT,185,25,28,63,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "KEY A",IDC_RB_KEYTYPE0,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,62,108,45,8
+    CONTROL         "KEY B",IDC_RB_KEYTYPE1,"Button",BS_AUTORADIOBUTTON,116,
+                    108,45,8
+    DEFPUSHBUTTON   "추가",IDC_BT_INSERT,177,91,37,15
+    PUSHBUTTON      "삭제",IDC_BT_DELETE,177,109,37,15
+    EDITTEXT        IDC_ED_NEEDSECTOR,123,47,34,12,ES_AUTOHSCROLL | 
+                    ES_READONLY
+    GROUPBOX        "#섹터 정보",IDC_FR_SECTOR_INFO,5,75,218,70,BS_CENTER
+    LTEXT           "#사이트키",IDC_ST_KEYVALUE,13,126,41,8
+    LTEXT           "#지문 템플릿 크기",IDC_ST_TEMPLATESIZE,11,28,63,8
+    LTEXT           "#지문 템플릿 갯수",IDC_ST_TEMPLATECOUNT,119,27,63,8
+    LTEXT           "#키타입",IDC_ST_KEYTYPE,13,108,41,8
+    LTEXT           "#지문 저장에 필요한 최소 섹터 수",IDC_ST_MINSECTOR,11,
+                    48,108,8
+    GROUPBOX        "#지문 정보",IDC_FR_FPINFO,6,9,217,56,BS_CENTER
+    LTEXT           "#섹터 번호",IDC_ST_SECTORNUM,13,92,41,8
+    EDITTEXT        IDC_ED_KEYVALUE1,62,124,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE2,78,124,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE3,94,124,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE4,110,124,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE5,126,124,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE6,142,124,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_NOSORTHEADER | WS_BORDER | 
+                    WS_TABSTOP,5,153,218,101
+    LTEXT           "#설정된 갯수",IDC_ST_SECTORCOUNT,98,92,48,8
+    EDITTEXT        IDC_ED_SETSECTOR,148,91,21,12,ES_AUTOHSCROLL | 
+                    ES_READONLY
+    COMBOBOX        IDC_CB_SECTOR,62,88,28,63,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+IDD_SET_DATACARD DIALOG DISCARDABLE  0, 0, 228, 260
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "#카드 시리얼 인식",IDC_RB_READTYPE0,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,36,23,79,10
+    CONTROL         "#카드 데이터 인식",IDC_RB_READTYPE1,"Button",
+                    BS_AUTORADIOBUTTON,119,23,79,10
+    COMBOBOX        IDC_CB_BLOCK,139,63,22,69,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_START,61,80,20,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_LENGTH,139,80,20,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_KEYVALUE1,62,112,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE2,78,112,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE3,94,112,14,12,ES_CENTER | ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE4,110,112,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE5,126,112,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_KEYVALUE6,142,112,14,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_DATASIZE,116,128,39,12,ES_AUTOHSCROLL | 
+                    ES_READONLY
+    GROUPBOX        "#레이아웃 정보",IDC_FR_SECTOR_INFO,5,50,218,96,BS_CENTER
+    LTEXT           "#사이트키",IDC_ST_KEYVALUE,15,115,41,8
+    LTEXT           "#키타입",IDC_ST_KEYTYPE,15,97,41,8
+    GROUPBOX        "#인증방식 선택",IDC_FR_READTYPE,5,8,217,33,BS_CENTER
+    LTEXT           "#섹터",IDC_ST_SECTOR,15,65,41,8
+    LTEXT           "#조합한 카드 데이타 크기",IDC_ST_CARDSIZE,14,130,84,8
+    LTEXT           "#블록",IDC_ST_BLOCK,93,65,41,8
+    LTEXT           "#시작",IDC_ST_DATASTART,15,82,41,8
+    LTEXT           "#길이",IDC_ST_DATALENGTH,93,82,41,8
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_NOSORTHEADER | WS_BORDER | 
+                    WS_TABSTOP,5,153,218,101
+    CONTROL         "KEY A",IDC_RB_KEYTYPE0,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,62,97,45,8
+    CONTROL         "KEY B",IDC_RB_KEYTYPE1,"Button",BS_AUTORADIOBUTTON,116,
+                    97,45,8
+    DEFPUSHBUTTON   "#추가",IDC_BT_INSERT,177,74,37,15
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,177,92,37,15
+    COMBOBOX        IDC_CB_SECTOR,61,61,28,63,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+IDD_SET_CARDLAYOUT DIALOG DISCARDABLE  0, 0, 239, 369
+STYLE DS_MODALFRAME | WS_POPUP | WS_CLIPSIBLINGS | WS_CAPTION | WS_SYSMENU
+CAPTION "#카드 레이아웃 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_CARDSIZE,75,23,35,48,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "#일반 카드",IDC_RB_CARDTYPE0,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,78,41,56,10
+    CONTROL         "#지문 카드",IDC_RB_CARDTYPE1,"Button",
+                    BS_AUTORADIOBUTTON,137,41,56,10
+    DEFPUSHBUTTON   "#적용",IDC_BT_SET,114,346,58,16
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,176,346,58,16
+    CONTROL         "Tab1",IDC_TB_CARDLAYOUT,"SysTabControl32",0x0,4,66,230,
+                    275
+    EDITTEXT        IDC_ED_TOTALSECTOR,184,23,34,12,ES_AUTOHSCROLL | 
+                    ES_READONLY
+    LTEXT           "#카드 용량 선택",IDC_ST_CARDCAPACITY,9,25,62,8
+    LTEXT           "#카드 섹터 수",IDC_ST_CARDSECTOR,131,25,49,8
+    LTEXT           "#카드 종류",IDC_ST_CARDVALUE,9,43,62,8
+    GROUPBOX        "#카드 정보",IDC_FR_CARDINFO,4,10,230,49,BS_CENTER
+    LTEXT           "ea",IDC_ST_COUNT,220,24,10,9
+    PUSHBUTTON      "#단말기 전송",IDC_BT_SENDTOTERMINAL,4,346,76,16
+END
+
+IDD_SET_TERMINAL_CFG4 DIALOG DISCARDABLE  0, 0, 503, 202
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_HOLIDAY,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,12,24,287,162
+    COMBOBOX        IDC_CB_HOLIDAY,375,22,78,43,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#휴일타입",IDC_ST_HOLIDAYTYPE,328,25,43,9
+    CONTROL         "MonthCalendar1",IDC_MC_CALENDAR,"SysMonthCal32",
+                    MCS_NOTODAY | WS_TABSTOP,306,44,174,113
+    PUSHBUTTON      "#추가",IDC_BT_HSAVE,327,167,59,15
+    PUSHBUTTON      "#삭제",IDC_BT_HDELETE,394,167,59,15
+    GROUPBOX        "",IDC_FRAME1,4,7,484,191
+END
+
+IDD_SET_TERMINAL_CFG3 DIALOGEX 0, 0, 507, 200
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC1,68,24,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC2,126,24,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC3,184,24,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC4,68,100,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC5,126,100,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "00:00 ~ 00:00",IDC_STATIC6,184,100,48,14,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    LTEXT           "#잠금설정",IDC_ST_SETLOCK,11,48,52,10
+    LTEXT           "#열림설정",IDC_ST_SETOPEN,11,78,52,10
+    CONTROL         "Progress1",IDC_PROGRESS1,"msctls_progress32",WS_BORDER,
+                    68,45,168,14
+    CONTROL         "Progress1",IDC_PROGRESS2,"msctls_progress32",WS_BORDER,
+                    68,77,168,14
+    LTEXT           "#현재 설정을 다음과 같이 적용합니다.",IDC_ST_STATEMENT,
+                    14,130,142,34
+    PUSHBUTTON      "#적용",IDC_BT_APPLY,161,147,75,15
+    COMBOBOX        IDC_CB_TYPE,161,128,75,143,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    GROUPBOX        "",IDC_FRAME1,7,7,493,186
+    CONTROL         "Progress3",IDC_DAY_PROG1,"msctls_progress32",WS_BORDER,
+                    323,36,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG2,"msctls_progress32",WS_BORDER,
+                    323,49,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG3,"msctls_progress32",WS_BORDER,
+                    323,62,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG4,"msctls_progress32",WS_BORDER,
+                    323,75,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG5,"msctls_progress32",WS_BORDER,
+                    323,88,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG6,"msctls_progress32",WS_BORDER,
+                    323,101,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG7,"msctls_progress32",WS_BORDER,
+                    323,114,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG8,"msctls_progress32",WS_BORDER,
+                    323,127,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG9,"msctls_progress32",WS_BORDER,
+                    323,140,166,10
+    CONTROL         "Progress3",IDC_DAY_PROG10,"msctls_progress32",WS_BORDER,
+                    323,153,166,10
+    LTEXT           "#일요일",IDC_ST_SUN,278,37,40,8
+    LTEXT           "#월요일",IDC_ST_MON,278,50,40,8
+    LTEXT           "#화요일",IDC_ST_TUE,278,63,40,8
+    LTEXT           "#수요일",IDC_ST_WED,278,76,40,8
+    LTEXT           "#목요일",IDC_ST_THU,278,89,40,8
+    LTEXT           "#금요일",IDC_ST_FRI,278,102,40,8
+    LTEXT           "#토요일",IDC_ST_SAT,278,115,40,8
+    LTEXT           "#휴일1",IDC_ST_HOLIDAY1,278,128,40,8
+    LTEXT           "#휴일2",IDC_ST_HOLIDAY2,278,141,40,8
+    LTEXT           "#휴일3",IDC_ST_HOLIDAY3,278,154,40,8
+    CONTROL         "",IDC_STATIC,"Static",SS_ETCHEDVERT,270,21,1,151
+    LTEXT           "0",IDC_STATIC,67,64,13,9
+    LTEXT           " 24",IDC_STATIC,227,64,13,9
+    LTEXT           "12",IDC_STATIC,147,64,13,9
+    LTEXT           "6",IDC_STATIC,107,64,13,9
+    LTEXT           "18",IDC_STATIC,187,64,13,9
+    LTEXT           "3",IDC_STATIC,87,64,13,9
+    LTEXT           "9",IDC_STATIC,127,64,13,9
+    LTEXT           "15",IDC_STATIC,167,64,13,9
+    LTEXT           "21",IDC_STATIC,207,64,13,9
+    LTEXT           "0",IDC_STATIC,322,21,8,9
+    LTEXT           " 24",IDC_STATIC,483,21,13,9
+    LTEXT           "12",IDC_STATIC,401,21,8,9
+    LTEXT           "6",IDC_STATIC,363,21,8,9
+    LTEXT           "18",IDC_STATIC,442,21,8,9
+    LTEXT           "3",IDC_STATIC,341,21,8,9
+    LTEXT           "9",IDC_STATIC,384,21,8,9
+    LTEXT           "15",IDC_STATIC,423,21,8,9
+    LTEXT           "21",IDC_STATIC,464,21,8,9
+END
+
+IDD_SET_TERMINAL_CFG2 DIALOG DISCARDABLE  0, 0, 434, 184
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CONNECT_MODE,295,46,88,69,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_WORKING_MODE,295,66,88,57,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "",IDC_FRAME1,7,31,175,81
+    CONTROL         "#자동으로 IP 주소 받기",IDC_NETWORK_MODE1,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,16,11,199,9
+    CONTROL         "#다음 IP 주소 사용",IDC_NETWORK_MODE2,"Button",
+                    BS_AUTORADIOBUTTON,16,28,92,8
+    CONTROL         "IPAddress1",IDC_IPADDRESS1,"SysIPAddress32",WS_TABSTOP,
+                    78,47,96,14
+    CONTROL         "IPAddress1",IDC_IPADDRESS2,"SysIPAddress32",WS_TABSTOP,
+                    78,67,96,14
+    CONTROL         "IPAddress1",IDC_IPADDRESS3,"SysIPAddress32",WS_TABSTOP,
+                    78,87,96,14
+    EDITTEXT        IDC_ED_NAME,295,86,88,14,ES_AUTOHSCROLL
+    CONTROL         "IPAddress1",IDC_IPADDRESS4,"SysIPAddress32",WS_TABSTOP,
+                    78,131,96,14
+    EDITTEXT        IDC_ED_PORT,78,151,96,14,ES_CENTER | ES_AUTOHSCROLL
+    LTEXT           "#인증모드",IDC_ST_AUTHMODE,205,50,82,8
+    LTEXT           "#운영모드",IDC_ST_OPMODE,205,70,82,8
+    LTEXT           "#단말기 IP",IDC_ST_TERMINALIP,17,50,55,10
+    LTEXT           "#서브넷마스크",IDC_ST_SUBNETMASK,17,70,55,10
+    LTEXT           "#게이트웨이",IDC_ST_GATEWAY,17,90,55,10
+    LTEXT           "#식수프린팅용 텍스트",IDC_ST_PRTTEXT,205,90,82,8
+    GROUPBOX        "#인증 서버",IDC_FRAME2,7,118,175,57
+    LTEXT           "#IP 주소",IDC_ST_SERVERIP,17,134,55,10
+    LTEXT           "#접속 포트",IDC_ST_SOCKETPORT,17,153,55,10
+    GROUPBOX        "기능 설정",IDC_FRAME3,190,31,211,81
+END
+
+IDD_SET_TERMINAL_CFG1 DIALOG DISCARDABLE  0, 0, 489, 184
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_VERIFYLEVEL,61,27,99,91,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_IDENTIFYLEVEL,61,43,99,91,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "#자동 엔터키 사용",IDC_CHK_AUTOENTER,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,18,110,187,10
+    EDITTEXT        IDC_ED_GATEIDEDITSIZE,120,124,99,12,ES_CENTER | 
+                    ES_AUTOHSCROLL
+    LTEXT           "1:N",IDC_STATIC,18,45,34,9
+    LTEXT           "1:1",IDC_STATIC,18,29,34,9
+    GROUPBOX        "#지문인증레벨",IDC_FRAME_FPLEVEL,9,9,159,57
+    GROUPBOX        "#기타 옵션",IDC_FRAME_ETC,9,75,470,92
+    LTEXT           "#사용자 ID 자릿수(1..8)",IDC_ST_IDLENGTH,18,127,88,9
+    COMBOBOX        IDC_CB_PASSBACKLEVEL,272,27,200,91,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#안티패스백",IDC_ST_ANTIPASSBACKLEVEL,182,29,85,9
+    GROUPBOX        "#접근레벨",IDC_FRAME_ACCESSLEVEL,173,9,306,57
+    COMBOBOX        IDC_CB_IDGUBUN,120,141,99,91,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#사용자 Key",IDC_ST_USERKEY,18,143,88,9
+    COMBOBOX        IDC_CB_LIMITEDLEVEL,272,43,200,91,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#인증제한",IDC_ST_LIMITEDLEVEL,182,45,85,9
+    COMBOBOX        IDC_CB_VOLUME,120,91,99,91,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    LTEXT           "#사운드 볼륨",IDC_ST_SOUND_VOLUME,18,93,88,9
+END
+
+IDD_SET_TERMINAL DIALOG DISCARDABLE  0, 0, 515, 295
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "단말기 옵션 설정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "#다시가져오기",IDC_BT_GET,123,256,93,17
+    PUSHBUTTON      "#다른장치에 적용",IDC_BT_OTHERSET,317,254,93,17
+    PUSHBUTTON      "#적용",IDC_BT_SET,220,255,93,17
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,415,253,93,17
+    EDITTEXT        IDC_ED_MESSAGE,0,279,514,13,ES_CENTER | ES_AUTOHSCROLL | 
+                    ES_READONLY
+    CONTROL         "Tab1",IDC_TAB,"SysTabControl32",0x0,5,30,502,219
+    COMBOBOX        IDC_CB_TERMINAL,66,9,148,162,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#단말기",IDC_ST_TERMINAL,7,12,53,10
+END
+
+IDD_AC_ACCESSTIME DIALOG DISCARDABLE  0, 0, 347, 246
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#출입시간 추가"
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_CODE,39,7,81,82,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_NAME,168,7,91,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CB_TIMEZONE1,62,48,73,79,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE2,62,63,73,78,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE3,62,77,73,77,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE4,62,91,73,77,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE5,62,105,73,70,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE6,62,118,73,71,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE7,62,132,73,72,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_HOLIDAYS,62,180,73,84,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_TIMEZONE8,62,194,73,84,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "#확인",IDOK,294,30,47,13
+    PUSHBUTTON      "#취소",IDCANCEL,294,47,47,13
+    LTEXT           "#코드",IDC_ST_CODE,7,9,31,9
+    LTEXT           "#일요일",IDC_ST_SUN,12,52,41,9
+    GROUPBOX        "#평일설정",IDC_FRAME_SCHEDULE,7,26,284,129
+    LTEXT           "#월요일",IDC_ST_MON,12,66,41,9
+    LTEXT           "#화요일",IDC_ST_TUE,12,80,41,9
+    LTEXT           "#수요일",IDC_ST_WED,12,94,41,9
+    LTEXT           "#목요일",IDC_ST_THU,12,108,41,9
+    LTEXT           "#금요일",IDC_ST_FRI,12,121,41,9
+    LTEXT           "#토요일",IDC_ST_SAT,12,135,41,9
+    LTEXT           "#휴일",IDC_ST_HOLIDAY,12,197,41,9
+    CONTROL         "Progress3",IDC_DAY_PROG1,"msctls_progress32",WS_BORDER,
+                    139,51,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG2,"msctls_progress32",WS_BORDER,
+                    139,66,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG3,"msctls_progress32",WS_BORDER,
+                    139,79,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG4,"msctls_progress32",WS_BORDER,
+                    139,93,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG5,"msctls_progress32",WS_BORDER,
+                    139,107,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG6,"msctls_progress32",WS_BORDER,
+                    139,120,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG7,"msctls_progress32",WS_BORDER,
+                    139,134,146,9
+    CONTROL         "Progress3",IDC_DAY_PROG8,"msctls_progress32",WS_BORDER,
+                    139,195,146,9
+    LTEXT           "0",IDC_STATIC,138,40,8,8
+    LTEXT           " 24",IDC_STATIC,277,40,12,8
+    LTEXT           "12",IDC_STATIC,207,40,8,8
+    LTEXT           "6",IDC_STATIC,174,40,8,8
+    LTEXT           "18",IDC_STATIC,243,40,8,8
+    LTEXT           "3",IDC_STATIC,155,40,8,8
+    LTEXT           "9",IDC_STATIC,192,40,8,8
+    LTEXT           "15",IDC_STATIC,226,40,8,8
+    LTEXT           "21",IDC_STATIC,262,40,8,8
+    LTEXT           "#이름",IDC_ST_NAME,132,10,31,9
+    LTEXT           "#휴일군",IDC_ST_HOLIDAYS,12,183,48,9
+    LTEXT           "0",IDC_STATIC,138,183,8,8
+    LTEXT           " 24",IDC_STATIC,277,183,12,8
+    LTEXT           "12",IDC_STATIC,207,183,8,8
+    LTEXT           "6",IDC_STATIC,174,183,8,8
+    LTEXT           "18",IDC_STATIC,243,183,8,8
+    LTEXT           "3",IDC_STATIC,155,183,8,8
+    LTEXT           "9",IDC_STATIC,192,183,8,8
+    LTEXT           "15",IDC_STATIC,226,183,8,8
+    LTEXT           "21",IDC_STATIC,262,183,8,8
+    GROUPBOX        "#휴일설정",IDC_FRAME_HOLIDAY,7,165,284,50
+END
+
+IDD_AC_ACCESSGROUP DIALOG DISCARDABLE  0, 0, 390, 299
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#출입구역 추가"
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_CODE,42,7,60,56,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_NAME,150,7,91,12,ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LIST_SETTIME,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,14,44,141,234
+    CONTROL         "List1",IDC_LIST_SETAREA,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,178,44,141,234
+    DEFPUSHBUTTON   "#확인",IDOK,333,45,50,17
+    PUSHBUTTON      "#취소",IDCANCEL,333,66,50,17
+    LTEXT           "#코드",IDC_ST_CODE,7,9,18,8
+    GROUPBOX        "#출입시간 추가",IDC_FRAME_SETTIME,7,31,156,259
+    GROUPBOX        "출입구역 추가",IDC_FRAME_SETAREA,171,31,156,259
+    LTEXT           "#이름",IDC_ST_NAME,115,10,18,8
+END
+
+IDD_AC_ACCESSAREA DIALOG DISCARDABLE  0, 0, 299, 299
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#출입구역 추가"
+FONT 8, "MS Sans Serif"
+BEGIN
+    COMBOBOX        IDC_CB_CODE,38,7,57,69,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_NAME,141,7,91,12,ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LIST_TERMINAL,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,14,44,211,240
+    DEFPUSHBUTTON   "#확인",IDOK,239,43,53,16
+    PUSHBUTTON      "#취소",IDCANCEL,239,63,53,16
+    LTEXT           "#코드",IDC_ST_CODE,7,9,25,8
+    GROUPBOX        "#단말기 추가",IDC_FRAME_SET,7,31,226,260
+    LTEXT           "#이름",IDC_ST_NAME,110,10,25,8
+END
+
+IDD_CREATE_FPCARD DIALOG DISCARDABLE  0, 0, 215, 311
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#스마트카드 발행"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#카드발행",IDC_BT_CREATE,66,289,70,17
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,138,289,70,17
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,6,151,202,129
+    LTEXT           "#등록된 카드 레이아웃",IDC_ST_CARDLAYOUT,7,10,164,8
+    CONTROL         "List1",IDC_LC_LAYOUT,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,6,24,202,103
+    LTEXT           "#발행된 카드 리스트",IDC_ST_CARDLIST,7,138,164,8
+END
+
+IDD_LOG_ADMINLOGON DIALOG DISCARDABLE  0, 0, 520, 394
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,73,16,88,12
+    CONTROL         "DateTimePicker2",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_SHOWNONE | 
+                    DTS_LONGDATEFORMAT | WS_TABSTOP,175,16,88,12
+    DEFPUSHBUTTON   "#조회(&S)",IDC_BT_SEARCH,402,14,51,15
+    PUSHBUTTON      "#삭제(&D)",IDC_BT_DELETE,458,14,51,15
+    PUSHBUTTON      "#??(&C)",IDC_BT_CLOSE,279,0,51,15,NOT WS_VISIBLE
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,8,41,501,339
+    LTEXT           "#기간지정",IDC_ST_PERIOD,13,18,57,10
+    LTEXT           "-",IDC_STATIC,165,18,8,8
+    LTEXT           "Static",IDC_STATUS,8,383,428,8,SS_CENTERIMAGE
+    LTEXT           "",IDC_ST_LOG_NUMBER,400,385,28,8
+END
+
+IDD_VIEW_ACCESS DIALOG DISCARDABLE  0, 0, 210, 198
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "#출입통제 등록 정보",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    CONTROL         "Tab1",IDC_TAB,"SysTabControl32",0x0,5,25,197,165
+END
+
+IDD_ACCESS_TAB1 DIALOG DISCARDABLE  0, 0, 166, 107
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | WS_BORDER | 
+                    WS_TABSTOP,5,20,152,81
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,75,5,82,15
+END
+
+IDD_ACCESS_TAB2 DIALOG DISCARDABLE  0, 0, 167, 109
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | WS_BORDER | 
+                    WS_TABSTOP,5,20,152,81
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,75,5,82,15
+END
+
+IDD_ACCESS_TAB3 DIALOG DISCARDABLE  0, 0, 165, 110
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | WS_BORDER | 
+                    WS_TABSTOP,5,20,152,81
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,75,5,82,15
+END
+
+IDD_ACCESS_TAB4 DIALOG DISCARDABLE  0, 0, 165, 110
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | WS_BORDER | 
+                    WS_TABSTOP,5,20,152,81
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,75,5,82,15
+END
+
+IDD_SYNC_TERMINAL DIALOG DISCARDABLE  0, 0, 322, 200
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "단말기로 전송"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LIST_TERMINAL,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,14,20,228,149
+    PUSHBUTTON      "#종료",IDOK,255,42,58,18
+    PUSHBUTTON      "? ?",IDCANCEL,257,84,58,15,NOT WS_VISIBLE
+    GROUPBOX        "#단말기",IDC_FR_TERMINAL,7,7,243,186
+    DEFPUSHBUTTON   "#받기",IDC_BT_SEND,255,20,58,18
+    CONTROL         "#모든 기록 다시 받기",IDC_CHK_LOGTYPE,"Button",
+                    BS_AUTOCHECKBOX | NOT WS_VISIBLE | WS_TABSTOP,14,179,228,
+                    8
+END
+
+IDD_REG_ANTIPASSBACK DIALOG DISCARDABLE  0, 0, 211, 227
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#안티패스백"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "#추가",IDC_BT_REGIST,148,75,50,15
+    PUSHBUTTON      "#변경",IDC_BT_MODIFY,148,93,50,15
+    PUSHBUTTON      "#삭제",IDC_BT_DELETE,148,111,50,15
+    PUSHBUTTON      "#종료",IDC_BT_CLOSE,148,129,50,15
+    EDITTEXT        IDC_ED_CODE,71,24,88,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,71,43,88,12,ES_AUTOHSCROLL
+    LTEXT           "#이 름",IDC_ST_NAME,34,45,33,8
+    LTEXT           "#코 드",IDC_ST_CODE,34,26,33,8
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,9,74,129,137
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,9,9,189,54,BS_CENTER
+    RTEXT           "*",IDC_STATIC,22,26,8,8
+END
+
+IDD_LOG_SEARCH DIALOG DISCARDABLE  0, 0, 533, 433
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#기록 조회"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Tab1",IDC_TB_CTRL,"SysTabControl32",0x0,6,7,519,418
+END
+
+IDD_SET_OPTION DIALOG DISCARDABLE  0, 0, 409, 331
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#단말기 옵션 설정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "#??(&A)",IDC_BT_MODIFY,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,0,318,54,15
+    CONTROL         "#??(&C)",IDC_BT_CLOSE,"Button",BS_OWNERDRAW | NOT 
+                    WS_VISIBLE | WS_TABSTOP,54,317,54,15
+    CONTROL         "Tab1",IDC_TB_CTRL,"SysTabControl32",0x0,5,8,396,314
+END
+
+IDD_REG_COMPANY_INFO DIALOG DISCARDABLE  0, 0, 223, 262
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#회사 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Tab1",IDC_TB_CTRL,"SysTabControl32",0x0,7,8,208,246
+END
+
+IDD_EVENT_ALARM DIALOG DISCARDABLE  0, 0, 187, 75
+STYLE WS_CHILD | WS_BORDER
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#확인(&C)",IDOK,128,46,50,15,WS_GROUP
+END
+
+IDD_MAP_SET_TERMINAL DIALOG DISCARDABLE  0, 0, 511, 443
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#단말기 위치 지정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_CODE,51,14,27,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_NAME,130,14,88,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "#이미지 지정",IDC_BT_GETIMAGE,293,11,50,17
+    DEFPUSHBUTTON   "#등 록",IDC_BT_REGIST,346,11,50,17
+    PUSHBUTTON      "#수 정",IDC_BT_MODIFY,399,11,50,17
+    PUSHBUTTON      "#삭 제",IDC_BT_DELETE,452,11,50,17
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,10,38,119,396
+    CONTROL         "",IDC_ST_MAPDESIGN,"Static",SS_BLACKFRAME | SS_NOTIFY | 
+                    WS_BORDER,135,37,369,397
+    LTEXT           "#도면 이름",IDC_ST_NAME,85,16,41,8
+    LTEXT           "#도면 코드",IDC_ST_CODE,10,16,37,8
+END
+
+IDD_MAP_ITEM_TERMINAL DIALOG DISCARDABLE  0, 0, 171, 334
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "# 단말기 선택"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,6,12,157,282
+    DEFPUSHBUTTON   "#? ?",IDC_BT_SELECT,17,303,62,21
+    PUSHBUTTON      "#? ?",IDC_BT_CLOSE,91,303,62,21
+END
+
+IDD_MAP_ITEM_DRAWING DIALOG DISCARDABLE  0, 0, 171, 334
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "# 도면 선택"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,6,12,157,282
+    DEFPUSHBUTTON   "#? ?",IDC_BT_SELECT,17,303,62,21
+    PUSHBUTTON      "#? ?",IDC_BT_CLOSE,91,303,62,21
+END
+
+IDD_VIEW_MAPIMAGE DIALOG DISCARDABLE  0, 0, 345, 278
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "#이벤트 리스트",IDC_ST_EVENT,4,210,65,8
+    CONTROL         "List1",IDC_LC_EVENT,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | 
+                    WS_TABSTOP,6,221,332,49
+    LTEXT           "#단말기 위치 모니터링",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    CONTROL         "List1",IDC_LC_DRAWING,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,4,43,109,154
+    LTEXT           "#전체 도면 리스트",IDC_ST_DRAWING,5,31,65,8
+    CONTROL         "",IDC_MAP_DRAWING,"Static",SS_BLACKFRAME | SS_NOTIFY | 
+                    WS_BORDER,4,43,157,155
+    CONTROL         "",IDC_MAP_TERMINAL,"Static",SS_BLACKFRAME | SS_NOTIFY | 
+                    WS_BORDER,168,43,170,155
+    LTEXT           "#단말기 위치 이미지",IDC_ST_TERMINAL,171,31,65,8
+    PUSHBUTTON      "#항목 크기 초기화",IDC_BT_RESET_COLUMN,268,206,70,15
+END
+
+IDD_MAP_INFO_TERMINAL DIALOG DISCARDABLE  0, 0, 201, 303
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#단말기 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_ID,72,26,113,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_NAME,72,42,113,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CB_OFFICE,72,61,113,84,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDC_ED_PLACE,72,77,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_REMARK,72,93,113,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker1",IDC_DT_REGDATE,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,72,111,113,12
+    CONTROL         "#근태 관리",IDC_CH_FNWORK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,16,158,52,14
+    CONTROL         "#식수 관리",IDC_CH_FNMEAL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,76,156,52,14
+    CONTROL         "#출결 관리",IDC_CH_FNSCHOOL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,135,156,52,14
+    COMBOBOX        IDC_CB_AREAIN,75,212,113,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_AREAOUT,75,231,113,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "#등록일시",IDC_ST_REGDATE,12,113,58,8
+    LTEXT           "#사업장",IDC_ST_OFFICE,12,63,58,8
+    LTEXT           "#이 름",IDC_ST_NAME,19,42,46,8
+    GROUPBOX        "#기본 정보",IDC_FR_BASICTERMINAL,7,10,187,124,BS_CENTER
+    LTEXT           "#기타사항",IDC_ST_REMARK,12,95,58,8
+    GROUPBOX        "#안티패스백",IDC_FR_PASSBACK,7,191,187,73,BS_CENTER
+    LTEXT           "#구역입구",IDC_ST_AREAIN,15,217,58,8
+    LTEXT           "#구역출구",IDC_ST_AREAOUT,15,235,58,8
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,55,272,91,24
+    LTEXT           "#설치장소",IDC_ST_PLACE,12,79,58,8
+    GROUPBOX        "#기능 구분",IDC_FR_FUNCTION,7,140,187,41,BS_CENTER
+    LTEXT           "#ID",IDC_ST_ID,19,28,46,8
+    RTEXT           "*",IDC_STATIC,10,28,8,8
+    RTEXT           "*",IDC_STATIC,10,41,8,8
+END
+
+IDD_MAP_INFO_DRAWING DIALOG DISCARDABLE  0, 0, 175, 113
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#도면 등록 정보"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_CODE,72,26,87,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_NAME,72,42,87,12,ES_AUTOHSCROLL
+    LTEXT           "#이 름",IDC_ST_NAME,19,42,46,8
+    GROUPBOX        "#기본 정보",IDC_FR_BASICTERMINAL,7,10,161,53,BS_CENTER
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,39,77,91,24
+    LTEXT           "#Code",IDC_ST_CODE,19,28,46,8
+    RTEXT           "*",IDC_STATIC,10,28,8,8
+    RTEXT           "*",IDC_STATIC,10,41,8,8
+END
+
+IDD_MAP_SET_DRAWING DIALOG DISCARDABLE  0, 0, 385, 443
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#도면 위치 지정"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "#이미지 지정",IDC_BT_GETIMAGE,74,11,50,17
+    DEFPUSHBUTTON   "#저 장",IDC_BT_SAVE,271,11,46,17
+    PUSHBUTTON      "#삭 제",IDC_BT_DELETE,325,11,46,17
+    CONTROL         "",IDC_ST_MAPDESIGN,"Static",SS_BLACKFRAME | SS_NOTIFY | 
+                    WS_BORDER,8,37,369,397
+END
+
+IDD_SET_CSV_FORMAT DIALOG DISCARDABLE  0, 0, 291, 275
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#CSV 파일 포맷"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "List1",IDC_LC_ABLE,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,11,37,117,208
+    PUSHBUTTON      ">",IDC_BT_LISTADD1,132,65,24,16
+    PUSHBUTTON      "<",IDC_BT_LISTDEL1,132,82,24,16
+    PUSHBUTTON      ">>",IDC_BT_LISTADD2,132,106,24,16
+    PUSHBUTTON      "<<",IDC_BT_LISTDEL2,132,123,24,16
+    CONTROL         "List2",IDC_LC_SELECT,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,160,37,117,208
+    DEFPUSHBUTTON   "#적용",IDOK,161,255,59,15
+    PUSHBUTTON      "#취소",IDCANCEL,224,255,59,15
+    CTEXT           "#관리 가능한 단말기",IDC_ST_POSSIBLETID,11,25,117,11
+    CTEXT           "#관리 대상 단말기",IDC_ST_SELECTIONTID,160,25,117,11
+    GROUPBOX        "#관리 단말기 지정",IDC_FR_SETTING,6,15,277,236,
+                    BS_CENTER
+END
+
+IDD_NOTICE DIALOG DISCARDABLE  0, 0, 299, 246
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#공지 사항 전송"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_NOTICE,54,24,229,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker1",IDC_DT_DATE1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,54,41,73,12
+    CONTROL         "DateTimePicker2",IDC_DT_DATE2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,144,41,73,12
+    CONTROL         "DateTimePicker1",IDC_DT_TIME1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP | 0x8,54,59,52,
+                    12
+    CONTROL         "DateTimePicker2",IDC_DT_TIME2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | WS_TABSTOP | 0x8,124,59,52,
+                    12
+    CONTROL         "List1",IDC_LIST_TERMINAL,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,9,88,228,149
+    DEFPUSHBUTTON   "#설정",IDC_BT_SEND,241,88,50,17
+    PUSHBUTTON      "#초기화",IDC_BT_DELETE,241,107,50,17
+    PUSHBUTTON      "#닫기",IDOK,241,126,50,17
+    LTEXT           "#시간대",IDC_ST_TIMEZONE,16,61,33,8
+    LTEXT           "#메시지",IDC_ST_MESSAGE,16,26,33,8
+    GROUPBOX        "#입력 정보",IDC_FR_INPUTINFO,9,9,283,71,BS_CENTER
+    LTEXT           "~",IDC_STATIC,112,61,8,8
+    LTEXT           "#기간",IDC_ST_PERIOD,16,43,33,8
+    LTEXT           "~",IDC_STATIC,133,43,8,8
+END
+
+IDD_AC_TIMEZONE DIALOGEX 0, 0, 375, 177
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#타임존 추가"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    COMBOBOX        IDC_CB_TIMEZONE,36,7,91,63,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_NAME,162,7,91,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "#초기화",IDC_BT_INITIALIZE,318,7,50,14
+    DEFPUSHBUTTON   "#확인",IDOK,266,155,50,14
+    PUSHBUTTON      "#취소",IDCANCEL,319,155,50,14
+    CONTROL         "Progress1",IDC_PROGRESS1,"msctls_progress32",WS_BORDER | 
+                    WS_TABSTOP,7,135,363,11
+    LTEXT           "#코드",IDC_ST_CODE,7,9,23,8
+    LTEXT           "#시간대 1",IDC_ST_ZONE1,15,47,34,9
+    GROUPBOX        "#시간대 설정",IDC_FRAME_SETTIME,7,29,361,82
+    LTEXT           "#시간대 2",IDC_ST_ZONE2,15,61,34,9
+    LTEXT           "#시간대 3",IDC_ST_ZONE3,15,75,34,9
+    LTEXT           "#시간대 4",IDC_ST_ZONE4,15,89,34,9
+    LTEXT           "#시간대 5",IDC_ST_ZONE5,127,47,34,9
+    LTEXT           "#시간대 6",IDC_ST_ZONE6,127,61,34,9
+    LTEXT           "#시간대 7",IDC_ST_ZONE7,127,75,34,9
+    LTEXT           "#시간대 8",IDC_ST_ZONE8,127,89,34,9
+    LTEXT           "#시간대 9",IDC_ST_ZONE9,244,47,34,9
+    LTEXT           "#시간대 10",IDC_ST_ZONE10,244,61,34,9
+    LTEXT           "#시간대 11",IDC_ST_ZONE11,244,75,34,9
+    LTEXT           "#시간대 12",IDC_ST_ZONE12,244,89,34,9
+    LTEXT           "0",IDC_STATIC,7,126,8,8
+    LTEXT           "3",IDC_STATIC,51,126,8,8
+    LTEXT           "1",IDC_STATIC,22,126,8,8
+    LTEXT           "2",IDC_STATIC,36,126,8,8
+    LTEXT           "4",IDC_STATIC,66,126,8,8
+    LTEXT           "7",IDC_STATIC,110,126,8,8
+    LTEXT           "5",IDC_STATIC,81,126,8,8
+    LTEXT           "6",IDC_STATIC,96,126,8,8
+    LTEXT           "8",IDC_STATIC,125,126,8,8
+    LTEXT           "11",IDC_STATIC,168,126,8,8
+    LTEXT           "9",IDC_STATIC,140,126,8,8
+    LTEXT           "10",IDC_STATIC,153,126,8,8
+    LTEXT           "12",IDC_STATIC,183,126,8,8
+    LTEXT           "15",IDC_STATIC,228,126,8,8
+    LTEXT           "13",IDC_STATIC,198,126,8,8
+    LTEXT           "14",IDC_STATIC,213,126,8,8
+    LTEXT           "17",IDC_STATIC,257,126,8,8
+    LTEXT           "16",IDC_STATIC,242,126,8,8
+    LTEXT           "18",IDC_STATIC,272,126,8,8
+    LTEXT           "21",IDC_STATIC,319,126,8,8
+    LTEXT           "19",IDC_STATIC,287,126,8,8
+    LTEXT           "20",IDC_STATIC,303,126,8,8
+    LTEXT           "24",IDC_STATIC,363,126,8,8
+    LTEXT           "22",IDC_STATIC,333,126,8,8
+    LTEXT           "23",IDC_STATIC,348,126,8,8
+    CTEXT           "",IDC_ST_TZONE1,51,46,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE2,51,60,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE3,51,74,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE4,51,88,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE5,165,46,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE6,165,60,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE7,165,74,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE8,165,88,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE9,282,45,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE10,282,60,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE11,282,74,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    CTEXT           "",IDC_ST_TZONE12,282,88,68,11,SS_CENTERIMAGE,
+                    WS_EX_STATICEDGE
+    LTEXT           "#이름",IDC_ST_NAME,137,10,23,8
+END
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 243, 75
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#Remote Manager"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "#Version",IDC_MODEL_VERSION,44,11,133,8,SS_NOPREFIX
+    LTEXT           "#Copyright(c)",IDC_MAKE_COMPANY,44,56,192,8
+    DEFPUSHBUTTON   "#확인(&C)",IDOK,181,12,50,15,WS_GROUP
+    LTEXT           "#Library Version",IDC_FPLIB_VERSION,44,34,138,8
+END
+
+IDD_FIND_ITEM DIALOG DISCARDABLE  0, 0, 110, 23
+STYLE WS_CHILD | WS_BORDER
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#찾기",IDC_BT_FIND,81,5,25,15
+    EDITTEXT        IDC_EDIT1,3,5,77,14,ES_AUTOHSCROLL
+END
+
+IDD_EVENT_PEOPLE_COUNT DIALOG DISCARDABLE  0, 0, 311, 166
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "People Count"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "#확인(&C)",IDOK,242,137,60,15,NOT WS_VISIBLE | WS_GROUP
+    CONTROL         "People Count",IDC_CHART,"MFC_NSChartCtrl",WS_BORDER | 
+                    WS_TABSTOP,5,7,230,145
+    GROUPBOX        "Chart style",IDC_STATIC,242,5,60,40,WS_GROUP
+    CONTROL         "Pie Chart",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,247,
+                    15,45,10
+    CONTROL         "Bar Chart",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,247,
+                    30,45,10
+    GROUPBOX        "Chart colors",IDC_STATIC,242,55,60,55,WS_GROUP
+    CONTROL         "Gray scale",IDC_RADIO3,"Button",BS_AUTORADIOBUTTON,247,
+                    65,49,10
+    CONTROL         "Simple",IDC_RADIO4,"Button",BS_AUTORADIOBUTTON,247,80,
+                    37,10
+    CONTROL         "Custom",IDC_RADIO5,"Button",BS_AUTORADIOBUTTON,247,96,
+                    39,10
+END
+
+IDD_INFO_EMPLOYE DIALOGEX 0, 0, 431, 368
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "#사원 등록"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_ED_ID,71,26,113,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_NAME,71,43,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_UNIQUE,71,60,113,12,ES_AUTOHSCROLL
+    COMBOBOX        IDC_CB_OFFICE,71,77,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_POST,71,94,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_STAFF,71,111,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_AUTHORITY,71,128,113,119,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_ACCESSGROUP,71,145,113,119,CBS_DROPDOWNLIST | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_WORK,71,162,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_MEAL,71,179,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_MONEY,71,196,113,119,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_PHONE,71,213,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_EMAIL,71,230,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_ADDRESS,71,247,113,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_ED_REMARK,71,264,113,12,ES_AUTOHSCROLL
+    CONTROL         "DateTimePicker1",IDC_DT_REGDATE,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | DTS_UPDOWN | DTS_LONGDATEFORMAT | 
+                    WS_TABSTOP,71,281,113,12
+    COMBOBOX        IDC_CB_OPTDATELIMIT,203,26,85,119,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "DateTimePicker1",IDC_DT_DATE1,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,290,26,55,12
+    CONTROL         "DateTimePicker2",IDC_DT_DATE2,"SysDateTimePick32",
+                    DTS_RIGHTALIGN | WS_TABSTOP,357,26,55,12
+    COMBOBOX        IDC_CB_ACCESSTYPE,203,67,117,119,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_REGISTLEVEL,255,105,66,67,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_VERIFYLEVEL,255,121,67,67,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "#1:N 인증 허용",IDC_CH_IDENTIFY,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,203,145,64,8
+    PUSHBUTTON      "#지문등록(&F)",IDC_BT_FPINPUT,268,140,55,15
+    EDITTEXT        IDC_ED_PWD0,270,187,53,12,ES_PASSWORD | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_PWD1,270,201,53,12,ES_PASSWORD | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_CARDNUM,203,237,143,12,ES_UPPERCASE | 
+                    ES_AUTOHSCROLL
+    CONTROL         "List1",IDC_LC_CARDNUM,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_SORTASCENDING | LVS_NOCOLUMNHEADER | 
+                    WS_BORDER | WS_TABSTOP,203,253,142,60
+    PUSHBUTTON      "#카드 읽기",IDC_BT_CARD_READ,361,241,55,15
+    PUSHBUTTON      "#추가",IDC_BT_CARD_INSERT,361,266,55,15
+    PUSHBUTTON      "#삭제",IDC_BT_CARD_DELETE,361,293,55,15
+    CONTROL         "",IDC_PICTURE,"Static",SS_BLACKFRAME,340,68,77,117
+    PUSHBUTTON      "#추가(&P)",IDC_BT_REGPICTURE,342,190,36,15
+    PUSHBUTTON      "#삭제(&U)",IDC_BT_DELPICTURE,381,190,36,15
+    PUSHBUTTON      "#종료(&C)",IDC_BT_CLOSE,340,344,82,15
+    GROUPBOX        "#인증방식 선택",IDC_FR_METHOD,197,53,132,32,BS_CENTER
+    GROUPBOX        "#지문 정보",IDC_FR_FP,197,91,134,73,BS_CENTER
+    GROUPBOX        "#비밀번호 정보",IDC_FR_PW,197,170,134,51,BS_CENTER
+    LTEXT           "#비밀번호 입력",IDC_ST_PWD0,203,189,65,8
+    LTEXT           "#비밀번호 확인",IDC_ST_PWD1,203,204,65,8
+    LTEXT           "#ID",IDC_ST_ID,16,29,46,8
+    LTEXT           "#부서",IDC_ST_POST,12,96,57,8
+    LTEXT           "#직위",IDC_ST_STAFF,12,113,57,8
+    LTEXT           "#이름",IDC_ST_NAME,16,45,46,8
+    LTEXT           "#전화번호",IDC_ST_PHONE,12,215,57,8
+    LTEXT           "#사원번호",IDC_ST_UNIQUE,12,62,57,8,NOT WS_GROUP
+    LTEXT           "#등록 일시",IDC_ST_REGDATE,12,283,57,8
+    LTEXT           "#기타 사항",IDC_ST_REMARK,12,266,57,8,NOT WS_GROUP
+    LTEXT           "~",IDC_STATIC,347,27,8,12
+    LTEXT           "#인증 Level",IDC_ST_VERIFYLEVEL,203,123,51,8
+    LTEXT           "#등록 Level",IDC_ST_REGISTLEVEL,203,107,51,8
+    GROUPBOX        "#카드 정보",IDC_FR_CARD,197,226,224,95,BS_CENTER
+    GROUPBOX        "#기본정보",IDC_FR_BASICEMPLOYE,6,11,187,325,BS_CENTER
+    GROUPBOX        "#?? ??",IDC_FR_PICTURE,336,54,86,167,BS_CENTER
+    LTEXT           "#관리권한",IDC_ST_AUTHORITY,12,130,57,8,NOT WS_GROUP
+    LTEXT           "#사업장",IDC_ST_BRANCH,12,79,57,8
+    LTEXT           "#근태코드",IDC_ST_WORK,12,164,57,8,NOT WS_GROUP
+    LTEXT           "#식수코드",IDC_ST_MEAL,12,181,57,8,NOT WS_GROUP
+    LTEXT           "#시급코드",IDC_ST_MONEY,12,198,57,8,NOT WS_GROUP
+    LTEXT           "#EMail 주소",IDC_ST_EMAIL,12,232,57,8,NOT WS_GROUP
+    LTEXT           "#거주 주소",IDC_ST_ADDRESS,12,249,57,8,NOT WS_GROUP
+    LTEXT           "#출입그룹",IDC_ST_ACCESSGROUP,12,147,57,8
+    GROUPBOX        "#규제 기간 설정",IDC_FR_PERIOD,197,12,225,35,BS_CENTER | 
+                    BS_NOTIFY | WS_GROUP,WS_EX_RIGHT
+    PUSHBUTTON      "#프로세스(&P)",IDC_BT_PROCESS,254,344,82,15
+    RTEXT           "*",IDC_STATIC,7,29,8,8
+    RTEXT           "*",IDC_STATIC,7,45,8,8
+    LTEXT           "#현재위치",IDC_ST_LOCATION,12,299,57,8,NOT WS_GROUP
+    COMBOBOX        IDC_CB_PASSBACKSTATUS,71,296,113,84,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "#??(&P)",IDC_BT_MODIFYSTATUS,154,340,31,15,NOT 
+                    WS_VISIBLE
+    CONTROL         "#공지사항",IDC_CH_NOTICE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,12,315,57,8
+    EDITTEXT        IDC_ED_NOTICE,71,314,113,12,ES_AUTOHSCROLL
+END
+
+IDD_VIEW_PEOPLE_COUNT DIALOG DISCARDABLE  0, 0, 299, 271
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "People Count",IDC_ST_VIEW_TITLE,0,0,200,20,
+                    SS_CENTERIMAGE
+    CONTROL         "Tab1",IDC_TAB,"SysTabControl32",0x0,5,25,289,152
+    LTEXT           "Store List",IDC_ST_TERMINAL,4,186,65,8
+    CONTROL         "List1",IDC_LC_TERMINAL,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,4,197,289,69
+    PUSHBUTTON      "Apply",IDC_BT_APPLY,223,181,70,15
+END
+
+IDD_PEOPLE_COUNT_TAB1 DIALOG DISCARDABLE  0, 0, 291, 235
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "",IDC_GRAPH_FRAME,"Static",SS_BLACKRECT | SS_NOTIFY,4,8,
+                    284,221
+END
+
+IDD_PEOPLE_COUNT_TAB2 DIALOG DISCARDABLE  0, 0, 274, 254
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "",IDC_STATIC1,"Static",SS_BLACKRECT,6,6,131,119
+    CONTROL         "",IDC_STATIC2,"Static",SS_BLACKRECT,138,6,131,119
+    CONTROL         "",IDC_STATIC3,"Static",SS_BLACKRECT,6,127,131,119
+    CONTROL         "",IDC_STATIC4,"Static",SS_BLACKRECT,138,127,131,119
+END
+
+IDD_PEOPLE_COUNT_TAB3 DIALOG DISCARDABLE  0, 0, 291, 267
+STYLE DS_MODALFRAME | WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_POPUP_TERMINAL MENU DISCARDABLE 
+BEGIN
+    POPUP "#Popup"
+    BEGIN
+        MENUITEM "#출입문 열기(&O)",            IDM_OPEN
+    END
+END
+
+IDR_POPUP_SYSTRAY MENU DISCARDABLE 
+BEGIN
+    POPUP "#Popup"
+    BEGIN
+        MENUITEM "#활성화(&A)",                 IDM_ACTIVE
+        MENUITEM "#종료(&X)",                   IDM_EXIT
+    END
+END
+
+IDR_MAINFRAME MENU DISCARDABLE 
+BEGIN
+    POPUP "#시스템(&S)"
+    BEGIN
+        MENUITEM "#마스터 비밀번호 변경(&M)",   IDM_MASTER_MODIFY
+        MENUITEM "#데이터베이스 백업(&B)",      IDM_DB_BACKUP
+        MENUITEM SEPARATOR
+        MENUITEM "#종료(&X)",                   IDM_EXIT
+    END
+    POPUP "#자료관리(&D)"
+    BEGIN
+        MENUITEM "#로그 관리(&L)",              IDM_MANAGEMENT_LOG
+        MENUITEM SEPARATOR
+        MENUITEM "#회사 정보 관리(&C)",         IDM_REG_COMPANY_INFO
+        MENUITEM "#공휴일 관리(&H)",            IDM_REG_HOLIDAY
+        MENUITEM "#관리 권한 관리(&A)",         IDM_REG_AUTHORITY
+        MENUITEM "#안티패스백 관리(&B)",        IDM_REG_ANTIPASSBACK
+        MENUITEM SEPARATOR
+        MENUITEM "#사용자 가져오기",            IDM_IMPORT_USER
+    END
+    POPUP "#도구(&T)"
+    BEGIN
+        MENUITEM "#카드 레이아웃 설정(&C)",     IDM_SET_CARDLAYOUT
+        MENUITEM "#스마트 카드 발행(&I)",       IDM_CREATE_FPCARD
+        MENUITEM "#공지 사항 전송",             IDM_NOTICE_SEND
+        MENUITEM SEPARATOR
+        MENUITEM "#환경 설정(&L)",              IDM_SET_OPTION
+    END
+    POPUP "#기타(&O)"
+    BEGIN
+        MENUITEM "#트레이아이콘(&T)",           IDM_TRAYICON
+    END
+    POPUP "#도움말(&H)"
+    BEGIN
+        MENUITEM "#프로그램 도움말(&H)",        IDM_HELP
+        MENUITEM "#프로그램 정보(&I)",          IDM_ABOUT
+    END
+END
+
+IDR_POPUP_VIEW MENU DISCARDABLE 
+BEGIN
+    POPUP "#Result"
+    BEGIN
+        MENUITEM "#???? ???",                   IDM_MONITOR_INITIAL
+        MENUITEM "#???? ??",                    IDM_RESULT_SEARCH
+        MENUITEM "#??? ?? ??",                  IDM_CLIENT_LOG
+        MENUITEM "#??? ???? ??(&L)",            IDM_TERMINAL_LOG
+        MENUITEM "#??? ????? ??(&W)",           IDM_DOWN_WAITLIST
+        MENUITEM "#?? ???? ??(&A)",             IDM_AUDIT_SERVER
+        MENUITEM "#??? ???? ??(&T)",            IDM_AUDIT_TERMINAL
+    END
+    POPUP "#Terminal"
+    BEGIN
+        MENUITEM "#??? ??",                     IDM_TERMINAL_INSERT
+        MENUITEM "#??? ??",                     IDM_TERMINAL_MODIFY
+        MENUITEM "#??? ??",                     IDM_TERMINAL_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "#??? ?? ??(&C)",              IDM_SET_TERMINAL
+        MENUITEM "#??? ????(&F)",               IDM_FW_DOWNLOAD
+        MENUITEM "#?? ??? ??(&A)",              IDM_SET_ADMIN
+        MENUITEM "#??? ??? ???",                IDM_USER_DOWNLOAD
+    END
+    POPUP "#Employe"
+    BEGIN
+        MENUITEM "#?? ??",                      IDM_EMPLOYE_INSERT
+        MENUITEM "#?? ??",                      IDM_EMPLOYE_MODIFY
+        MENUITEM "#?? ??",                      IDM_EMPLOYE_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "?? ??? ??",                   IDM_TERMINAL_USER_MGR
+    END
+    POPUP "#Visitor"
+    BEGIN
+        MENUITEM "#??? ??",                     IDM_VISITOR_INSERT
+        MENUITEM "#??? ??",                     IDM_VISITOR_MODIFY
+        MENUITEM "#??? ??",                     IDM_VISITOR_DELETE
+        MENUITEM "#?? ??",                      IDM_VISITOR_FINISH
+        MENUITEM SEPARATOR
+    END
+    POPUP "After"
+    BEGIN
+        MENUITEM "#??? ????? ??(&U)",           IDM_TERMINAL_USER
+    END
+    POPUP "#Access"
+    BEGIN
+        MENUITEM "#??? ??",                     IDM_AC_TIMEZONE
+        MENUITEM "#???? ??",                    IDM_AC_ACCESSTIME
+        MENUITEM "#???? ??",                    IDM_AC_ACCESSAREA
+        MENUITEM "#???? ??",                    IDM_AC_ACCESSGROUP
+        MENUITEM "#??",                         IDM_AC_DELETE
+        MENUITEM SEPARATOR
+        MENUITEM "#???? ??",                    IDM_AC_DOWNLOAD
+        MENUITEM SEPARATOR
+    END
+    POPUP "#Log"
+    BEGIN
+        MENUITEM "#?? ?? ??",                   IDM_NEWACCESSLOG_UPLOAD
+        MENUITEM "#Audit ?? ??",                IDM_NEWAUDITLOG_UPLOAD
+    END
+    POPUP "#MAP"
+    BEGIN
+        MENUITEM "#??? ?? ??",                  IDM_MAP_SET_TERMINAL
+        MENUITEM "#?? ?? ??",                   IDM_MAP_SET_DRAWING
+    END
+    MENUITEM "",                            65535
+    POPUP "#People Count"
+    BEGIN
+        MENUITEM "#Real-Time Chart",            IDM_PC_REALTIME_CHART
+        MENUITEM "#Visit Trend",                IDM_PC_VISITOR_TREND
+        MENUITEM "#Annual Trend",               IDM_PC_ANNUAL_TREND
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_SET_TERMINAL_CFG4 DLGINIT
+BEGIN
+    IDC_CB_HOLIDAY, 0x403, 2, 0
+0x0031, 
+    IDC_CB_HOLIDAY, 0x403, 2, 0
+0x0032, 
+    IDC_CB_HOLIDAY, 0x403, 2, 0
+0x0033, 
+    0
+END
+
+IDD_SET_TERMINAL_CFG2 DLGINIT
+BEGIN
+    IDC_CONNECT_MODE, 0x403, 3, 0
+0x534e, "\000" 
+    IDC_CONNECT_MODE, 0x403, 3, 0
+0x4e53, "\000" 
+    IDC_CONNECT_MODE, 0x403, 3, 0
+0x4f4e, "\000" 
+    0
+END
+
+IDD_SET_TERMINAL_CFG1 DLGINIT
+BEGIN
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0030, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0031, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0032, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0033, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0034, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0035, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0036, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0037, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0038, 
+    IDC_CB_VOLUME, 0x403, 2, 0
+0x0039, 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3031, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3131, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3231, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3331, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3431, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3531, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3631, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3731, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3831, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3931, "\000" 
+    IDC_CB_VOLUME, 0x403, 3, 0
+0x3032, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// 24
+//
+
+1                       24      DISCARDABLE     "res\\VrdCert_eng.exe.manifest"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "AceAccess\n\nAceAcc\n\n\nAceAccess.Document\nAceAcc Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "Remote Manager"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_NEW             "? ??? ?????\n? ??"
+    ID_FILE_OPEN            "?? ??? ???\n??"
+    ID_FILE_CLOSE           "?? ?? ??? ????\n??"
+    ID_FILE_SAVE            "?? ?? ??? ?????\n??"
+    ID_FILE_SAVE_AS         "?? ?? ??? ?? ???? ?????\n?? ???? ??"
+    ID_FILE_PAGE_SETUP      "?? ??? ?????\n? ??"
+    ID_FILE_PRINT_SETUP     "???? ?? ??? ?????\n?? ??"
+    ID_FILE_PRINT           "?? ?? ??? ?????\n??"
+    ID_FILE_PRINT_PREVIEW   "? ??? ?????\n?? ?? ??"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_APP_ABOUT            "???? ??? ?? ??, ??? ??? ?????\n??"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "? ??? ???"
+    ID_FILE_MRU_FILE2       "? ??? ???"
+    ID_FILE_MRU_FILE3       "? ??? ???"
+    ID_FILE_MRU_FILE4       "? ??? ???"
+    ID_FILE_MRU_FILE5       "? ??? ???"
+    ID_FILE_MRU_FILE6       "? ??? ???"
+    ID_FILE_MRU_FILE7       "? ??? ???"
+    ID_FILE_MRU_FILE8       "? ??? ???"
+    ID_FILE_MRU_FILE9       "? ??? ???"
+    ID_FILE_MRU_FILE10      "? ??? ???"
+    ID_FILE_MRU_FILE11      "? ??? ???"
+    ID_FILE_MRU_FILE12      "? ??? ???"
+    ID_FILE_MRU_FILE13      "? ??? ???"
+    ID_FILE_MRU_FILE14      "? ??? ???"
+    ID_FILE_MRU_FILE15      "? ??? ???"
+    ID_FILE_MRU_FILE16      "? ??? ???"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_NEXT_PANE            "?? ??? ?????\n?? ?"
+    ID_PREV_PANE            "?? ??? ?????\n?? ?"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "?? ?? ?? ????\n???"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_EDIT_CLEAR           "?? ??? ????\n???"
+    ID_EDIT_CLEAR_ALL       "?? ?? ????\n?? ???"
+    ID_EDIT_COPY            "?? ??? ???? ????? ????\n??"
+    ID_EDIT_CUT             "?? ??? ???? ????? ????\n????"
+    ID_EDIT_FIND            "??? ???? ????\n??"
+    ID_EDIT_PASTE           "????? ??? ?? ????\n????"
+    ID_EDIT_REPEAT          "????? ??? ??? ?????\n??"
+    ID_EDIT_REPLACE         "??? ???? ?? ???? ????\n???"
+    ID_EDIT_SELECT_ALL      "?? ??? ?????\n?? ??"
+    ID_EDIT_UNDO            "????? ? ??? ?????\n?? ??"
+    ID_EDIT_REDO            "??? ??? ??? ?? ?????\n?? ??"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "?? ??? ???? ????\n?? ?? ??"
+    ID_VIEW_STATUS_BAR      "?? ???? ????? ????\n?? ??? ??"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "?? ??? ?????"
+    AFX_IDS_SCMOVE          "?? ??? ?????"
+    AFX_IDS_SCMINIMIZE      "?? ????? ??? ?????"
+    AFX_IDS_SCMAXIMIZE      "?? ?? ??? ?????"
+    AFX_IDS_SCNEXTWINDOW    "?? ?? ??? ?????"
+    AFX_IDS_SCPREVWINDOW    "?? ?? ??? ?????"
+    AFX_IDS_SCCLOSE         "?? ?? ?? ?? ??? ??? ???? ????"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "?? ?? ??? ?????"
+    AFX_IDS_SCTASKLIST      "?? ??? ??????"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_PREVIEW_CLOSE   "?? ?? ?? ??? ????\n?? ?? ??"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\AceAccess.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#include "l.kor\afxprint.rc"        // printing/print preview resources
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

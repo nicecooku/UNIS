@@ -1,0 +1,396 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Korean resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\WiegandFormat.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\WiegandFormat.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BMP_SIDEIMAGE       BITMAP  DISCARDABLE     "res\\SideImage.bmp"
+#endif    // Korean resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_WIEGANDFORMAT_DIALOG DIALOGEX 0, 0, 397, 405
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "WiegandFormat v1.2.0.0"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Tab1",IDC_TB_CTRL,"SysTabControl32",0x0,68,2,329,403
+    CONTROL         129,IDC_STATIC,"Static",SS_BITMAP | SS_REALSIZEIMAGE | 
+                    WS_BORDER,0,0,67,440
+END
+
+IDD_SET_WIEGAND_OUT DIALOGEX 0, 0, 327, 385
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "&Open",IDC_BT_OPEN,90,367,64,16
+    COMBOBOX        IDC_CB_BIT_LENGTH,83,29,95,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_PORT_STATE,83,44,95,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_SEND_FAIL,83,59,95,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_BYPASS,83,73,95,61,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    COMBOBOX        IDC_CB_CUSTOM,267,22,41,265,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_SITE_CODE,267,37,41,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_FAIL_DATA,267,51,41,12,ES_AUTOHSCROLL | ES_NUMBER
+    EDITTEXT        IDC_ED_INTERVAL_TIME,267,65,41,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_WIDTH_TIME,267,78,41,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    PUSHBUTTON      "&Save",IDC_BT_SAVE,156,367,64,16
+    PUSHBUTTON      "S",IDC_BT_FIELD_SITE,247,119,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "D",IDC_BT_FIELD_DATA,247,137,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "O",IDC_BT_FIELD_ODD,247,190,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "E",IDC_BT_FIELD_EVEN,247,207,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "0",IDC_BT_FIELD_FIX0,247,156,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "1",IDC_BT_FIELD_FIX1,247,172,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    RTEXT           "Bit Length",IDC_ST_BIT_LENGTH,10,33,68,8
+    GROUPBOX        "< Basic Info >",IDC_FR_BASIC,6,11,312,85,BS_CENTER
+    GROUPBOX        "< Set Field >",IDC_FR_SET_FIELD,6,102,235,128,BS_CENTER,
+                    WS_EX_TRANSPARENT
+    GROUPBOX        "< Set Parity >",IDC_FR_SET_PARITY,6,236,235,128,
+                    BS_CENTER,WS_EX_TRANSPARENT
+    LTEXT           "16",IDC_ST_FIELD_R1,226,115,14,12,SS_CENTERIMAGE
+    LTEXT           "32",IDC_ST_FIELD_R2,226,129,14,12,SS_CENTERIMAGE
+    LTEXT           "48",IDC_ST_FIELD_R3,226,143,14,12,SS_CENTERIMAGE
+    LTEXT           "64",IDC_ST_FIELD_R4,226,156,14,12,SS_CENTERIMAGE
+    LTEXT           "80",IDC_ST_FIELD_R5,226,171,14,12,SS_CENTERIMAGE
+    LTEXT           "96",IDC_ST_FIELD_R6,226,185,14,12,SS_CENTERIMAGE
+    LTEXT           "112",IDC_ST_FIELD_R7,226,199,14,12,SS_CENTERIMAGE
+    LTEXT           "128",IDC_ST_FIELD_R8,226,212,14,12,SS_CENTERIMAGE
+    RTEXT           "1",IDC_ST_FIELD_L1,6,115,14,12,SS_CENTERIMAGE
+    RTEXT           "17",IDC_ST_FIELD_L2,6,129,14,12,SS_CENTERIMAGE
+    RTEXT           "33",IDC_ST_FIELD_L3,6,143,14,12,SS_CENTERIMAGE
+    RTEXT           "49",IDC_ST_FIELD_L4,6,156,14,12,SS_CENTERIMAGE
+    RTEXT           "65",IDC_ST_FIELD_L5,6,171,14,12,SS_CENTERIMAGE
+    RTEXT           "81",IDC_ST_FIELD_L6,6,185,14,12,SS_CENTERIMAGE
+    RTEXT           "97",IDC_ST_FIELD_L7,6,199,14,12,SS_CENTERIMAGE
+    RTEXT           "113",IDC_ST_FIELD_L8,6,212,14,12,SS_CENTERIMAGE
+    LTEXT           "16",IDC_ST_PARITY_R1,226,249,14,12,SS_CENTERIMAGE
+    LTEXT           "32",IDC_ST_PARITY_R2,226,263,14,12,SS_CENTERIMAGE
+    LTEXT           "48",IDC_ST_PARITY_R3,226,276,14,12,SS_CENTERIMAGE
+    LTEXT           "64",IDC_ST_PARITY_R4,226,289,14,12,SS_CENTERIMAGE
+    LTEXT           "80",IDC_ST_PARITY_R5,226,305,14,12,SS_CENTERIMAGE
+    LTEXT           "96",IDC_ST_PARITY_R6,226,319,14,12,SS_CENTERIMAGE
+    LTEXT           "112",IDC_ST_PARITY_R7,226,332,14,12,SS_CENTERIMAGE
+    LTEXT           "128",IDC_ST_PARITY_R8,226,345,14,12,SS_CENTERIMAGE
+    RTEXT           "1",IDC_ST_PARITY_L1,6,249,14,12,SS_CENTERIMAGE
+    RTEXT           "17",IDC_ST_PARITY_L2,6,263,14,12,SS_CENTERIMAGE
+    RTEXT           "33",IDC_ST_PARITY_L3,6,276,14,12,SS_CENTERIMAGE
+    RTEXT           "49",IDC_ST_PARITY_L4,6,289,14,12,SS_CENTERIMAGE
+    RTEXT           "65",IDC_ST_PARITY_L5,6,305,14,12,SS_CENTERIMAGE
+    RTEXT           "81",IDC_ST_PARITY_L6,6,319,14,12,SS_CENTERIMAGE
+    RTEXT           "97",IDC_ST_PARITY_L7,6,332,14,12,SS_CENTERIMAGE
+    RTEXT           "113",IDC_ST_PARITY_L8,6,345,14,12,SS_CENTERIMAGE
+    GROUPBOX        "< Field Type >",IDC_FR_FIELD_TYPE,243,102,76,128,
+                    BS_CENTER,WS_EX_TRANSPARENT
+    RTEXT           "Port State",IDC_ST_PORT_STATE,10,48,68,8
+    RTEXT           "Send Fail",IDC_ST_SEND_FAIL,10,62,68,8
+    RTEXT           "Output Type",IDC_ST_BYPASS,10,76,68,8
+    RTEXT           "Interval Time(us)",IDC_ST_INTERVAL_TIME,182,67,80,8
+    RTEXT           "Width Time(us)",IDC_ST_WIDTH_TIME,182,81,80,8
+    RTEXT           "Fail Data",IDC_ST_FAIL_DATA,182,52,80,8
+    RTEXT           "Site Code",IDC_ST_SITE_CODE,182,40,80,8
+    RTEXT           "Custom Size",IDC_ST_CUSTOM_SIZE,182,25,80,8
+    LTEXT           "Site Code",IDC_ST_FIELD_SITE,261,121,57,8
+    LTEXT           "Data(ID)",IDC_ST_FIELD_DATA,261,140,57,8
+    LTEXT           "Odd Parity",IDC_ST_FIELD_ODD,261,191,57,8
+    LTEXT           "Even Parity",IDC_ST_FIELD_EVEN,261,209,57,8
+    LTEXT           "Fixed 0",IDC_ST_FIELD_FIX0,261,158,57,8
+    LTEXT           "Fixed 1",IDC_ST_FIELD_FIX1,261,175,57,8
+END
+
+IDD_SET_WIEGAND_IN DIALOGEX 0, 0, 327, 385
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "&Open",IDC_BT_OPEN,90,367,64,16
+    COMBOBOX        IDC_CB_BIT_LENGTH,85,32,95,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_PORT_STATE,85,49,95,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_CB_CUSTOM,262,28,48,265,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_INTERVAL_TIME,262,43,48,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_ED_WIDTH_TIME,262,57,48,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    PUSHBUTTON      "&Save",IDC_BT_SAVE,156,367,64,16
+    PUSHBUTTON      "",IDC_BT_FIELD_UNUSED,248,111,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "1",IDC_BT_FIELD_CARD1,248,125,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "2",IDC_BT_FIELD_CARD2,248,140,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "3",IDC_BT_FIELD_CARD3,248,154,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "4",IDC_BT_FIELD_CARD4,248,168,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "5",IDC_BT_FIELD_CARD5,248,181,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "O",IDC_BT_FIELD_ODD,248,196,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    PUSHBUTTON      "E",IDC_BT_FIELD_EVEN,248,210,11,12,BS_CENTER | 
+                    BS_VCENTER | BS_FLAT | NOT WS_TABSTOP
+    COMBOBOX        IDC_CB_CARD_TYPE,249,266,64,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_ED_DIGIT_SIZE,250,302,64,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    COMBOBOX        IDC_CB_BIT_ORDER,249,339,64,61,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    RTEXT           "Bit Length",IDC_ST_BIT_LENGTH,12,36,68,8
+    GROUPBOX        "< Basic Info >",IDC_FR_BASIC,8,10,312,79,BS_CENTER
+    GROUPBOX        "< Set Field >",IDC_FR_SET_FIELD,7,98,235,128,BS_CENTER,
+                    WS_EX_TRANSPARENT
+    GROUPBOX        "< Set Parity >",IDC_FR_SET_PARITY,7,233,235,128,
+                    BS_CENTER,WS_EX_TRANSPARENT
+    LTEXT           "16",IDC_ST_FIELD_R1,227,111,14,12,SS_CENTERIMAGE
+    LTEXT           "32",IDC_ST_FIELD_R2,227,125,14,12,SS_CENTERIMAGE
+    LTEXT           "48",IDC_ST_FIELD_R3,227,139,14,12,SS_CENTERIMAGE
+    LTEXT           "64",IDC_ST_FIELD_R4,227,152,14,12,SS_CENTERIMAGE
+    LTEXT           "80",IDC_ST_FIELD_R5,227,167,14,12,SS_CENTERIMAGE
+    LTEXT           "96",IDC_ST_FIELD_R6,227,181,14,12,SS_CENTERIMAGE
+    LTEXT           "112",IDC_ST_FIELD_R7,227,195,14,12,SS_CENTERIMAGE
+    LTEXT           "128",IDC_ST_FIELD_R8,227,208,14,12,SS_CENTERIMAGE
+    RTEXT           "1",IDC_ST_FIELD_L1,7,111,14,12,SS_CENTERIMAGE
+    RTEXT           "17",IDC_ST_FIELD_L2,7,125,14,12,SS_CENTERIMAGE
+    RTEXT           "33",IDC_ST_FIELD_L3,7,139,14,12,SS_CENTERIMAGE
+    RTEXT           "49",IDC_ST_FIELD_L4,7,152,14,12,SS_CENTERIMAGE
+    RTEXT           "65",IDC_ST_FIELD_L5,7,167,14,12,SS_CENTERIMAGE
+    RTEXT           "81",IDC_ST_FIELD_L6,7,181,14,12,SS_CENTERIMAGE
+    RTEXT           "97",IDC_ST_FIELD_L7,7,195,14,12,SS_CENTERIMAGE
+    RTEXT           "113",IDC_ST_FIELD_L8,7,208,14,12,SS_CENTERIMAGE
+    LTEXT           "16",IDC_ST_PARITY_R1,227,246,14,12,SS_CENTERIMAGE
+    LTEXT           "32",IDC_ST_PARITY_R2,227,259,14,12,SS_CENTERIMAGE
+    LTEXT           "48",IDC_ST_PARITY_R3,227,274,14,12,SS_CENTERIMAGE
+    LTEXT           "64",IDC_ST_PARITY_R4,227,286,14,12,SS_CENTERIMAGE
+    LTEXT           "80",IDC_ST_PARITY_R5,227,302,14,12,SS_CENTERIMAGE
+    LTEXT           "96",IDC_ST_PARITY_R6,227,315,14,12,SS_CENTERIMAGE
+    LTEXT           "112",IDC_ST_PARITY_R7,227,330,14,12,SS_CENTERIMAGE
+    LTEXT           "128",IDC_ST_PARITY_R8,227,342,14,12,SS_CENTERIMAGE
+    RTEXT           "1",IDC_ST_PARITY_L1,7,246,14,12,SS_CENTERIMAGE
+    RTEXT           "17",IDC_ST_PARITY_L2,7,259,14,12,SS_CENTERIMAGE
+    RTEXT           "33",IDC_ST_PARITY_L3,7,274,14,12,SS_CENTERIMAGE
+    RTEXT           "49",IDC_ST_PARITY_L4,7,286,14,12,SS_CENTERIMAGE
+    RTEXT           "65",IDC_ST_PARITY_L5,7,302,14,12,SS_CENTERIMAGE
+    RTEXT           "81",IDC_ST_PARITY_L6,7,315,14,12,SS_CENTERIMAGE
+    RTEXT           "97",IDC_ST_PARITY_L7,7,330,14,12,SS_CENTERIMAGE
+    RTEXT           "113",IDC_ST_PARITY_L8,7,342,14,12,SS_CENTERIMAGE
+    GROUPBOX        "< Field Type >",IDC_FR_FIELD_TYPE,244,98,76,128,
+                    BS_CENTER,WS_EX_TRANSPARENT
+    RTEXT           "Port State",IDC_ST_PORT_STATE,12,52,68,8
+    RTEXT           "Interval Time(us)",IDC_ST_INTERVAL_TIME,189,46,68,8
+    RTEXT           "Width Time(us)",IDC_ST_WIDTH_TIME,189,60,68,8
+    RTEXT           "Custom Size",IDC_ST_CUSTOM_SIZE,189,32,68,8
+    LTEXT           "Unused",IDC_ST_FIELD_UNUSED,262,112,57,8
+    LTEXT           "Odd Parity",IDC_ST_FIELD_ODD,263,197,57,8
+    LTEXT           "Even Parity",IDC_ST_FIELD_EVEN_PARITY,263,212,57,8
+    LTEXT           "Card Data 1",IDC_ST_FIELD_CARD1,263,128,57,8
+    LTEXT           "Card Data 2",IDC_ST_FIELD_CARD2,263,141,57,8
+    LTEXT           "Card Data 3",IDC_ST_FIELD_CARD3,263,156,57,8
+    LTEXT           "Card Data 4",IDC_ST_FIELD_CARD4,263,170,57,8
+    LTEXT           "Card Data 5",IDC_ST_FIELD_CARD5,263,184,57,8
+    GROUPBOX        "< Card Data >",IDC_FR_CARD_DATA,244,233,76,128,
+                    BS_CENTER,WS_EX_TRANSPARENT
+    LTEXT           "Data Type",IDC_ST_CARD_TYPE,250,250,64,8
+    LTEXT           "Digit Size",IDC_ST_DIGIT_SIZE,250,288,64,8
+    LTEXT           "Bit Order",IDC_ST_BIT_ORDER,250,326,64,8
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,2,0,0
+ PRODUCTVERSION 1,2,0,0
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "\0"
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "WiegandFormat MFC Application\0"
+            VALUE "FileVersion", "1, 2, 0, 0\0"
+            VALUE "InternalName", "WiegandFormat\0"
+            VALUE "LegalCopyright", "Copyright (C) 2012\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "WiegandFormat.EXE\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "WiegandFormat Application\0"
+            VALUE "ProductVersion", "1, 2, 0, 0\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_WIEGANDFORMAT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 390
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 397
+    END
+
+    IDD_SET_WIEGAND_IN, DIALOG
+    BEGIN
+        RIGHTMARGIN, 326
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// 24
+//
+
+1                       24      DISCARDABLE     "res\\VrdCert_eng.exe.manifest"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\WiegandFormat.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

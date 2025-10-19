@@ -1,0 +1,558 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="txtUserID.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="txtUserName.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="label2.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="label3.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="cbbRegLevel.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="lblRegLevel.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="cbbVerifyLevel.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="lblAuthenLevel.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="grbFP.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkIdentify.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="grbCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnDelCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnAddCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnReadCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="txtCardNumber.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="lsbCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="grbPw.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="lblTConfirmPwd.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="lblTInputPwd.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="txtTConfirmPwd.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="txtTInputPwd.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="grbPicture.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="picUserPicture.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnDeletePicture.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnAddPicture.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkAdminUser.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="grbFace.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkFaceIndentify.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnDeleteFace.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnAddFace.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnRegFace.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="groupBox5.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkFace.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkPw.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkCard.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="chkFP.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="label1.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="cbbAuthCombination.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="pnlTop.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="picLogo.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="label4.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="label5.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="button1.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnAdvanced.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="button3.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnSave.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnClose.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnEnrollEx.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="btnEnroll.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.Locked" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAQEAAAAEAIAAoQgAAFgAAACgAAABAAAAAgAAAAAEAIAAAAAAAAEIAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAj1EnAI9RGwCEXDMAgVU3BLb/
+        /wKQeXwAklIbAJdLAACaVxAAmlQKAJxhIQCeZCgAnmQnAJ1kJwCeZCcAnmQoAJ5kKACeZCgAnmQoAJ5k
+        JwCdZCcAnmQnAJ5kKACeZCcAnmUoAJ5kKACdZCcAnWQnAJ5kJwCeZSgAnmQnAJ5kKACeZCcAnWQnAJ1k
+        JwCeZCgAnmUoAJ5kKACeZCgAnmQnAJ1kJwCeZCcAm14cAKNyPgCXTgIAlUoBAJFVJAB4W20AECU+BDMZ
+        EwSkdzkAfDIWAJdbNwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAl0YJAJdU
+        HwCQVDABdTUAAP//AQCm3P8AmHpuIJRXIT6WSwA+m10dPqBjI0GgbTdaonE+YaJwPWChcD1gonA9YKJx
+        PWCicT1gonE9YKJxPWCicD1goXA9YKJwPWCicT1gonE9YKJxPWCicT1goXA9YKFwPWCjc0JgpHRDYKNz
+        QWCicD1gonA9YKFwPWChcD1gonE9YKJxPWCicT1gonE9YKJwPWChcD1gonA9YqBrM1OnflM/l04BPpVK
+        AT6VXC08k3d0GixHbAAZBxQAs3INAH41HAGVVCUAllATAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAq0kAAJRMGQCXUh0Cj1UyAIhQNAKTXjJdpWcfwKxmDvOuZgb/sGYC/7BnBP+wZwL/sGgF/7Bo
+        Bf+waAX/sGgF/7BoBf+waAX/sGgF/7BoBf+waAX/sWkI/7FqCP+waAX/sGgF/7BoBf+waAX/sGgF/7Bo
+        Bf+waAX/rWIA/6xgAP+uZAD/sWkF/7BoBf+waAX/sGgF/7BoBf+waAX/sGgF/7BoBf+waAX/sGgF/7Bo
+        Bf+waAT/sGkI/7BnA/+wZQP/rmYH/6plDu+PWh60dUYvS3tDLACCQSMAlVsjAZhJEACXVhMAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAllIPAKxLAACTTBsClUAkAJZRNTCjYxzGsmkG/7lsAP+6bwL/unAD/btw
+        BP27cAT9u3AE/LtwA/y6bwP7u3AD+7twBPu7cQX7u3AD+7twA/u7cAP7um8C+7dnAPu2ZgD7um4B+7tw
+        Bfu7cAP7u3AD+7tvA/u7cQT7uGoA+9GhWvvmzKX7x4sz+7hrAPu7cQX7u3AE+7xxBvu7cAX7u3EF+7tw
+        A/u7bwP7u3AD+7twA/u7cAP7unAE/LtwA/27cAT9unAE/btwA/26bwL/vG8A/7RrCP+aXCGxjU0uGpZN
+        HgCVShYBnVoOAJNREAAAAAAAAAAAAAAAAAAAAAAAilcpAJ9ZDgCVURsBmlcrAJpiRUWtaxX1uW8D/7tx
+        Bvu7cQb8u3AG/rpwB/66cAf+unAG/rpwBv+6cAb/u28F/7pxCP+5bgL/uGoA/7txB/+6cQf/unAF/7pv
+        Cf/atH7/376P/7x0Dv+5awD/u3IJ/7pwBf+7cAf/uGsB/8KBJf/9/f3///////Dizf+5bAP/u3EI/7tx
+        CP+3aQD/uGoA/7dpAP+6cAb/u3AG/7pwBv+6cAf/unAG/7twBv+6cAb/unAG/rtwBv66cAb+unAG/bpw
+        B/y7cQX7u3AD/6trHOCbWD0ql1YqAJpWEQGVUhAAAAAAAAAAAAAAAAAAAAAAAIlVLQCYUQkAnVUfAKFg
+        MiSuahPwvHIF/7tzCfu7cgj/vHII/rxyCP67cgj/u3II/7xyCP+8cgj/u3II/71zCf+5bQH/wHwb/8aK
+        NP+5awD/u3IH/7dqAf/VqGn////////////s2b3/vXIN/7luAv+9dQz/vnUN/7RlAP/Zsnr///////38
+        +v/t28H/um4D/7xzCv+2aAD/1Khn/+3bwP/Yr3X/uW8E/71yCf+7cgj/u3II/7tyCP+8cgj/u3II/7ty
+        CP+8cgj/u3II/7tyCP67cgj+vHII/7tzCPm6cAX/qmsb26JlMBCfYR4Bk04JAP8A/wAAAAAAAAAAAAAA
+        AACAVToAp2chAKhiJgOqahzFvHIJ/710DPu9cwz/vXML/r10DP+9cwz/vXQL/710C/+9dAz/vXQL/710
+        DP+7cAb/woEk//Tq3P/+////48ac/753Ev+3ZgD/0J5W///////8+fb//////+3bv/+/eRb/uWsA/7hq
+        AP+/ehf/9+/k//79/f//////1alr/7hqAP+7bwX/4MCS/////////////////8SCJf+7cAb/vXQM/710
+        C/+9dQ3/vXUP/710C/+9dAv/vXMM/710C/+9dAv/vXMM/710DP69cwv/vnQM+bpvCf+naCKfrl4eAKJj
+        HQGJRQAAAAAAAAAAAACaTxcAp18SAqRlHQCjazdVuHAO/8B2DPu+dQ3+vnYN/r11Df++dQ3/v3UN/792
+        Df+/dQ3/v3UO/793Ef++eBP/u24A/8+ZTP///////fz6///////x49D/x4o0/7dkAP/fu4j///////z6
+        9///////9OnZ/8+bUf/IijP/7tzD///////+/fz/9/Dm/798Gv+6bQL/5Mab///////8+vf//////+zb
+        wf+9dxD/vnQM/793EP/AdxD/vXEG/7xvAv+9dQ7/vXUN/791Df+/dQ3/v3YN/751Df+/dQ3/vXUO/r51
+        Df7Adgz7tm4Q/qBoRzGdZDgAn1QXAQAAAAAAAAAAlkkUAKp0LwDEYAwAsm4bvL92Df7AdxD7wHYP/8B3
+        D/+/dw//wHcP/8B2D//Adw//wHcQ/791Df+7bgD/u28B/791Df/AeBP/5sqj///////9/Pr///////r2
+        8P/ToVv/uGUA/9+7iP///////v79/////////////v/////////9/Pr//////9eqa/+3ZwD/27R8////
+        ///8+vf//////+rTs//AehX/vnQL/8F5E/+9cgb/vW8C/8mKM//PmEr/vnUM/792Dv/Adg//wHcP/8B3
+        D//Adw//wHYP/793D//Adw//wHcP+r50Dv+vbSGVvmoBALpuCQKbURsAAAAAAJVOGQCRX0kAlmNcFLhy
+        FvDBeRH+wHgS/cB4Ev7AeBL/wHgS/8B4Ev/AeBL/wHgS/8B3Ef/AeRT/3biE/9y1f/+/dxH/vXAE/750
+        Cv/bsnn//v38///////+/v7//////965hv+5aQD/1qho//v49P///////////////////////////9+7
+        iP+7bAD/y488//38+v/9/Pr//////+rTsf++dAv/v3UO/8F6Ff+8bwL/yY46/+jPrP/7+PX//////966
+        iP+9cgf/wXkU/8B4Ev/AeBL/wHgS/8B4Ev/AeBL/wHgS/sB3EvzBeBD+tnEZ1LxuOAKXblQAm1IdAAAA
+        AAClWBYBrmsiAKhsLjm9dhb/w3sT/MJ6FP7CehT/wnoU/8J6Ff/CehT/wnoU/8N8F/++cQX/3baA////
+        ////////8OHL/8mLNP++cQT/vnEE/86VRf/27OD///////38+v//////6NCs/71wBP/GhCb/5MWb//Xq
+        2//27eL/69W2/9KeVf+/dAn/v3MJ/+vWuP///////v7+//Lj0P/Adw//wXgQ/8N8F/++cgb/3LV9//38
+        +////////v7+///////u3sf/v3QK/8N8GP/CehT/wnoU/8J6FP/CehT/wnoV/8J6FP/CehT9w3oT/7p0
+        GPWKW08Ylls4AJtWIgAAAAAAsmoUArNrEgCsYxA5v3kW/sN9FvzDfBb/wnwV/8N8Ff/DfBb/w3wV/8J8
+        Ff/Dfhn/v3QI/9qxdP///////fz6///////69/H/1qdk/8B1Cv+/cwb/xoQl/+7cwf///////fv5////
+        ///w4Mn/xH8b/7xtAP/Dfhr/w34a/791Cf/AdQn/wXgP/8uPOP/9/Pv//v7+//79/P/Ol0b/v3QI/8R/
+        G/+/dAj/37qG///////+/v7///////7////u3cT/z5dH/790B//Adgv/w3wW/8N8Fv/CfBX/w3wV/8N8
+        Fv/DfBX/wnwV/sN9Fv+8dhT2nUoJGqVVDACYRw8BAAAAALRsFQG3bxUAsGgUOMF8GP7Efxj9w34Y/sN+
+        GP/Dfhj/w38X/8N+GP/Dfhj/w34Z/8R/Gv/CexL/3biA//79/f///////v79///////iwpL/wn0W/8F5
+        Df/Dfhf/5sui///////8+/j///////Xr3P/KjjT/wHcL/8R/Gf/Efxr/xYEe/792Cf/asXX/////////
+        ///u3cP/wHgO/8WBHf/Adwv/1KRd///////9+/n///////Hjzv/PmUn/wXoS/79zBP/LkTn/0JxO/8J8
+        FP/Efhj/w34Y/8N+GP/Dfxf/w34Y/8N+GP3Efxj/v3kX9aBQERmoWhMAmEUOAAAAAAC2bRkCuXAZALNo
+        FznCfRv/xn8c/MV/HP/Ffxz/xX8b/8V/G//Ffxv/xX8c/8V/HP/EfRf/xoEe/8B1Cv/SnFD/9+7j////
+        ///9+/n//////+3YvP/Ihif/wnkQ/8J5EP/fuYX///////38+v//////+PLo/8+UQv/Bdg3/xoEg/8aA
+        Hv/Bdgz/48KU//7+/v//////4L2L/8F2DP/GgB3/xYAe//Xr3f/+/f3//////+/dw//EfRn/w3oS/8F3
+        Df/TnlP/+vbv///////euIL/wnkQ/8aAHv/Ffxz/xX8b/8V/G//Ffxz+xoAc/8F7GvafURIaqFwUAJlG
+        DwEAAAAAt28aArlyGgC1ahg5w34c/8WBHf3FgR3/xYEd/8WBHv/FgR3/xYEe/8R/Gv/Efxr/yYsv/8J7
+        E//FgR7/wnsS/8eHKv/t2r7///////37+P//////9OnY/8uQOP/CexP/wXkQ/9mtbP/9/fz//v38////
+        ///69Oz/zpVD/8F4Dv/HhST/wXgO/+PDlf/+/////////9qxdf/CehH/wnoR/9isbP///////v39//r1
+        7//KjTP/xH4X/8J7FP/RnE7//Pn1//7+/f//////69e4/8J6EP/GgyD/xYEe/8WBHf/FgR7/xYEe/saC
+        Hf/BfRv2o1ETGqtcFgCcRxEBAAAAALhvGwK6chsAtWoZOcWAHv/IgyD9x4Mf/8eDIP/HgyD/x4Mf/8eD
+        IP/HgyD/6tKv//r28P/lyZ//x4Mg/8V+Fv/Hgh7/xn8Z/+TFl////////vz7///////58+r/0JdG/8V9
+        FP/EfBP/1aNZ//369//+/////v7+//r17f/PlkP/xX0U/8R8FP/kw5P//v7+///////jw5X/w3kO/8Z/
+        GP/t2r7//v7+///////jwpP/xHsR/8eCHf/LjTL/+vTt//7+/v//////9/Dl/8yQOf/HgRr/yIQh/8eD
+        IP/Hgx//x4Mf/8eDIP7IhCD/wn4e9qRTFBqsXhcAoEgSAQAAAAC5cR0Cu3QdALZrGznGgiD/yYUi/ciE
+        If/IhSL/yIUi/8mGI//HgRv/0JdD//////////////////To1//Rmkn/xX0U/8mGI//EfBL/3LN1//38
+        +//+/fz///////v49P/Wo1j/xn8X/8Z+Fv/Volb/+vbw//7+/v//////+vXu/9KaSf/CeAn/3LF0////
+        ///+/v3/9OnY/8iEIP/LjC//+vXv//7+/v/9/Pv/0JhG/8eCG//GgBn/7tzA///////9/Pv/+vbv/9Kb
+        Sv/Gfxj/yYcl/8iEIf/JhSL/yYUi/8mFIv/IhSL+yYUi/8OAIPalVRYarWAYAKFJEwEAAAAAuXIeArt2
+        HwC2bRw5xoQi/8qHJP3JhyT/yock/8qHJP/KhyT/yock/8mGIv/p0a3///////38+////////fv5/9+5
+        gf/HgRr/yYYi/8Z/F//Yp1//+/n0//7+/v/+/v7//Pr3/9akWv/HgRr/x4EZ/9KbSf/59O3//v79////
+        ///69Oz/z5Q8/8uLLf/8+vf////////////RmET/051O//7/////////9evc/8qIKP/HgBb/2Kpl////
+        ///+/fz//v7+/9mrZ//EeAr/yIIa/8mGIv/KhyT/yock/8qGJP/JhiT/yYYk/sqIJP/FgSL2pVUWGq1h
+        GQCiShQBAAAAALp0IAK7diAAtm4eOciFJf/MiSb9zIkm/8yIJv/MiCf/zIkm/8yIJ//MiCX/yoUe/+C6
+        gf/8+vf///////79/P//////7Na1/8+RNP/KhR7/yoId/9WeTv/69Ov//v////79/P/9+vb/2KVb/8qD
+        Hf/Kgxv/1qJW//369//+/fz///////bs3f/LhyX/3rV5//r07P/u2br/yYEZ/9+2ef/+/v7//////+3Y
+        uP/Kgh3/yoQe/+/dwv/+/v7//////+rRrP/HfBD/2all/962ef/Niyr/y4gk/8yIJ//MiSb/zIgm/8yI
+        J/7Niib/xoMj9qhVFRqwYRkAp0oVAQAAAAC7dCICvHgjALdvIDnJhif/zYso/c2KKP/Niij/zYop/82K
+        KP/Niin/zYop/82LKv/Kgxv/1J5O//Tn1f///////fz6///////47+P/16JV/8qDHf/LhB3/1Z1L//r1
+        7f///////v79//z59v/XoVX/y4Ue/8uEHf/ZqGD//fz7//79+///////8N3D/8mDGv/QkTX/zYoq/8mA
+        FP/hvYb//v7+///////mx5n/yIAV/9GVPf/7+PT//v7+//39+//SlkD/1Z5P//7/////////5cWW/8mC
+        Gv/Oiyv/zYoo/82KKP/Niij+zoso/8eFJvaqVhkasmIdAKlKFwEAAAAAvXYlAr96JQC6cCM5yogp/86N
+        K/3NjCr/zYwq/82NKv/NjCv/zYwq/82NK//MiiX/y4ch/8qFHf/NjSv/6c+m///////+/v7///////39
+        /P/etnn/yoYe/8qFHP/Wn07/+/bu///////+/v//+vTs/9OaRP/MiSP/yYIZ/962eP///////fz6////
+        ///mx5r/yYEW/8+PMP/KhBz/4b2G////////////5ceX/8iAE//XpFj//v/////////269z/yYQb/9yw
+        bv///////v38//Pn0//LiST/zo0r/82NK//NjSr/zYwq/s6NK//Ihyj2rVccGrRjIACqSxkBAAAAAL53
+        JQLAeiYAunIjOcqKK//Pjiz8z44s/8+OLP/Pjiz/z44t/8+PLv/Oiyb/0pY7/9qpYP/QkDD/zIYc/8uG
+        Hv/dsnD//Pj0///////+/fz//////+XEk//NiCP/zIYd/9ehUP/79/D//v79///////37d7/0JAy/8+M
+        KP/LhBn/58mb///////9/Pr//////9qqYv/NiSP/zIcg/+O9hP/+/v7//////+3Vsv/KghX/2qph//7+
+        /v//////8N/G/8uFHP/UnEj//Pv4///////69e7/0pU6/86MJ//Pji7/z44s/8+OLP7Qjyz/yogq9q1X
+        HBq1ZCAAq0waAQAAAAC/eCcCwXsoALxyJTjMiy3/0JEu/c+QLv/PkC7/z5Au/8+RL//Pjyz/0ZQ3//Xq
+        2v//////8+bS/9ilV//NiiH/zIgf/9ahT//169r///////37+f//////6s+k/82MJv/MiSD/2qti//38
+        +f/9/Pr//////+/dwP/NiyT/z5At/82MJv/x4sn///////7+/f/37uD/0JM0/8yIH//dsW7/////////
+        ///y4sr/y4cd/9mmWP////////////Xq2f/Ojyr/0JIy//fv4v///////v39/9ilVv/NiyX/z5Ew/8+Q
+        Lv/PkC7+0JEv/8uJLPauWhsatmYfAKtOGAEAAAAAwnspAsN+KgC+dSc5zY0v/9KSMvzRkTH/0ZEx/9GR
+        Mf/SkjP/z44r/9egTv///////v7+///////9/Pv/47+I/8+NKv/PjCX/05Y6//Hgxv///////fv4////
+        ///mxZT/z4wm/86KJP/hun////////37+f//////5cSR/86JIv/Qjy3/1p5J//z48//+/fv//////+bG
+        lv/LhRn/2aRW//39/P//////+PHn/9CRMP/Xn03//fz6///////58uj/05Y6/8+MJ//x4cj/////////
+        ///es3H/zook/9KTM//RkTH/0ZEx/tKSMv/Miy72sFwcGrdpIQCuUhoBAAAAAMN9KwLFgCwAwHcoOc+P
+        Mv/TlDX80pM0/9KTNP/TkzT/0pM0/9OTNv/RkC//47+I//37+P///////f37///////u17X/05Q3/9GO
+        K//SkjL/79u7///////9+/n//////+C2eP/Rjir/0I4q/+vQqP///////fz6//38+//aqFz/0ZAu/9CN
+        KP/lwo3///////7+/f/69e//1Jg+/9OVOf/58+r///////79/P/YolH/05U4//r17v///////fz6/9ii
+        Uf/OiSL/7dWw///////+/v7/5cKN/8+LJf/TlDf/05M0/9KTNP7TlDX/zY0w9rJgIBq6bCQAsFYdAQAA
+        AADEfywCxoItAMF5KTnQkTP/05Y2/NKWNf/SlTX/05Y1/9KVNf/Tljb/05Y3/9COKf/aqFn/9erY////
+        ///9/Pn///////Pkzf/Umj//0ZIt/9KUMv/y4sn///////79/P/7+PP/16JO/9KTL//SlTT/9OjU////
+        ///+////9urZ/9KUNP/SlTT/05c5//jv4v/+/v7//////+TBif/OiiD/9OfS////////////4Ld3/8+O
+        Jv/16tn////////////dsGr/zYke/+jMnf///////////+nMnv/Pjib/05c4/9OWNf/SlTX+05Y2/86O
+        M/WyYCAZuW0mALBXHgEAAAAAxoAvAsiDMADDei060pI2/9WXOPzUljj/1JY4/9SWOP/Ulzj/1JY4/9SW
+        OP/VmDv/0pIv/9SWOP/t1bD///////38+f//////9uzc/9efSf/SkCz/1pxD//jw5P/+/v3///////Pj
+        zP/TlDP/05Iw/9qmWP/9+/j//v38///////mxI//0pAt/9KQLf/mw4////////7+/v/z5M7/z4si/+zS
+        q////////v7+/+nLnv/PiR//8N2////////+/v7/5cGL/8+JHv/lwYv////////////t1rL/0Y8q/9WY
+        O//Ulzj/1JY4/tWXOf/PkDX2tWMkGrxtJgCyWB8BAAAAAMaBMQLIhTIAw380O9KUOP/WmTr71Zg6/9aY
+        Ov/WmDr/1pg6/9aYOv/WmDr/1pk7/9aZPP/WmDr/05As/+fFkv/+/v///fz6///////16NX/15xC/9OQ
+        LP/esGr//v39//78+///////47t//9SUMf/TkS3/6Mma///////+/v7/+vbv/9ifSP/UkzD/26ZX//38
+        +v//////+/jz/9WWN//lv4b////////////w3L7/0Isi/+rMn//+/////v///+zSqf/QiiD/5sGH////
+        ////////8Ny8/9ORLf/WmTz/1pg6/9aYOv7WmTv/0JI497htMxy9bygAtVkhAQAAAADHhDMCyIc0AMSC
+        NzzTljr/15o8/NeaPP/Xmjz/15o8/9ebPP/Xmjz/15o7/9aWNf/Xmz3/1ZUz/9ebPf/Tky3/5Lt+//79
+        /f/9/Pr///////Lfw//WmDj/1JMt/+3Trf///////v79//jw4//YnEH/1pk5/9ecQP/48eX//v38//7+
+        /v/ox5X/1JMu/9idQv/48OP///////79/f/ao0//37Fo////////////9ejU/9SSLP/kvID///7+////
+        ///y4MX/0o8n/+bCif////////////Hbu//Uky//15w+/9eaPP/Xmjz+2Js8/9GUO/i6cjwev3QwALdc
+        IwEAAAAAyYU1AsqINQDGgzc81Zg9/9mcPvzZmz3/2Zs9/9mcPv/YnD7/2Zw//9iZOP/pypr/9+7f/+rL
+        m//Ymjr/2Jk5/9WTLv/nw4z///////38+f//////6MeT/9WSK//bo0z/+/bv//7+/f//////6MWP/9eX
+        NP/XljL/58OM////////////7dWu/9aUL//aoEb/+fLn///////+/f3/3KZS/96rXP////////////ju
+        3//XlzX/4bJq////////////9+va/9WUL//nwYb////////////x3b7/1pUx/9mdQP/ZnD7/2Js9/tmc
+        Pv/Tljz3u3A2HcF1MAC4XSIBAAAAAMmINQLKizgAxoc+P9WZP//ankL82Z5B/9mdQf/ZnUH/2Z5C/9ib
+        PP/cp1X/////////////////9efR/9ukTv/Ymjr/15c1/+7Vrv///////v38//z59P/cp1T/1ZMs/+rL
+        m////////v7+//jw5P/YnD//2Z0//9meQv/u1rL/8d2//9ulUP/XmDb/369l//79/f/+/v7/+vbv/9md
+        QP/gsGX////////////47t7/2Js7/92qW//9/Pr///////r06//Ymzz/6MaR////////////7tWv/9aW
+        M//an0T/2Z5B/9mdQf7ankL/1Jc99bpoJRnBdSwAuWEkAQAAAADLiTYCzI08AMeLQkDXm0H/26BE/Nqf
+        Q//an0T/2p9E/9qfRP/aoET/2p9D//Hfwv///////fz7///////48OT/3adT/9mbOf/aoEX/+O/h//7+
+        /f//////68+j/9eWMf/cpVD/+/bv//7+/f//////6cmW/9eVL//aoET/2Jo6/9ibOv/an0L/15cy/+7W
+        sf///////v7+//Lgxv/WlTD/4rRs////////////+O7e/9qdP//eqVf//Pv4///////89/D/2p9C/+3R
+        p////////v7+/+zOoP/YmDX/26FG/9qfRP/an0T+26BE/9WZQPe8djkdwXcvALpiJAAAAAAAzYs4As2Q
+        QgDJkExF2J1E/92iRfvcoUX/3KFF/9yhRf/coUX/3KFG/9ygQ//bnkD/7M6f///////+/fz///////nw
+        4//eqFP/2Zgz/+fBh////////v7+//r27//ep1H/2Zg0/+vNnv///////v37//38+v/mv4L/2Zo3/9qc
+        O//bnDv/2Zk2/+a/gP/+/fz//v38///////mv4H/2JUs/+fCiP///v7//v7+//Pjyv/Zmjj/4Kta//37
+        +P///////Pfv/9yiRv/y38L////////////ow4r/2ps4/9yiR//coUX/3KFF/t2iRf/Wm0P4vnxEIMN7
+        NAC7ZSQBAAAAAM2NOwLNl08Ayp9pVtmfR//fpEf73qNH/96jR//eo0f/3KNH/96jR//eo0f/3qRI/9yc
+        Of/nwIP//fz6//79+///////9OTL/92gQf/epUz/+fLm//7+/f//////7tSs/9ubN//fpk3/+O3d////
+        ///9/fv///////Lgw//ow4j/58CC//Datv/+/v7//fz7///////159L/3qJE/9ydO//y38H////////+
+        /v/u0qf/25o0/+KxY//9/Pv///////r06f/eqFL/+O/i///////+/v7/5LZv/92fPv/cpEj/3qNH/96j
+        Rv7fpEf/15xG+8CLWybEhUcAvGgnAQAAAADPjj0CzpdPAMuha1faoUn/36VK+t+lSv/fpUr/36VK/96l
+        Sv/fpUr/36VK/9+lS//fp07/3Jw6/+nEi////////fz6///////tzp//25kz/+rHkf///////v38//79
+        /P/luXT/3Jw5/+KxY//68+f///////79/f///////////////////////v38///////69Or/4q9g/9yd
+        Ov/jtGn//fz6//7+/v/+/v//5bl0/9ybNv/pxY3///////7+/v/05Mr/4bBi//79/P/+/v7/+/bw/+Cp
+        VP/fo0f/3qVK/9+lSv/fpEr+4KVK/tifSv3ElWwrxotQAL1pKAEAAAAAz48+As+ZUQDMoWtX26JL/+Cm
+        S/vgpUz/4KZM/+CmTP/gpkz/4KZM/+CmTP/gpkz/4KVM/+GoT//dnj3/79at///////+/fz//Pr2/+Kv
+        YP/eoUH/9unW///////+/v3/+vTp/+KtWv/dnjz/4q5d//Pgwf/+////////////////////////////
+        ///15c3/47Bi/96gQf/gpk3/9+vY//7+/v//////9ejS/9+kSP/eoUP/9ebO//7+/v//////68uY/+zM
+        mv/+/v3//v79//Tky//eoUP/4KZN/+CmTP/gpkz/36VL/uCmS/7ZoU3/x597MsiTXQC/bCgCAAAAAM6R
+        PwLQm1MAzqJtV9ykTf/hqU774KhO/+CoTf/gqE7/36hO/+CoTv/gqE7/4KZK/9+mS//fp0z/36VI/9+n
+        Tf/47+D//v7+///////048n/3aA+/+S0aP/9+vb//v38///////47t3/4rBh/92gPf/epEb/5bp0/+7T
+        p//048f/9ebN/+/Xr//nvn3/36dL/96hP//gqVH/9ufP///////+/Pv//v38/+a6c//eoD7/5rp1//7+
+        /v/+/v7//v38/+KwYP/048j////////////qxoz/3qJC/+GpUP/fqE7/4KhO/+CoTf7hqU792qNP/8ii
+        fDTJll4AwXAoAQAAAADQlEIC0ZxUAM+kblfdpk//4qpQ++GpUP/hqVD/4alQ/+GpUP/hqlH/4KdN/+Sz
+        Zf/26tf/9+vZ/+W0aP/foT//5759//7+/v/+/fv//////+vJkv/enjr/6sOH//7////+/fv///////v2
+        7v/pw4j/4KdM/9+gPf/eoT//4KRG/+ClR//eoUD/3qA9/+ClR//mu3b/+O7d///////9/Pn//////+7Q
+        oP/gpUf/4KdM//bo0v/+/v7///////TjyP/eoUD/6L16//js2//y3Ln/4alR/+GpUP/hqVD/4alQ/+Gp
+        UP/hqVD+4qpQ/tulUf7Io300yZdeAMJxKgIAAAAA0ZZDAtKfVgDPpW9X3qdR/+SsUvvjq1L/46tS/+Or
+        Uv/jq1L/46xV/+GlRf/v0aH////////////26dP/4qdL/+GlR//z377///////79+//8+PP/5rZr/+Ch
+        Pv/ty5X//v39//7////+/v7///////bp0v/syZL/57hu/+SwXv/kr1z/5rdr/+rFif/04sX//f7+////
+        ///+/fz///////HWqv/iqEz/4aVG/+7Pnv///////v38//79/P/nuXD/4qlN/+GmSP/hpEX/4qdL/+Oq
+        Uf/jq1L/46tS/+OrUv/jq1L/46tS/uSsUv7cplP/yKR+NMmYXwDBcywCAAAAANOYRQLUoFgA0KZxV+Cp
+        U//lrlT75K1U/+WtVP/lrVT/5K1U/+WuVv/kqk3/6b54//79+//+/fv//////+7Nmf/jpUP/5bJg//rz
+        6f/+/v7///////nv4P/lsFr/4qRC/+vEhv/79ez///////7+/v////////////79/P/79u7/+/Xs//38
+        +v////////////7+/v///////fz7/+7Om//jqk7/46dI/+rBgP/+/fz//v37///////x2bH/46dJ/+Sr
+        T//ou3L/68OD/+SsUf/krVT/5a1U/+WtVP/krVT/5a1U/+WtVP7lrlT+3ahV/8ikfjTJmWEAwnUtAgAA
+        AADTmEcC1KBZANCnclfhq1b/5rBW++WvVv/lr1b/5a9W/+WvVv/lr1b/5bBY/+OpSv/y27b///////7+
+        /f/9+/j/6Ltv/+OnRf/qwX3//v39//79+///////+OzX/+WxW//ipkL/5rVk//TfvP/9/Pr/////////
+        ///////////////////////////////////+////9uXL/+m9dP/jqUr/46lI/+rCf//9+/b//v79////
+        ///579//5K9X/+OpSf/pvnf//fz5///////w06X/5KtN/+WwWP/lr1b/5a9W/+WvVv/lr1b+5rBW/t+q
+        V//LpoA0zJpjAMV3MAIAAAAA1JpKAtWiXADSqHRX4q1Y/+eyWvvmsVr/57Fa/+exWv/msVr/57Fa/+ey
+        W//msVn/5rJc//rz5/////////////nw4P/msVv/5KtM/+/Pmv///////v37///////58OH/6b11/+Sp
+        SP/lq03/6rxy//DVqP/369b//Pfv//358//9+fP//Pjx//jt2//y27T/68F9/+WtU//kqkn/5a5T/+/P
+        nP/+/fz//v7+///////8+PL/6Lpt/+WrS//otWP/+/Tq//7/////////9ubM/+WtUP/nslz/57Fa/+ax
+        Wv/nsVr/57Fa/ueyWv7gq1r/zaaDNM6ZYwDIdzMCAAAAANacSwLWo10A06l1V+OuWv/ps1z76LJc/+iy
+        XP/oslz/6LNc/+izXP/oslv/6LNe/+evU//rwn3//v38//79/P//////9OC//+evU//nr1P/8tWn////
+        ///+/f3///////37+f/x1aj/6LZj/+aqSv/lqkj/5q5T/+m2ZP/quWn/6rlp/+m3Zv/nsFX/5qpK/+aq
+        Sf/nsFb/68F8//foz////////v79///////8+PH/7cJ+/+asTf/ptWD/+e3a///////+/vz//fr2/+u+
+        df/osFf/6LNd/+iyXP/oslz/6LNc/+iyW/7ptFz+4a1c/82mgjTPnmoAyHoxAgAAAADYnk0C16VfANSr
+        d1jlsFz/67Ve++q1Xv/ptF3/6bVe/+m1Xv/ptV7/6bRd/+q1Xv/qtmD/6K9S//HUpP///////fz5////
+        ///z16v/6K9S/+ixVv/wz5n//f37//7////+/f3///////v16//z27P/7saG/+u6a//ps1v/6bFW/+mx
+        Vv/pslr/67ln/+zCe//w0Z7/9+nS//7+/v///////f38///////58N//7MB2/+iuUP/qt2P/+ezX////
+        ///+/fr//v///+/Mkv/osFP/6rVg/+m0Xf/qtV7/6bRd/+m1Xv/ptF3+6rVd/uKuXf/NqYQ00KRxAMmA
+        MQIAAAAA159PAtemYADTrHdX5bJe/+23YPvrtmD/7LZf/+u3YP/ptl//67dg/+y2X//st2D/67dg/+y3
+        Yf/pslX/9eTE///////+/Pr//v////HSnv/rslb/6bJV/+3Ggv/68OH///////7/////////////////
+        ///9+fP/+/Lj//rt2P/67dj/+vDf//z37//+/v3////////////+/v7///////79/f/137v/6rll/+qv
+        T//tvnL/+u/e///////9/Pr///////PXp//qslX/7Lhi/+y3YP/rtl//7Ldg/+m2X//rtl//7LZf/uy3
+        X/7jsF//zaqENNCkbwDLgTMCAAAAANmhUALZp2EA1a15V+azYP/tuWL767hi/+y4Yv/suGL/67hi/+y4
+        Yv/suGL/7Lhi/+y4Yv/suWT/7Lhh/+u4Yv/57Nb///////78+///////9dux/+u2Xv/qslT/7Lll//PX
+        qP/79er//////////////////////////////////////////////////////////////////fz7//fn
+        zP/vxoT/6rJV/+qzVf/xzI///Pfu///////+/fz///////TZqv/rs1f/7Llk/+u4Yv/suGL/7Lhi/+y4
+        Yv/ruGL/7Lhi/+y4Yv7tuWL+5LJh/82rhTXPoWkAzII2AgAAAADbolQC2qlmANWue1jntWL/7btk++y6
+        ZP/sumT/7Lpk/+y6ZP/sumT/7Lpk/+y6ZP/sumX/7Llh/+u3Xf/rtVj/67lj//jt2P///////fz6////
+        ///46tP/7sN5/+q0V//rtFb/7L1r//DPlf/25MX/+/Pn//37+P/+/v7////////////+/v///vz6//z2
+        7f/469T/89ms/+7Fff/qtVn/6rJS/+2+b//14Lz//v////7////+/v7//v7///LVo//rtlr/7Ltm/+y6
+        ZP/sumT/7Lpk/+y6ZP/sumT/7Lpk/+y6ZP/sumT+7btk/uWzZP/Nq4Y1z6FpAMyENwIAAAAA3aNYAtus
+        awDXr3xY6LZl/+69Z/vtvGb/7bxm/+28Zv/svGb/7bxm/+28Zv/tvGf/7btk/+2/b//35sf/9+XF/+y6
+        ZP/su2b/+evU///////+/fv///////379//027H/7cJ1/+u3W//rtFT/67ZZ/+y8Z//vxHr/8MmG//LQ
+        lP/y0JX/8MqH/+/Fff/tv23/7Lhd/+uzU//rtVf/7cBx//PYqf/79+////////79/P///////Pjx//HO
+        kv/rtlj/7btk/+29Z//tvGb/7bxn/+28Zv/tvGf/7bxm/+y8Zv/tvGb/7btm/u69Zv7mtGb/zqyGNNGi
+        awDPhjgCAAAAAN6lWQHcrm4A17F9Wem5Z//wv2n7775o/u++af/vvmn/7r5p/+++af/vvmn/8L9r/++5
+        Xv/23rT////////////56tH/77ti/++7Y//34bz//v////7////+/v3///////z69f/35cf/89Ob//DF
+        e//uvWn/7ble/+63Wf/utlb/7rZW/+63Wf/tuFz/7btk//DDdv/y0JX/9uPC//z48f///////v7///7/
+        ///+////+erS//DEeP/ut1j/78Bv//DFef/uvGX/775p/+++af/wvmn/775p/+++af/uvmn/775p/+++
+        af3wv2j+6Ldo/tGthzTVo2wA1Ic6AQAAAADcp1gC261pANeyflnrumj+8cBr+vC/av/xv2v/8b9r//C/
+        a//xv2v/8b9r//DAbP/wvGP/9dSe//7////+/Pr///////npzv/wv2v/77ld//TQlP/68eH//v//////
+        //////////////7////9+/f/+/Pl//nr0v/55sf/9+C3//fftP/34r3/+ejL//nv3P/8+fP/////////
+        ///+/////v////7////79en/9dWg/++9Zv/vuVv/8suI//vy5P/9+/f/9dio//C8ZP/wwGz/8L9r//C/
+        av/xv2v/8L9r//G/a//xv2r+8cBr/em4af/Rr4Y206drAM+KPAIAAAAA2qZZAtquawDWsn5Q6rxs//LC
+        bvvwwG3+8cFu//HAbv/xwW7/8cBu//HBbv/wwW7/8cFv//C9Zv/447////////79+///////+/Hg//HI
+        gf/vuFr/8MBs//TXpP/68eL//v//////////////////////////////////////////////////////
+        /////////////////////////v////v05//12qv/8MNz//C5XP/wvmj/9dqs//38+v/+//////////vy
+        5P/wvWj/8MFv//DBbv/wwG3/8cBu//HBbv/xwW7/8cBu/fLCbv7ouWv8w6SCKcqfbQDLlU4BAAAAANCc
+        XgHIpXkAwKqTJ+m8b/zzw3D+8sJw/vLCcP7ywnD/8sJw//LCcP/ywnD/8sJw//LCcf/ywnD/8b5n//jk
+        wf///////v78///////9+vb/9dut//HBbv/wulz/8cBs//TQlP/447//+vDg//379//+////////////
+        /////////////////////////v////39+//79Of/+OXE//TSmP/ywnD/8bpe//G9Zf/zz5D/+u7Z////
+        ///+/v7//v////38+v/00pj/8cBr//LCcf/ywnD/8sJw//LCcP/ywnD/8sJw/vLCcP3zw3D+57pw5r2q
+        igrDp3YA1o0oAAAAAADjiyMA38F4AOjMWQPmu3XR9MVy/vTEcvz0xHL+9MRy//PEcv/0xHL/9MRy//TE
+        cv/0xHL/9MRz//TEcf/ywGj/+N2v//7+/f/+/////v7////////78+b/9tmm//TFdf/zvWH/871h//PB
+        bP/0yX7/9dGR//fZpP/53K3/99yu//bdtP/33K3/+Nuq//XUmf/1zIX/9MNw//O9Yv/zvGD/88Nw//XS
+        l//56tD//v/////////+/v3//v////zz5f/0zov/88Fp//TEc//0xHL/9MRy//TEcv/0xHL/88Ry//TE
+        cv/0xHL78sRx/uO5daz2w1oA8sVdAeyCAAAAAAAA6IcTAOi4ZwLouWsA3LV9b/LEdf/2x3T69cZ0//XG
+        dP71xnT/9cZ0//XGdP/1xnT/9sZ0//XFc//1xnT/9sd1//TCav/20pT//PPl//7////+/v3///////7/
+        ///89uz/+eTB//bUmf/1yX7/9MNu//TAZv/0v2L/9L5i//S/Y//0v2L/9L5i//S+Yf/0wGX/9MNs//XI
+        e//205X/+OG5//vz5P/+//////////7+/f/+/////v37//nkv//1xnX/9cRu//bHdv/1xXP/9sZ0//XG
+        dP/1xnT/9cZ0//XGdP71xnT+9sd0+/DDdf/UsXtI2a9zANuqYAEAAAAAAAAAAAAAAADUol8Azq1wANKv
+        dAvqv3fb98l3//bHdfz2yHb/9ch2/vbIdv/2yHb/9sh2//bIdv/2x3b/9sh2//XIdv/2yXj/9cVv//XI
+        eP/44bf//fr1//7////+///////////////+/////fnz//zx3//76cr/+uO8//jdrv/53Kn/+dyp//ne
+        sf/65L3/+unL//zx3v/9+fH//v///////////////v////7////9/f3/+uvQ//bQjf/1w2z/9sd1//bI
+        eP/2yHb/9sh2//bIdv/1x3b/9sh2//bIdv71yHb/9sh1+vbIeP/munW75sJrAOS7dwGuhEMAAAAAAAAA
+        AAAAAAAA16NcAOm3ZgHluXAA48KNO/HGe/v4y3n99sl4/PbKef/2ynj+9sl4//fKef/3ynn/9sp4//bK
+        ef/2ynj/9sl4//fKev/3ynj/9sZv//bOhv/55Lz//Pft//7////+////////////////////////////
+        /////////////////////////////////////////////////////////v////z69P/66sz/99OT//bG
+        cf/3yHP/98p7//bKef/2ynj/9sp5//bKef/3ynj/98p5/vbKeP72ynn/9sl4+/jLev/uw3vr48SWIuS7
+        egDnsl4As4lZAAAAAAAAAAAAAAAAANyqYQDuxXQA5LdwAuG+hQDjvIJd8smD//rNfP/5y3r6+ct7/fnL
+        e/75zHz++cx8/vnMe//5zHv/+ct8//nMe//5y3z/+cx8//nMfv/5ynf/+Mhy//jMf//62qP/++nM//z2
+        6v/9/Pv//v////7////////////////////////////////////+/////v////39/P/89+3/++zR//nc
+        qP/4zoT/+Mhz//nKdf/5zH3/+cx9//nLfP/5zHv/+cx8//nMfP75zHv++cx8/vnMfP74ynr9+sx5+vnO
+        f//wyIHy4r18PeS9ewDnum8B6bdnAM2kawAAAAAAAAAAAAAAAAAAAAAA9MZ6AAAAAADXsngC5sRrAOPB
+        dErvyYri+s+H//vOf//6zn79+s1++/rNfvv6zX77+s1++/rNfvv6zn77+s1++/rNfvv6zX77+s5++/rO
+        gPv6zXz7+cp1+/nJdfv5zX/7+tSQ+/rcpPv747f7/OjD+/zry/v979b7/O/W+/zqyfv86MT7++O2+/vd
+        pfv61ZL7+c6A+/nKdvv5ynX7+sx7+/rOf/v6zn/7+s1++/rNfvv6zX77+s5++/rNfvv6zX77+s1++/rN
+        fvv6zn7+/9KD//nQiP/txoDQ4Lp2MNu3dgDhtGIC8sl6AOayYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AACUcl8A2KtaAObCWgLeunQA4rhhFerAboHxy4fZ98+J//nQh//60Yb/+tGG//rRhv/60Yb/+tGG//rR
+        hv/60Yb/+tGF//rRhv/60Yb/+tGG//rSh//60of/+tGF//rQgv/6zn//+s59//rOff/6zn7/+s9+//rO
+        fv/6zn3/+s59//rOff/6zn//+s+B//rRhP/60of/+tKH//rRh//60Yb/+tGG//rRhv/60ob/+tGF//rR
+        hv/60Yb/+tGG//rRhv/50If/98+I/926fM7hunRv37BfCNy2dADZtXAC5bljAPLJeAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAO++XADoxVsA5sZrAu23LQDcpiAAzr6qCOXImzzszZdh8NCWefDP
+        ln7w0Jd+8NCYfvHQln3w0Jh+8dCYf/DQmH7x0JZ98NCYfvDQmH7x0Jd+8NCYfvHQmH/w0Jl+8dGZffDR
+        m37x0Zt+8dGafvHRmn/x0Zp/8dGafvDRm37w0Zx+8NGZfvHQmH7x0Jh/8dCXf/DPl37w0Jd+8NCYfvHQ
+        ln3w0Jh+8dCYf/DQmH7x0JZ98NCYfvHPln7x0JZx68mOW+LGkzM/NyoB0p4qANi7fQDhtmEB3bduAOq8
+        ZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA5LhpAAAA/wDquT8A5bA1Asa1
+        nADnyJUA8M2PAPbRjQD3zYMA982EAPfMhAD3zYMA982EAPfOhQD3zYQA982DAPfNhQD3zYUA982DAPfN
+        hAD3zoUA982EAPfNgwD3zIQA982EAPfNgwD30IsA99CLAPfNgwD3zYQA98yFAPfNgwD3zYQA99CLAPbQ
+        iwD3zYMA982EAPfNhAD3zYMA982EAPfOhQD3zYQA982DAPfNhQD2z4kA9tGNAO7MkADlxIYAKSUfANin
+        PgLZu34A2ruIAN62ZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAA3rVlAAAAAAAAAAAAAAAABPbSjwb726QG9s2HBvbOiAb2zYgG9s2HBvbNiAb3zokG9s6IBvbN
+        hwb2zYgG9s2IBvbNhwb2zogG986JBvbNiAb2zYcG9s2IBvbOhwb2zocG986JBvfOiQb2zocG9s2HBvbN
+        iQb2zYcG9s6HBvfOiQb3zokG9s2HBvbOiAb2zYgG9s2HBvbNiAb3zokG9s6IBvbNhwb2zYgG9s6HBvzc
+        ogb83KQGAAAABAQAAADXlQAA2rl0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAA////////////////////////gAAAAP///8AAAAAAAf//AAAAAAAAf/4AAAAAAAA//AAAAAAA
+        AB/4AAAAAAAAD/gAAAAAAAAP8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AA
+        AAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAA
+        AAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AA
+        AAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAA
+        AAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AA
+        AAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAA
+        AAfwAAAAAAAAB/AAAAAAAAAH8AAAAAAAAA/4AAAAAAAAD/wAAAAAAAAf/gAAAAAAAD//AAAAAAAAf/+A
+        AAAAAAD///AAAAAAD/////////////////////////////////8=
+</value>
+  </data>
+</root>

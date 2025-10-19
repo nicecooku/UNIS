@@ -1,0 +1,78 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Windows.Forms;
+using System.Drawing;
+
+namespace unis.controls
+{
+    public class WaterMarkText : TextBox
+    {
+        private string waterMarkText = string.Empty; // 워터마크로 사용할 문자열
+        private Color waterMarkColor = Color.Gray;   // 워터마크로 사용할 문자색
+
+        protected override void WndProc(ref Message m)
+        {
+            // base.WndProc 중복 호출을 피하기 위해서
+            bool isCallAlready = false;
+
+            // WM_PAINT 메세지를 받아서 처리
+            if (m.Msg == 0x000F) // WM_PAINT = 0x000F
+            {
+                // 원래 처리해야될 로직을 먼저 호출해서 처리해줌
+                base.WndProc(ref m);
+                isCallAlready = true;
+
+                DrawWaterMarkText();
+            }
+            // Multiline == true 일때는 포커스 빠질때 WM_PAINT가 발생 안하므로
+            else if (m.Msg == 0x0008 && this.Multiline) // WM_KILLFOCUS = 0x0008
+            {
+                DrawWaterMarkText();
+            }
+
+            if (false == isCallAlready)
+                base.WndProc(ref m);
+        }
+
+        // 텍스트박스의 크기를 계산해서 워터마크를 그려줌
+        private void DrawWaterMarkText()
+        {
+            if (string.IsNullOrEmpty(this.Text) &&
+                false == string.IsNullOrEmpty(this.WaterMarkContensText) &&
+                this.IsHandleCreated &&
+                false == this.Focused &&
+                this.Visible)
+            {
+                using (Graphics g = Graphics.FromHwnd(this.Handle))
+                {
+                    // 텍스트의 vertical 정렬을 하기 위한 계산들
+                    StringFormat sf = new StringFormat();
+                    Font f;
+                    if (this.Font.Size > 10)
+                        f = new Font(this.Font.Name, 9.5F);
+                    else
+                        f = new Font(this.Font.Name, Font.Size);
+                    float textHeight = g.MeasureString(this.WaterMarkContensText, f, this.Width, sf).Height;
+                    float textY = ((float)this.Height - textHeight) / (float)2.0;
+                    RectangleF bounds = new RectangleF(
+                        0, textY, (float)this.Width, (float)this.Height - (textY * (float)2.0));
+
+                    g.DrawString(this.WaterMarkContensText, f, new SolidBrush(this.WaterMarkColor), bounds, sf);
+                }
+            }
+        }
+
+        public string WaterMarkContensText
+        {
+            get { return waterMarkText; }
+            set { waterMarkText = value; }
+        }
+
+        public Color WaterMarkColor
+        {
+            get { return waterMarkColor; }
+            set { waterMarkColor = value; }
+        }
+    }
+}

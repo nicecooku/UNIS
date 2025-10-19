@@ -1,0 +1,3063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{613B0122-0BAA-40ED-B402-8B9DB5383FBC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>unis.presentation</RootNamespace>
+    <AssemblyName>unis.presentation</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\bin\Release\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugSymbols>false</DebugSymbols>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x86\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>..\..\bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <OutputPath>..\..\bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug_x64\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug_x64\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|AnyCPU'">
+    <OutputPath>bin\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|x86'">
+    <OutputPath>..\..\bin\x86\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND,USC_Univ</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|x64'">
+    <OutputPath>bin\x64\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug_Basic\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x86\Debug_Basic\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND,_UNIS_BASIC</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug_Basic\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|AnyCPU'">
+    <OutputPath>bin\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|x86'">
+    <OutputPath>..\..\bin\x86\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND,_UNIS_BASIC</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|x64'">
+    <OutputPath>bin\x64\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE;_AC7000,_AC7000_MULTI,_USER_MULTI_SEND</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DirectShowLib-2005, Version=2.1.0.0, Culture=neutral, PublicKeyToken=67e7b740cdfc2d3f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\x86\DirectShowLib-2005.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UNIONCOMM.SDK.UCBioBSP, Version=0.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\UCBioBSP_x86\UNIONCOMM.SDK.UCBioBSP.dll</HintPath>
+    </Reference>
+    <Reference Include="XPExplorerBar, Version=3.3.0.0, Culture=neutral, PublicKeyToken=26272737b5f33015, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Library\x86\XPExplorerBar.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="control\CalanderYoilButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control\CalanderYoilButton.Designer.cs">
+      <DependentUpon>CalanderYoilButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="control\TrackControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control\TrackControl.Designer.cs">
+      <DependentUpon>TrackControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="control\ucListMenuPopup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control\ucListMenuPopup.Designer.cs">
+      <DependentUpon>ucListMenuPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="view\BasicStyle3Fm_Basic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\BasicStyle3Fm_Basic.Designer.cs">
+      <DependentUpon>BasicStyle3Fm_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\InfoEmployeeFm_Basic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\InfoEmployeeFm_Basic.Designer.cs">
+      <DependentUpon>InfoEmployeeFm_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\ReadCardFromTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\ReadCardFromTerminalFm.Designer.cs">
+      <DependentUpon>ReadCardFromTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\RegErollFromTerminal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\RegErollFromTerminal.Designer.cs">
+      <DependentUpon>RegErollFromTerminal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\InfoBoxFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\InfoBoxFm.Designer.cs">
+      <DependentUpon>InfoBoxFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MessageBoxExFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MessageBoxExFm.Designer.cs">
+      <DependentUpon>MessageBoxExFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChangeSvrAddreFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangeSvrAddreFm.Designer.cs">
+      <DependentUpon>ChangeSvrAddreFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="control\CalanderPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="control\CalanderYoilPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="control\ucMainBtn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control\ucMainBtn.Designer.cs">
+      <DependentUpon>ucMainBtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IBasicStyle.cs" />
+    <Compile Include="MainFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainFm.Designer.cs">
+      <DependentUpon>MainFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\PopupNotifierFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup\PopupNotifierFm.Designer.cs">
+      <DependentUpon>PopupNotifierFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="control\ucSubBtn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="control\ucSubBtn.Designer.cs">
+      <DependentUpon>ucSubBtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\AlarmPopupFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup\AlarmPopupFm.Designer.cs">
+      <DependentUpon>AlarmPopupFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\AlarmMsgPopupFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup\AlarmMsgPopupFm.designer.cs">
+      <DependentUpon>AlarmMsgPopupFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\PicturePopupFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="popup\PicturePopupFm.Designer.cs">
+      <DependentUpon>PicturePopupFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="splash\ISplash.cs" />
+    <Compile Include="splash\Splasher.cs" />
+    <Compile Include="splash\StartSplashFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="splash\StartSplashFm.Designer.cs">
+      <DependentUpon>StartSplashFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\InfoAccessAreaFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\access\InfoAccessAreaFm.Designer.cs">
+      <DependentUpon>InfoAccessAreaFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\InfoAccessGroupFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\access\InfoAccessGroupFm.Designer.cs">
+      <DependentUpon>InfoAccessGroupFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\InfoAccessTimeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\access\InfoAccessTimeFm.Designer.cs">
+      <DependentUpon>InfoAccessTimeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\InfoTimeZoneFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\access\InfoTimeZoneFm.Designer.cs">
+      <DependentUpon>InfoTimeZoneFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\ucAccess.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\ucAccess.Designer.cs">
+      <DependentUpon>ucAccess.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\ucFinish.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\ucFinish.Designer.cs">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccGroup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccGroup.Designer.cs">
+      <DependentUpon>ucSetAccGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccTerminal.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccTerminal.Designer.cs">
+      <DependentUpon>ucSetAccTerminal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetAccTime.Designer.cs">
+      <DependentUpon>ucSetAccTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetTimezone.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\ucSetTimezone.Designer.cs">
+      <DependentUpon>ucSetTimezone.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\access\wizard\WizardAccessFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\access\wizard\WizardAccessFm.Designer.cs">
+      <DependentUpon>WizardAccessFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\BasicStyleFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\BasicStyleFm.Designer.cs">
+      <DependentUpon>BasicStyleFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\BasicStyle3Fm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\BasicStyle3Fm.Designer.cs">
+      <DependentUpon>BasicStyle3Fm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\BasicStyle2Fm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\BasicStyle2Fm.Designer.cs">
+      <DependentUpon>BasicStyle2Fm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\blacklist\InfoBlacklistFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\blacklist\InfoBlacklistFm.Designer.cs">
+      <DependentUpon>InfoBlacklistFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\blacklist\ucBlacklistView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\blacklist\ucBlacklistView.Designer.cs">
+      <DependentUpon>ucBlacklistView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ChangeRemotePwdFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\ChangeRemotePwdFm.Designer.cs">
+      <DependentUpon>ChangeRemotePwdFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\DeleteConfirmFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\DeleteConfirmFm.Designer.cs">
+      <DependentUpon>DeleteConfirmFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\InfoEmployeeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\InfoEmployeeFm.Designer.cs">
+      <DependentUpon>InfoEmployeeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\InfoUserVoipFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\InfoUserVoipFm.Designer.cs">
+      <DependentUpon>InfoUserVoipFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\IssueFPCardFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\IssueFPCardFm.Designer.cs">
+      <DependentUpon>IssueFPCardFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\MobileKeyMgrFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\MobileKeyMgrFm.Designer.cs">
+      <DependentUpon>MobileKeyMgrFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\ucMobileKeyBatch.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\ucMobileKeyBatch.Designer.cs">
+      <DependentUpon>ucMobileKeyBatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\ucMobileKeyHistory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\employee\mobileKey\ucMobileKeyHistory.Designer.cs">
+      <DependentUpon>ucMobileKeyHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\RegDuressInfoFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\RegDuressInfoFm.Designer.cs">
+      <DependentUpon>RegDuressInfoFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\RegFaceFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\RegFaceFm.Designer.cs">
+      <DependentUpon>RegFaceFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\SearchAuthTypeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\SearchAuthTypeFm.Designer.cs">
+      <DependentUpon>SearchAuthTypeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\SetAdminRestrictFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\SetAdminRestrictFm.Designer.cs">
+      <DependentUpon>SetAdminRestrictFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\TerminalUsrMgrFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\TerminalUsrMgrFm.Designer.cs">
+      <DependentUpon>TerminalUsrMgrFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\ucEmployeeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\employee\ucEmployeeView.Designer.cs">
+      <DependentUpon>ucEmployeeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\employee\WebCamOptionFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\employee\WebCamOptionFm.Designer.cs">
+      <DependentUpon>WebCamOptionFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\FindTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\FindTerminalFm.Designer.cs">
+      <DependentUpon>FindTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\FindUserFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\FindUserFm.Designer.cs">
+      <DependentUpon>FindUserFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\LoadingFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\LoadingFm.Designer.cs">
+      <DependentUpon>LoadingFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\MapFunc.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="view\map\InfoTerminalMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\InfoTerminalMap.Designer.cs">
+      <DependentUpon>InfoTerminalMap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\RegDrawingFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\RegDrawingFm.Designer.cs">
+      <DependentUpon>RegDrawingFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\RegTerminalDrawingFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\RegTerminalDrawingFm.Designer.cs">
+      <DependentUpon>RegTerminalDrawingFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\SelectItemMapFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\SelectItemMapFm.Designer.cs">
+      <DependentUpon>SelectItemMapFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\ucMapTerminal.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\ucMapTerminal.Designer.cs">
+      <DependentUpon>ucMapTerminal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\ucMapZone.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\ucMapZone.Designer.cs">
+      <DependentUpon>ucMapZone.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\ucTerminalLocation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\ucTerminalLocation.Designer.cs">
+      <DependentUpon>ucTerminalLocation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\ucTerminalMapView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\ucTerminalMapView.Designer.cs">
+      <DependentUpon>ucTerminalMapView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\ucZoneLocation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\ucZoneLocation.Designer.cs">
+      <DependentUpon>ucZoneLocation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\RegTerminalDrawFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\RegTerminalDrawFm.Designer.cs">
+      <DependentUpon>RegTerminalDrawFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\ucFinish.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\ucFinish.Designer.cs">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\ucRegDraw.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\ucRegDraw.Designer.cs">
+      <DependentUpon>ucRegDraw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\ucRegTerminalDraw.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\ucRegTerminalDraw.Designer.cs">
+      <DependentUpon>ucRegTerminalDraw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\ucSelectTotalMap.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\ucSelectTotalMap.Designer.cs">
+      <DependentUpon>ucSelectTotalMap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\map\wizard\WizardMapFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\map\wizard\WizardMapFm.Designer.cs">
+      <DependentUpon>WizardMapFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\ProcEmployeeMealFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\ProcEmployeeMealFm.Designer.cs">
+      <DependentUpon>ProcEmployeeMealFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\RegMealCodeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\RegMealCodeFm.Designer.cs">
+      <DependentUpon>RegMealCodeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\RegMealPayFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\RegMealPayFm.Designer.cs">
+      <DependentUpon>RegMealPayFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\RegMealsCodeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\RegMealsCodeFm.Designer.cs">
+      <DependentUpon>RegMealsCodeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\SearchDeptFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\SearchDeptFm.Designer.cs">
+      <DependentUpon>SearchDeptFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\SearchPersonFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\SearchPersonFm.Designer.cs">
+      <DependentUpon>SearchPersonFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\SearchRecordFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\SearchRecordFm.Designer.cs">
+      <DependentUpon>SearchRecordFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\ucCalendarMealDay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\ucCalendarMealDay.Designer.cs">
+      <DependentUpon>ucCalendarMealDay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\ucMealView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\ucMealView.Designer.cs">
+      <DependentUpon>ucMealView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\ucSetMealMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\ucSetMealMenu.Designer.cs">
+      <DependentUpon>ucSetMealMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucInitMeal.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucInitMeal.Designer.cs">
+      <DependentUpon>ucInitMeal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealCode.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealCode.Designer.cs">
+      <DependentUpon>ucMealCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealPay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealPay.Designer.cs">
+      <DependentUpon>ucMealPay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealsCode.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\meal\wizard\ucMealsCode.Designer.cs">
+      <DependentUpon>ucMealsCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\meal\wizard\WizardMealFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\meal\wizard\WizardMealFm.Designer.cs">
+      <DependentUpon>WizardMealFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\AboutFm_Basic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\AboutFm_Basic.Designer.cs">
+      <DependentUpon>AboutFm_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\AboutFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\AboutFm.Designer.cs">
+      <DependentUpon>AboutFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ChangeMasterPwdFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ChangeMasterPwdFm.Designer.cs">
+      <DependentUpon>ChangeMasterPwdFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\cominfo\InfoCompanyFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\cominfo\InfoCompanyFm.Designer.cs">
+      <DependentUpon>InfoCompanyFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegBranch.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegBranch.Designer.cs">
+      <DependentUpon>ucRegBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegDepartment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegDepartment.Designer.cs">
+      <DependentUpon>ucRegDepartment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegPosition.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\cominfo\ucRegPosition.Designer.cs">
+      <DependentUpon>ucRegPosition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ExportAthenLogFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ExportAthenLogFm.Designer.cs">
+      <DependentUpon>ExportAthenLogFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ExportUserToUSBFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ExportUserToUSBFm.Designer.cs">
+      <DependentUpon>ExportUserToUSBFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\Imkey\ImkeyPurchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\Imkey\ImkeyPurchase.Designer.cs">
+      <DependentUpon>ImkeyPurchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetMobileKeyLoginFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetMobileKeyLoginFm.Designer.cs">
+      <DependentUpon>SetMobileKeyLoginFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ImportAthenLogFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ImportAthenLogFm.Designer.cs">
+      <DependentUpon>ImportAthenLogFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ImportLogFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ImportLogFm.Designer.cs">
+      <DependentUpon>ImportLogFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\ImportUserFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\ImportUserFm.Designer.cs">
+      <DependentUpon>ImportUserFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\InOutBoardFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\InOutBoardFm.Designer.cs">
+      <DependentUpon>InOutBoardFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\SaveExLogAuthResult.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\SaveExLogAuthResult.Designer.cs">
+      <DependentUpon>SaveExLogAuthResult.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\SearchLogDataFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\SearchLogDataFm.Designer.cs">
+      <DependentUpon>SearchLogDataFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAdminLogon.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAdminLogon.Designer.cs">
+      <DependentUpon>ucLogAdminLogon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuditServer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuditServer.Designer.cs">
+      <DependentUpon>ucLogAuditServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuditTerminal.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuditTerminal.Designer.cs">
+      <DependentUpon>ucLogAuditTerminal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuthResult.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogAuthResult.Designer.cs">
+      <DependentUpon>ucLogAuthResult.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTempRecord.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTempRecord.Designer.cs">
+      <DependentUpon>ucLogTempRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTerminalCmd.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTerminalCmd.Designer.cs">
+      <DependentUpon>ucLogTerminalCmd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTerminalEvent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\log\ucLogTerminalEvent.Designer.cs">
+      <DependentUpon>ucLogTerminalEvent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\RegAntipassbackFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\RegAntipassbackFm.Designer.cs">
+      <DependentUpon>RegAntipassbackFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\RegAuthorityFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\RegAuthorityFm.Designer.cs">
+      <DependentUpon>RegAuthorityFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\RegHolidayFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\RegHolidayFm.Designer.cs">
+      <DependentUpon>RegHolidayFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SearchTerminalDataFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SearchTerminalDataFm.Designer.cs">
+      <DependentUpon>SearchTerminalDataFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SearchUserDataFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SearchUserDataFm.Designer.cs">
+      <DependentUpon>SearchUserDataFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetCSVFormatFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetCSVFormatFm.Designer.cs">
+      <DependentUpon>SetCSVFormatFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetDVRConfigFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetDVRConfigFm.Designer.cs">
+      <DependentUpon>SetDVRConfigFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetMobileKeyFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetMobileKeyFm.Designer.cs">
+      <DependentUpon>SetMobileKeyFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetmobileKeyRenewalListFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\Imkey\SetmobileKeyRenewalListFm.Designer.cs">
+      <DependentUpon>SetmobileKeyRenewalListFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetWiegandFormatFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetWiegandFormatFm.Designer.cs">
+      <DependentUpon>SetWiegandFormatFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\AccessGroupShiftFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\AccessGroupShiftFm.Designer.cs">
+      <DependentUpon>AccessGroupShiftFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetCardLayoutFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetCardLayoutFm.Designer.cs">
+      <DependentUpon>SetCardLayoutFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\CreateFPCardFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\CreateFPCardFm.Designer.cs">
+      <DependentUpon>CreateFPCardFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetNoticeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetNoticeFm.Designer.cs">
+      <DependentUpon>SetNoticeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\TerminalFinderFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\TerminalFinderFm.Designer.cs">
+      <DependentUpon>TerminalFinderFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\UnisServiceControlFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\UnisServiceControlFm.Designer.cs">
+      <DependentUpon>UnisServiceControlFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWgSetField.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWgSetField.Designer.cs">
+      <DependentUpon>ucWgSetField.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWiegandIn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWiegandIn.Designer.cs">
+      <DependentUpon>ucWiegandIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWiegandOut.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\menu\wiegand\ucWiegandOut.Designer.cs">
+      <DependentUpon>ucWiegandOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\wiegand\WiegandFormatFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\wiegand\WiegandFormatFm.Designer.cs">
+      <DependentUpon>WiegandFormatFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ACUDetailStatusFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ACUDetailStatusFm.Designer.cs">
+      <DependentUpon>ACUDetailStatusFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\NetworkStatusFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\monitor\NetworkStatusFm.Designer.cs">
+      <DependentUpon>NetworkStatusFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ShowACUWebBrowserFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ShowACUWebBrowserFm.Designer.cs">
+      <DependentUpon>ShowACUWebBrowserFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ShowTerminalDetailFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ShowTerminalDetailFm.Designer.cs">
+      <DependentUpon>ShowTerminalDetailFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucAuthentiLogList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucAuthentiLogList.Designer.cs">
+      <DependentUpon>ucAuthentiLogList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucClientList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucClientList.Designer.cs">
+      <DependentUpon>ucClientList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucEventList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucEventList.Designer.cs">
+      <DependentUpon>ucEventList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucListMenuPopup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucListMenuPopup.Designer.cs">
+      <DependentUpon>ucListMenuPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucMonitorView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucMonitorView.Designer.cs">
+      <DependentUpon>ucMonitorView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\monitor\ucTerminalStatus.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\monitor\ucTerminalStatus.Designer.cs">
+      <DependentUpon>ucTerminalStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\PoperContainer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="view\PoperContainer.Designer.cs">
+      <DependentUpon>PoperContainer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\SetConfigFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\SetConfigFm.Designer.cs">
+      <DependentUpon>SetConfigFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\SetListColumnFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\SetListColumnFm.Designer.cs">
+      <DependentUpon>SetListColumnFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\SetDDNSFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\setting\SetDDNSFm.Designer.cs">
+      <DependentUpon>SetDDNSFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\SetEnvirenmentFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\setting\SetEnvirenmentFm.Designer.cs">
+      <DependentUpon>SetEnvirenmentFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\SetFingerOrderFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\setting\SetFingerOrderFm.Designer.cs">
+      <DependentUpon>SetFingerOrderFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucOtherOption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucOtherOption.Designer.cs">
+      <DependentUpon>ucOtherOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucServerGeneral.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucServerGeneral.Designer.cs">
+      <DependentUpon>ucServerGeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetAlarmPopup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetAlarmPopup.Designer.cs">
+      <DependentUpon>ucSetAlarmPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetConnection.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetConnection.Designer.cs">
+      <DependentUpon>ucSetConnection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\SetDatabaseFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\setting\SetDatabaseFm.Designer.cs">
+      <DependentUpon>SetDatabaseFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetFPOption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetFPOption.Designer.cs">
+      <DependentUpon>ucSetFPOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetLocalGeneral.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetLocalGeneral.Designer.cs">
+      <DependentUpon>ucSetLocalGeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetMail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetMail.Designer.cs">
+      <DependentUpon>ucSetMail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetNecessityField.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetNecessityField.Designer.cs">
+      <DependentUpon>ucSetNecessityField.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetPasswordOption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetPasswordOption.Designer.cs">
+      <DependentUpon>ucSetPasswordOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetPicturePopup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetPicturePopup.Designer.cs">
+      <DependentUpon>ucSetPicturePopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetTerminalControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetTerminalControl.Designer.cs">
+      <DependentUpon>ucSetTerminalControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\setting\ucSetTNAOption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\setting\ucSetTNAOption.Designer.cs">
+      <DependentUpon>ucSetTNAOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\menu\SetUserBatchFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\menu\SetUserBatchFm.Designer.cs">
+      <DependentUpon>SetUserBatchFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ShowSubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\ShowSubForm.Designer.cs">
+      <DependentUpon>ShowSubForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubMenu2Btn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubMenu2Btn.Designer.cs">
+      <DependentUpon>ucSlideSubMenu2Btn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideTabMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideTabMenu.Designer.cs">
+      <DependentUpon>ucSlideTabMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubBtn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubBtn.Designer.cs">
+      <DependentUpon>ucSlideSubBtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubMenuBtn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideSubMenuBtn.Designer.cs">
+      <DependentUpon>ucSlideSubMenuBtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideBtn.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideBtn.Designer.cs">
+      <DependentUpon>ucSlideBtn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\slidetab\ucSlideMenu.Designer.cs">
+      <DependentUpon>ucSlideMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\SyncTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\SyncTerminalFm.Designer.cs">
+      <DependentUpon>SyncTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\FirmwareUpgradeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\FirmwareUpgradeFm.Designer.cs">
+      <DependentUpon>FirmwareUpgradeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\InfoTerminalFm_Basic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\InfoTerminalFm_Basic.Designer.cs">
+      <DependentUpon>InfoTerminalFm_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\InfoTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\InfoTerminalFm.Designer.cs">
+      <DependentUpon>InfoTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\SetTerminalOptionFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\SetTerminalOptionFm.Designer.cs">
+      <DependentUpon>SetTerminalOptionFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Alarm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Alarm.Designer.cs">
+      <DependentUpon>ucTerminalOption_Alarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_General.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_General.Designer.cs">
+      <DependentUpon>ucTerminalOption_General.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Holiday.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Holiday.Designer.cs">
+      <DependentUpon>ucTerminalOption_Holiday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Lock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Lock.Designer.cs">
+      <DependentUpon>ucTerminalOption_Lock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_MealTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_MealTime.Designer.cs">
+      <DependentUpon>ucTerminalOption_MealTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Network.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Network.Designer.cs">
+      <DependentUpon>ucTerminalOption_Network.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Voip.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option\ucTerminalOption_Voip.Designer.cs">
+      <DependentUpon>ucTerminalOption_Voip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\SetTerminalMCPOptionFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\SetTerminalMCPOptionFm.Designer.cs">
+      <DependentUpon>SetTerminalMCPOptionFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_System.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_System.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_System.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Network.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Network.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Network.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_LockSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_LockSetting.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_LockSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_InOut.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_InOut.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_InOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Zone.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Zone.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Zone.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Partition.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Partition.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Partition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Reader.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Reader.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Reader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Lock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Lock.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Lock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Holiday.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Holiday.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Holiday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Alarm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\option_mcp\ucTerminalMCPOption_Alarm.Designer.cs">
+      <DependentUpon>ucTerminalMCPOption_Alarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\SendUserFileToTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\SendUserFileToTerminalFm.Designer.cs">
+      <DependentUpon>SendUserFileToTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\SetAdminTerminalFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\SetAdminTerminalFm.Designer.cs">
+      <DependentUpon>SetAdminTerminalFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\SetReaderNameFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\terminal\SetReaderNameFm.Designer.cs">
+      <DependentUpon>SetReaderNameFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\terminal\ucTerminalView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\terminal\ucTerminalView.Designer.cs">
+      <DependentUpon>ucTerminalView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucExitView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucExitView.Designer.cs">
+      <DependentUpon>ucExitView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucLogonView_Basic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucLogonView_Basic.Designer.cs">
+      <DependentUpon>ucLogonView_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucLogonView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucLogonView.Designer.cs">
+      <DependentUpon>ucLogonView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucMainView_Basic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucMainView_Basic.Designer.cs">
+      <DependentUpon>ucMainView_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucMainView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucMainView.Designer.cs">
+      <DependentUpon>ucMainView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucSiteMapView_Basic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucSiteMapView_Basic.Designer.cs">
+      <DependentUpon>ucSiteMapView_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\ucSiteMapView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\ucSiteMapView.Designer.cs">
+      <DependentUpon>ucSiteMapView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\visitor\InfoGetVisitedFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\visitor\InfoGetVisitedFm.Designer.cs">
+      <DependentUpon>InfoGetVisitedFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\visitor\InfoVisitorFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\visitor\InfoVisitorFm.Designer.cs">
+      <DependentUpon>InfoVisitorFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\visitor\ucVisitorView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\visitor\ucVisitorView.Designer.cs">
+      <DependentUpon>ucVisitorView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ModWorkResultFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\ModWorkResultFm.Designer.cs">
+      <DependentUpon>ModWorkResultFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ModWorkSummaryFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\ModWorkSummaryFm.Designer.cs">
+      <DependentUpon>ModWorkSummaryFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateInOut.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateInOut.Designer.cs">
+      <DependentUpon>ucOutputStateInOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ProcWorkSummaryFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\ProcWorkSummaryFm.Designer.cs">
+      <DependentUpon>ProcWorkSummaryFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ProcEmployeeWorkFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\ProcEmployeeWorkFm.Designer.cs">
+      <DependentUpon>ProcEmployeeWorkFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SelectShiftFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SelectShiftFm.Designer.cs">
+      <DependentUpon>SelectShiftFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SetSpecialShiftFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SetSpecialShiftFm.Designer.cs">
+      <DependentUpon>SetSpecialShiftFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ShowUserWorkList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\ShowUserWorkList.Designer.cs">
+      <DependentUpon>ShowUserWorkList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\TransWorkResultFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\TransWorkResultFm.Designer.cs">
+      <DependentUpon>TransWorkResultFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ucSetWorkMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\ucSetWorkMenu.Designer.cs">
+      <DependentUpon>ucSetWorkMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ucProcWorkSummaryMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\ucProcWorkSummaryMenu.Designer.cs">
+      <DependentUpon>ucProcWorkSummaryMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ucProcWorkMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\ucProcWorkMenu.Designer.cs">
+      <DependentUpon>ucProcWorkMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\RegPayMoneyFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\RegPayMoneyFm.Designer.cs">
+      <DependentUpon>RegPayMoneyFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\RegWorkShiftFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\RegWorkShiftFm.Designer.cs">
+      <DependentUpon>RegWorkShiftFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\RegWorkTypeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\RegWorkTypeFm.Designer.cs">
+      <DependentUpon>RegWorkTypeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchExceptRecordFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchExceptRecordFm.Designer.cs">
+      <DependentUpon>SearchExceptRecordFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchPeriodResultFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchPeriodResultFm.Designer.cs">
+      <DependentUpon>SearchPeriodResultFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchPeriodSummaryFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchPeriodSummaryFm.Designer.cs">
+      <DependentUpon>SearchPeriodSummaryFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchPersonResultFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchPersonResultFm.Designer.cs">
+      <DependentUpon>SearchPersonResultFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchPersonSummaryFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchPersonSummaryFm.Designer.cs">
+      <DependentUpon>SearchPersonSummaryFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\OutputState\SearchWorkStateFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\OutputState\SearchWorkStateFm.Designer.cs">
+      <DependentUpon>SearchWorkStateFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SetDetailInoutFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SetDetailInoutFm.Designer.cs">
+      <DependentUpon>SetDetailInoutFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SetDetailWorkShiftFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SetDetailWorkShiftFm.Designer.cs">
+      <DependentUpon>SetDetailWorkShiftFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SetDetailWorkTimeFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SetDetailWorkTimeFm.Designer.cs">
+      <DependentUpon>SetDetailWorkTimeFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SetEmployeeWorkFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SetEmployeeWorkFm.Designer.cs">
+      <DependentUpon>SetEmployeeWorkFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ucCalendarWorkDay.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\ucCalendarWorkDay.Designer.cs">
+      <DependentUpon>ucCalendarWorkDay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateAbsent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateAbsent.Designer.cs">
+      <DependentUpon>ucOutputStateAbsent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateLack.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateLack.Designer.cs">
+      <DependentUpon>ucOutputStateLack.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateLate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\OutputState\ucOutputStateLate.Designer.cs">
+      <DependentUpon>ucOutputStateLate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\ucWorkView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\ucWorkView.Designer.cs">
+      <DependentUpon>ucWorkView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\UWorkProc.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucFinish.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucFinish.Designer.cs">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetBasicTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetBasicTime.Designer.cs">
+      <DependentUpon>ucSetBasicTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetExpansionTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetExpansionTime.Designer.cs">
+      <DependentUpon>ucSetExpansionTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetSchedule.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSetSchedule.Designer.cs">
+      <DependentUpon>ucSetSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSpecificTime.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\ucSpecificTime.Designer.cs">
+      <DependentUpon>ucSpecificTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\wizard\WizardWorkFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\wizard\WizardWorkFm.Designer.cs">
+      <DependentUpon>WizardWorkFm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="view\work\SearchWeekResultFm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="view\work\SearchWeekResultFm.Designer.cs">
+      <DependentUpon>SearchWeekResultFm.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="control\CalanderYoilButton.resx">
+      <DependentUpon>CalanderYoilButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control\TrackControl.resx">
+      <DependentUpon>TrackControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control\ucListMenuPopup.resx">
+      <DependentUpon>ucListMenuPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MessageBoxExFm.resx">
+      <DependentUpon>MessageBoxExFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangeSvrAddreFm.resx">
+      <DependentUpon>ChangeSvrAddreFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control\ucMainBtn.resx">
+      <DependentUpon>ucMainBtn.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainFm.resx">
+      <DependentUpon>MainFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\PopupNotifierFm.resx">
+      <DependentUpon>PopupNotifierFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="control\ucSubBtn.resx">
+      <DependentUpon>ucSubBtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\AlarmPopupFm.resx">
+      <DependentUpon>AlarmPopupFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\AlarmMsgPopupFm.resx">
+      <DependentUpon>AlarmMsgPopupFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\PicturePopupFm.resx">
+      <DependentUpon>PicturePopupFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="splash\StartSplashFm.resx">
+      <DependentUpon>StartSplashFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\InfoAccessAreaFm.resx">
+      <DependentUpon>InfoAccessAreaFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\InfoAccessGroupFm.resx">
+      <DependentUpon>InfoAccessGroupFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\InfoAccessTimeFm.resx">
+      <DependentUpon>InfoAccessTimeFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\InfoTimeZoneFm.resx">
+      <DependentUpon>InfoTimeZoneFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\ucAccess.resx">
+      <DependentUpon>ucAccess.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\ucFinish.resx">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\ucSetAccGroup.resx">
+      <DependentUpon>ucSetAccGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\ucSetAccTerminal.resx">
+      <DependentUpon>ucSetAccTerminal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\ucSetAccTime.resx">
+      <DependentUpon>ucSetAccTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\ucSetTimezone.resx">
+      <DependentUpon>ucSetTimezone.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\access\wizard\WizardAccessFm.resx">
+      <DependentUpon>WizardAccessFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\BasicStyle3Fm_Basic.resx">
+      <DependentUpon>BasicStyle3Fm_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\BasicStyleFm.resx">
+      <DependentUpon>BasicStyleFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\BasicStyle3Fm.resx">
+      <DependentUpon>BasicStyle3Fm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\BasicStyle2Fm.resx">
+      <DependentUpon>BasicStyle2Fm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\blacklist\InfoBlacklistFm.resx">
+      <DependentUpon>InfoBlacklistFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\blacklist\ucBlacklistView.resx">
+      <DependentUpon>ucBlacklistView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ChangeRemotePwdFm.resx">
+      <DependentUpon>ChangeRemotePwdFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\DeleteConfirmFm.resx">
+      <DependentUpon>DeleteConfirmFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\InfoEmployeeFm_Basic.resx">
+      <DependentUpon>InfoEmployeeFm_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\InfoEmployeeFm.resx">
+      <DependentUpon>InfoEmployeeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\InfoUserVoipFm.resx">
+      <DependentUpon>InfoUserVoipFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\IssueFPCardFm.resx">
+      <DependentUpon>IssueFPCardFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\mobileKey\MobileKeyMgrFm.resx">
+      <DependentUpon>MobileKeyMgrFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\mobileKey\ucMobileKeyBatch.resx">
+      <DependentUpon>ucMobileKeyBatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\mobileKey\ucMobileKeyHistory.resx">
+      <DependentUpon>ucMobileKeyHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\ReadCardFromTerminalFm.resx">
+      <DependentUpon>ReadCardFromTerminalFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\RegDuressInfoFm.resx">
+      <DependentUpon>RegDuressInfoFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\RegErollFromTerminal.resx">
+      <DependentUpon>RegErollFromTerminal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\RegFaceFm.resx">
+      <DependentUpon>RegFaceFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\SearchAuthTypeFm.resx">
+      <DependentUpon>SearchAuthTypeFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\SetAdminRestrictFm.resx">
+      <DependentUpon>SetAdminRestrictFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\TerminalUsrMgrFm.resx">
+      <DependentUpon>TerminalUsrMgrFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\ucEmployeeView.resx">
+      <DependentUpon>ucEmployeeView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\employee\WebCamOptionFm.resx">
+      <DependentUpon>WebCamOptionFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\FindTerminalFm.resx">
+      <DependentUpon>FindTerminalFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\FindUserFm.resx">
+      <DependentUpon>FindUserFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\InfoBoxFm.resx">
+      <DependentUpon>InfoBoxFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\LoadingFm.resx">
+      <DependentUpon>LoadingFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\InfoTerminalMap.resx">
+      <DependentUpon>InfoTerminalMap.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\RegDrawingFm.resx">
+      <DependentUpon>RegDrawingFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\RegTerminalDrawingFm.resx">
+      <DependentUpon>RegTerminalDrawingFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\SelectItemMapFm.resx">
+      <DependentUpon>SelectItemMapFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\ucMapTerminal.resx">
+      <DependentUpon>ucMapTerminal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\ucMapZone.resx">
+      <DependentUpon>ucMapZone.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\ucTerminalLocation.resx">
+      <DependentUpon>ucTerminalLocation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\ucTerminalMapView.resx">
+      <DependentUpon>ucTerminalMapView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\ucZoneLocation.resx">
+      <DependentUpon>ucZoneLocation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\RegTerminalDrawFm.resx">
+      <DependentUpon>RegTerminalDrawFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\ucFinish.resx">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\ucRegDraw.resx">
+      <DependentUpon>ucRegDraw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\ucRegTerminalDraw.resx">
+      <DependentUpon>ucRegTerminalDraw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\ucSelectTotalMap.resx">
+      <DependentUpon>ucSelectTotalMap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\map\wizard\WizardMapFm.resx">
+      <DependentUpon>WizardMapFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\ProcEmployeeMealFm.resx">
+      <DependentUpon>ProcEmployeeMealFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\RegMealCodeFm.resx">
+      <DependentUpon>RegMealCodeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\RegMealPayFm.resx">
+      <DependentUpon>RegMealPayFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\RegMealsCodeFm.resx">
+      <DependentUpon>RegMealsCodeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\SearchDeptFm.resx">
+      <DependentUpon>SearchDeptFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\SearchPersonFm.resx">
+      <DependentUpon>SearchPersonFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\SearchRecordFm.resx">
+      <DependentUpon>SearchRecordFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\ucCalendarMealDay.resx">
+      <DependentUpon>ucCalendarMealDay.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\ucMealView.resx">
+      <DependentUpon>ucMealView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\ucSetMealMenu.resx">
+      <DependentUpon>ucSetMealMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\wizard\ucInitMeal.resx">
+      <DependentUpon>ucInitMeal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\wizard\ucMealCode.resx">
+      <DependentUpon>ucMealCode.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\wizard\ucMealPay.resx">
+      <DependentUpon>ucMealPay.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\wizard\ucMealsCode.resx">
+      <DependentUpon>ucMealsCode.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\meal\wizard\WizardMealFm.resx">
+      <DependentUpon>WizardMealFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\AboutFm_Basic.resx">
+      <DependentUpon>AboutFm_Basic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\AboutFm.resx">
+      <DependentUpon>AboutFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ChangeMasterPwdFm.resx">
+      <DependentUpon>ChangeMasterPwdFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\cominfo\InfoCompanyFm.resx">
+      <DependentUpon>InfoCompanyFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\cominfo\ucRegBranch.resx">
+      <DependentUpon>ucRegBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\cominfo\ucRegDepartment.resx">
+      <DependentUpon>ucRegDepartment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\cominfo\ucRegPosition.resx">
+      <DependentUpon>ucRegPosition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ExportAthenLogFm.resx">
+      <DependentUpon>ExportAthenLogFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ExportUserToUSBFm.resx">
+      <DependentUpon>ExportUserToUSBFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\Imkey\ImkeyPurchase.resx">
+      <DependentUpon>ImkeyPurchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\Imkey\SetMobileKeyLoginFm.resx">
+      <DependentUpon>SetMobileKeyLoginFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ImportAthenLogFm.resx">
+      <DependentUpon>ImportAthenLogFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ImportLogFm.resx">
+      <DependentUpon>ImportLogFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\ImportUserFm.resx">
+      <DependentUpon>ImportUserFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\InOutBoardFm.resx">
+      <DependentUpon>InOutBoardFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\SaveExLogAuthResult.resx">
+      <DependentUpon>SaveExLogAuthResult.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\SearchLogDataFm.resx">
+      <DependentUpon>SearchLogDataFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogAdminLogon.resx">
+      <DependentUpon>ucLogAdminLogon.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogAuditServer.resx">
+      <DependentUpon>ucLogAuditServer.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogAuditTerminal.resx">
+      <DependentUpon>ucLogAuditTerminal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogAuthResult.resx">
+      <DependentUpon>ucLogAuthResult.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogTempRecord.resx">
+      <DependentUpon>ucLogTempRecord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogTerminalCmd.resx">
+      <DependentUpon>ucLogTerminalCmd.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\log\ucLogTerminalEvent.resx">
+      <DependentUpon>ucLogTerminalEvent.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\RegAntipassbackFm.resx">
+      <DependentUpon>RegAntipassbackFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\RegAuthorityFm.resx">
+      <DependentUpon>RegAuthorityFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\RegHolidayFm.resx">
+      <DependentUpon>RegHolidayFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SearchTerminalDataFm.resx">
+      <DependentUpon>SearchTerminalDataFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SearchUserDataFm.resx">
+      <DependentUpon>SearchUserDataFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetCSVFormatFm.resx">
+      <DependentUpon>SetCSVFormatFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetDVRConfigFm.resx">
+      <DependentUpon>SetDVRConfigFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\Imkey\SetMobileKeyFm.resx">
+      <DependentUpon>SetMobileKeyFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\Imkey\SetmobileKeyRenewalListFm.resx">
+      <DependentUpon>SetmobileKeyRenewalListFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetWiegandFormatFm.resx">
+      <DependentUpon>SetWiegandFormatFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\AccessGroupShiftFm.resx">
+      <DependentUpon>AccessGroupShiftFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetCardLayoutFm.resx">
+      <DependentUpon>SetCardLayoutFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\CreateFPCardFm.resx">
+      <DependentUpon>CreateFPCardFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetNoticeFm.resx">
+      <DependentUpon>SetNoticeFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\TerminalFinderFm.resx">
+      <DependentUpon>TerminalFinderFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\UnisServiceControlFm.resx">
+      <DependentUpon>UnisServiceControlFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\wiegand\ucWgSetField.resx">
+      <DependentUpon>ucWgSetField.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\wiegand\ucWiegandIn.resx">
+      <DependentUpon>ucWiegandIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\wiegand\ucWiegandOut.resx">
+      <DependentUpon>ucWiegandOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\wiegand\WiegandFormatFm.resx">
+      <DependentUpon>WiegandFormatFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ACUDetailStatusFm.resx">
+      <DependentUpon>ACUDetailStatusFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\NetworkStatusFm.resx">
+      <DependentUpon>NetworkStatusFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ShowACUWebBrowserFm.resx">
+      <DependentUpon>ShowACUWebBrowserFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ShowTerminalDetailFm.resx">
+      <DependentUpon>ShowTerminalDetailFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucAuthentiLogList.resx">
+      <DependentUpon>ucAuthentiLogList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucClientList.resx">
+      <DependentUpon>ucClientList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucEventList.resx">
+      <DependentUpon>ucEventList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucListMenuPopup.resx">
+      <DependentUpon>ucListMenuPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucMonitorView.resx">
+      <DependentUpon>ucMonitorView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\monitor\ucTerminalStatus.resx">
+      <DependentUpon>ucTerminalStatus.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\SetConfigFm.resx">
+      <DependentUpon>SetConfigFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\SetListColumnFm.resx">
+      <DependentUpon>SetListColumnFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\SetDDNSFm.resx">
+      <DependentUpon>SetDDNSFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\SetEnvirenmentFm.resx">
+      <DependentUpon>SetEnvirenmentFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\SetFingerOrderFm.resx">
+      <DependentUpon>SetFingerOrderFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucOtherOption.resx">
+      <DependentUpon>ucOtherOption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucServerGeneral.resx">
+      <DependentUpon>ucServerGeneral.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetAlarmPopup.resx">
+      <DependentUpon>ucSetAlarmPopup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetConnection.resx">
+      <DependentUpon>ucSetConnection.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\SetDatabaseFm.resx">
+      <DependentUpon>SetDatabaseFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetFPOption.resx">
+      <DependentUpon>ucSetFPOption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetLocalGeneral.resx">
+      <DependentUpon>ucSetLocalGeneral.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetMail.resx">
+      <DependentUpon>ucSetMail.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetNecessityField.resx">
+      <DependentUpon>ucSetNecessityField.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetPasswordOption.resx">
+      <DependentUpon>ucSetPasswordOption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetPicturePopup.resx">
+      <DependentUpon>ucSetPicturePopup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetTerminalControl.resx">
+      <DependentUpon>ucSetTerminalControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\setting\ucSetTNAOption.resx">
+      <DependentUpon>ucSetTNAOption.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\menu\SetUserBatchFm.resx">
+      <DependentUpon>SetUserBatchFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ShowSubForm.resx">
+      <DependentUpon>ShowSubForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideSubMenu2Btn.resx">
+      <DependentUpon>ucSlideSubMenu2Btn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideTabMenu.resx">
+      <DependentUpon>ucSlideTabMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideSubBtn.resx">
+      <DependentUpon>ucSlideSubBtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideSubMenuBtn.resx">
+      <DependentUpon>ucSlideSubMenuBtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideBtn.resx">
+      <DependentUpon>ucSlideBtn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\slidetab\ucSlideMenu.resx">
+      <DependentUpon>ucSlideMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\SyncTerminalFm.resx">
+      <DependentUpon>SyncTerminalFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\FirmwareUpgradeFm.resx">
+      <DependentUpon>FirmwareUpgradeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\InfoTerminalFm_Basic.resx">
+      <DependentUpon>InfoTerminalFm_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\InfoTerminalFm.resx">
+      <DependentUpon>InfoTerminalFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\SetTerminalOptionFm.resx">
+      <DependentUpon>SetTerminalOptionFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_Alarm.resx">
+      <DependentUpon>ucTerminalOption_Alarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_General.resx">
+      <DependentUpon>ucTerminalOption_General.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_Holiday.resx">
+      <DependentUpon>ucTerminalOption_Holiday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_Lock.resx">
+      <DependentUpon>ucTerminalOption_Lock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_MealTime.resx">
+      <DependentUpon>ucTerminalOption_MealTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_Network.resx">
+      <DependentUpon>ucTerminalOption_Network.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option\ucTerminalOption_Voip.resx">
+      <DependentUpon>ucTerminalOption_Voip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\SetTerminalMCPOptionFm.resx">
+      <DependentUpon>SetTerminalMCPOptionFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_System.resx">
+      <DependentUpon>ucTerminalMCPOption_System.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Network.resx">
+      <DependentUpon>ucTerminalMCPOption_Network.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_LockSetting.resx">
+      <DependentUpon>ucTerminalMCPOption_LockSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_InOut.resx">
+      <DependentUpon>ucTerminalMCPOption_InOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Zone.resx">
+      <DependentUpon>ucTerminalMCPOption_Zone.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Partition.resx">
+      <DependentUpon>ucTerminalMCPOption_Partition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Reader.resx">
+      <DependentUpon>ucTerminalMCPOption_Reader.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Lock.resx">
+      <DependentUpon>ucTerminalMCPOption_Lock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Holiday.resx">
+      <DependentUpon>ucTerminalMCPOption_Holiday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\option_mcp\ucTerminalMCPOption_Alarm.resx">
+      <DependentUpon>ucTerminalMCPOption_Alarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\SendUserFileToTerminalFm.resx">
+      <DependentUpon>SendUserFileToTerminalFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\SetAdminTerminalFm.resx">
+      <DependentUpon>SetAdminTerminalFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\SetReaderNameFm.resx">
+      <DependentUpon>SetReaderNameFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\terminal\ucTerminalView.resx">
+      <DependentUpon>ucTerminalView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucExitView.resx">
+      <DependentUpon>ucExitView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucLogonView_Basic.resx">
+      <DependentUpon>ucLogonView_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucLogonView.resx">
+      <DependentUpon>ucLogonView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucMainView_Basic.resx">
+      <DependentUpon>ucMainView_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucMainView.resx">
+      <DependentUpon>ucMainView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucSiteMapView_Basic.resx">
+      <DependentUpon>ucSiteMapView_Basic.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\ucSiteMapView.resx">
+      <DependentUpon>ucSiteMapView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\visitor\InfoGetVisitedFm.resx">
+      <DependentUpon>InfoGetVisitedFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\visitor\InfoVisitorFm.resx">
+      <DependentUpon>InfoVisitorFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\visitor\ucVisitorView.resx">
+      <DependentUpon>ucVisitorView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ModWorkResultFm.resx">
+      <DependentUpon>ModWorkResultFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ModWorkSummaryFm.resx">
+      <DependentUpon>ModWorkSummaryFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\OutputState\ucOutputStateInOut.resx">
+      <DependentUpon>ucOutputStateInOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ProcWorkSummaryFm.resx">
+      <DependentUpon>ProcWorkSummaryFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ProcEmployeeWorkFm.resx">
+      <DependentUpon>ProcEmployeeWorkFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SelectShiftFm.resx">
+      <DependentUpon>SelectShiftFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SetSpecialShiftFm.resx">
+      <DependentUpon>SetSpecialShiftFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ShowUserWorkList.resx">
+      <DependentUpon>ShowUserWorkList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\TransWorkResultFm.resx">
+      <DependentUpon>TransWorkResultFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ucSetWorkMenu.resx">
+      <DependentUpon>ucSetWorkMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ucProcWorkSummaryMenu.resx">
+      <DependentUpon>ucProcWorkSummaryMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ucProcWorkMenu.resx">
+      <DependentUpon>ucProcWorkMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\RegPayMoneyFm.resx">
+      <DependentUpon>RegPayMoneyFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\RegWorkShiftFm.resx">
+      <DependentUpon>RegWorkShiftFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\RegWorkTypeFm.resx">
+      <DependentUpon>RegWorkTypeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchExceptRecordFm.resx">
+      <DependentUpon>SearchExceptRecordFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchPeriodResultFm.resx">
+      <DependentUpon>SearchPeriodResultFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchPeriodSummaryFm.resx">
+      <DependentUpon>SearchPeriodSummaryFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchPersonResultFm.resx">
+      <DependentUpon>SearchPersonResultFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchPersonSummaryFm.resx">
+      <DependentUpon>SearchPersonSummaryFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\OutputState\SearchWorkStateFm.resx">
+      <DependentUpon>SearchWorkStateFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SetDetailInoutFm.resx">
+      <DependentUpon>SetDetailInoutFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SetDetailWorkShiftFm.resx">
+      <DependentUpon>SetDetailWorkShiftFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SetDetailWorkTimeFm.resx">
+      <DependentUpon>SetDetailWorkTimeFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SetEmployeeWorkFm.resx">
+      <DependentUpon>SetEmployeeWorkFm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ucCalendarWorkDay.resx">
+      <DependentUpon>ucCalendarWorkDay.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\OutputState\ucOutputStateAbsent.resx">
+      <DependentUpon>ucOutputStateAbsent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\OutputState\ucOutputStateLack.resx">
+      <DependentUpon>ucOutputStateLack.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\OutputState\ucOutputStateLate.resx">
+      <DependentUpon>ucOutputStateLate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\ucWorkView.resx">
+      <DependentUpon>ucWorkView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\ucFinish.resx">
+      <DependentUpon>ucFinish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\ucSetBasicTime.resx">
+      <DependentUpon>ucSetBasicTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\ucSetExpansionTime.resx">
+      <DependentUpon>ucSetExpansionTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\ucSetSchedule.resx">
+      <DependentUpon>ucSetSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\ucSpecificTime.resx">
+      <DependentUpon>ucSpecificTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\wizard\WizardWorkFm.resx">
+      <DependentUpon>WizardWorkFm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="view\work\SearchWeekResultFm.resx">
+      <DependentUpon>SearchWeekResultFm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main_background.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\splash.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NoneDot.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\app_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\controlbutton_close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\controlbutton_normal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh__.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Init_visual.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\process.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\system.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clear.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\page_preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\page_setup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logonBck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DuressFinger_Background.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\duress_check.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\duress_uncheck.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face_ddown.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face_down.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face_start.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face_up.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\face_uup.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_monitoring.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_monitoring_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_accesscontrol.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_accesscontrol_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WavCard1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CARD_1.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CARD_2.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_blacklist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_blacklist_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_locationmap.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_locationmap_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_meal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_meal_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_terminal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_terminal_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_tna.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_tna_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_user_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_visitor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_visitor_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_tap.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_conversion.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_conversion_enter.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_minwin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_maxwin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_closewin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_box.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unis_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_login_signin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_login_signin_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_fingerprint.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_fingerprint_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_chekbox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_checkbox_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_callman.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\text_unis.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_home_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_sitmap.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_sitmap_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_menu_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_set_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_set.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_exit_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_icon_exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_menu_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_reflash.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_reflash_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_arw_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_arw_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_green_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_red_light.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_menu_down_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_menu_up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_menu_up_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_arw_03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_arw_04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_blue_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_gry.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_gry_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_green.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_green_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_right_nev.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_right_nev_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_calandar_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_calandar_left_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_calandar_right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_calandar_right_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spoon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\welcome.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\copylight_text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\state_open.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\state_open_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\state_unlock_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\state_tlock_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\form_bg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\form_leftbg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\form_rightbg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\form_bottombg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\form_topbg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\splash.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_error.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_ok.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_question.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\step5_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\info.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\key.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg_time.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\worktime_info.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\worktime_textbox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg_time2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\worktime_clickinfo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_colset.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_print.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\treeview_minus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\treeview_dot1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_downarrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_vThumbMiddle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_uparrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scanner.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\web_left.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\web_right.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\web_left_dis.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\web_right_dis.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FloppyDisk.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AC6000.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mov_icon.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\handPoint.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\enter_key1600.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_maxwin_ex.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\accept.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_meal_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_terminal_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_terminal_enter_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_user_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_user_enter_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_visitor_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_visitor_enter_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_box_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_tap_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\splash_basic.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\welcome_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\info_basic.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\unis.common\unis.common.csproj">
+      <Project>{bfe4ec0e-0c8c-446b-8289-2b6013ca3e3f}</Project>
+      <Name>unis.common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\unis.controls\unis.controls.csproj">
+      <Project>{d204d212-99aa-463f-876f-9d8f1d8224bb}</Project>
+      <Name>unis.controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\unis.datamodel\unis.datamodel.csproj">
+      <Project>{c4ddabce-4428-4692-a214-54016a0333a5}</Project>
+      <Name>unis.datamodel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\unis.socket\unis.socket.csproj">
+      <Project>{a3513064-58eb-48f8-be6c-8e19df4f3b4a}</Project>
+      <Name>unis.socket</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_vThumbLightMiddle1.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

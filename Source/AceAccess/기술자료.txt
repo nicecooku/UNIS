@@ -1,0 +1,10 @@
+
+
+*ListCtrl의 OnClickList 이벤트에서 nItem 알아오기
+
+void CACAccessAreaDlg::OnClickListTerminal(NMHDR* pNMHDR, LRESULT* pResult)
+{
+	NM_LISTVIEW*  pNMListView = (NM_LISTVIEW*)pNMHDR;
+	int nItem = pNMListView->iItem;
+
+}

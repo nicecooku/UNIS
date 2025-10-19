@@ -1,0 +1,4 @@
+<plugin>
+   <file name="XProtect_AccesControl.dll"/>
+   <load env="Service"/>
+</plugin>

@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang=en>
+<head>
+  <title>clent side sample</title>
+  <script   src="https://code.jquery.com/jquery-3.2.1.js"  integrity="sha256-DZAnKJ/6XZ9si04Hgrsxu/8s717jcIzLy3oi35EouyE="  crossorigin="anonymous"></script>
+
+  <script type='text/javascript'>
+    $(document).ready(function(){
+      var connection = undefined;
+       if (!window.WebSocket) {
+          alert('Not Suppoert WebSockets');
+       }
+       else{
+        // if user is running mozilla then use it's built-in WebSocket
+        window.WebSocket = window.WebSocket || window.MozWebSocket;
+        // create a secure web socket connection to  127.0.0.1:8383
+        connection = new WebSocket('wss://127.0.0.1:8383');
+
+        connection.onopen = function () {
+          alert("opened");
+            // connection is opened and ready to use
+        };
+
+        connection.onerror = function (error) {
+          alert("on error" + error);
+            // an error occurred when sending/receiving data
+        };
+        //listen to the message from server
+        connection.onmessage = function (message) {
+            // try to decode json (I assume that each message from server is json)
+
+            // handle incoming message
+            alert(message["data"]);
+        };
+
+       }
+
+        $('#testtkn').on('click',function(e){
+          e.preventDefault();
+          if(connection){
+            var msg = {'identity_cn': '9b8988b9b2f34b88', 'token_internal_number': 5297}
+            // when  click the button send the json message to websocket server
+            connection.send(JSON.stringify(msg));
+          }
+        });
+
+    });
+</script>
+</head>
+<body>
+   <a id="testtkn" style="color: #FFFFFF; text-decoration: none; cursor: pointer; padding: 3px;  margin: 0px 1px 5px 5px; background-color: #005DAA;" href="#">
+     Enroll
+   </a>
+
+</body>
+</html>

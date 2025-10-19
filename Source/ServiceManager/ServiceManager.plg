@@ -1,0 +1,77 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: ServiceManager - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x412 /fo"Release/ServiceManager.res" /d "NDEBUG" "D:\SVN\Project\UNIS4\Source\ServiceManager\ServiceManager.rc"" 
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPAB9E.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /FR"Release/" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\SVN\Project\UNIS4\Source\ServiceManager\CheckThread.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\ClientSocket.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\ListenSocket.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\MainFrame.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\NTService.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\NTServiceThread.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\ServiceManager.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\Thread.cpp"
+"D:\SVN\Project\UNIS4\Source\ServiceManager\Util.cpp"
+"D:\SVN\Project\UNIS4\Source\Common\MySocket.cpp"
+]
+Creating command line "cl.exe @C:\Users\jwlee\AppData\Local\Temp\RSPAB9E.tmp" 
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPAB9F.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /FR"Release/" /Fp"Release/ServiceManager.pch" /Yc"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\SVN\Project\UNIS4\Source\ServiceManager\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\jwlee\AppData\Local\Temp\RSPAB9F.tmp" 
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPABA0.tmp" with contents
+[
+wsock32.lib /nologo /subsystem:windows /incremental:no /pdb:"Release/UNIS_ServiceManager.pdb" /machine:I386 /out:"../../Bin/UNIS_ServiceManager.exe" /libpath:"../../lib" 
+.\Release\CheckThread.obj
+.\Release\ClientSocket.obj
+.\Release\ListenSocket.obj
+.\Release\MainFrame.obj
+.\Release\NTService.obj
+.\Release\NTServiceThread.obj
+.\Release\ServiceManager.obj
+.\Release\StdAfx.obj
+.\Release\Thread.obj
+.\Release\Util.obj
+.\Release\MySocket.obj
+.\Release\ServiceManager.res
+]
+Creating command line "link.exe @C:\Users\jwlee\AppData\Local\Temp\RSPABA0.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+StdAfx.cpp
+Compiling...
+CheckThread.cpp
+ClientSocket.cpp
+ListenSocket.cpp
+MainFrame.cpp
+D:\SVN\Project\UNIS4\Source\ServiceManager\MainFrame.cpp(834) : warning C4101: 'e' : unreferenced local variable
+D:\SVN\Project\UNIS4\Source\ServiceManager\MainFrame.cpp(961) : warning C4101: 'e' : unreferenced local variable
+D:\SVN\Project\UNIS4\Source\ServiceManager\MainFrame.cpp(1102) : warning C4101: 'e' : unreferenced local variable
+D:\SVN\Project\UNIS4\Source\ServiceManager\MainFrame.cpp(1230) : warning C4101: 'e' : unreferenced local variable
+NTService.cpp
+NTServiceThread.cpp
+ServiceManager.cpp
+Thread.cpp
+Util.cpp
+D:\SVN\Project\UNIS4\Source\ServiceManager\Util.cpp(426) : warning C4244: '=' : conversion from 'unsigned long' to 'unsigned char', possible loss of data
+MySocket.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+UNIS_ServiceManager.exe - 0 error(s), 5 warning(s)
+</pre>
+</body>
+</html>

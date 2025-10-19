@@ -1,0 +1,686 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D204D212-99AA-463F-876F-9D8F1D8224BB}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>unis.controls</RootNamespace>
+    <AssemblyName>unis.controls</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>..\..\bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>none</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <OutputPath>..\..\bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug_x64\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug_x64\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_x64|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|AnyCPU'">
+    <OutputPath>bin\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|x86'">
+    <OutputPath>..\..\bin\x86\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_USC_Univ|x64'">
+    <OutputPath>bin\x64\Release_USC_Univ\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug_Basic\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\bin\x86\Debug_Basic\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_UNIS_BASIC</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug_Basic|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug_Basic\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|AnyCPU'">
+    <OutputPath>bin\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|x86'">
+    <OutputPath>..\..\bin\x86\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE;_UNIS_BASIC</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>none</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release_Basic|x64'">
+    <OutputPath>bin\x64\Release_Basic\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AeroButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="AeroButton.Designer.cs">
+      <DependentUpon>AeroButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="animator\Animation.cs" />
+    <Compile Include="animator\Animator.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="animator\Controller.cs" />
+    <Compile Include="animator\DecorationControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="animator\DoubleBitmapControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="animator\DoubleBitmapControl.Designer.cs">
+      <DependentUpon>DoubleBitmapControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="animator\DoubleBitmapForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="animator\DoubleBitmapForm.designer.cs">
+      <DependentUpon>DoubleBitmapForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="animator\ExtendedControls\TabControlEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="animator\ExtendedControls\TabControlEx.Designer.cs">
+      <DependentUpon>TabControlEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="animator\Flags.cs" />
+    <Compile Include="animator\PointFConverter.cs" />
+    <Compile Include="animator\TransfromHelper.cs" />
+    <Compile Include="button\ImageButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="button\ImageButton.Designer.cs">
+      <DependentUpon>ImageButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ComboBoxEx.Designer.cs">
+      <DependentUpon>ComboBoxEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\GripBounds.cs" />
+    <Compile Include="popup\NativeMethods.cs" />
+    <Compile Include="popup\ContextPopup.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="popup\ContextPopup.Designer.cs">
+      <DependentUpon>ContextPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\PopupAnimations.cs" />
+    <Compile Include="popup\PopupHelpCtrl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="popup\PopupHelpCtrl.Designer.cs">
+      <DependentUpon>PopupHelpCtrl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="popup\PopupHelpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CheckBoxEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CheckBoxEx.Designer.cs">
+      <DependentUpon>CheckBoxEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ColorComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ColorComboBox.Designer.cs">
+      <DependentUpon>ColorComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomComboBox.Designer.cs">
+      <DependentUpon>CustomComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PictureBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resource.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="tab_control\CustomTabControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="tab_control\CustomTabControl.Designer.cs">
+      <DependentUpon>CustomTabControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="list\CustomVerticalScrollbar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GradationGroupBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="IPAddressControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPv6AddressControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="list\ColumnHeaderEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="list\ColumnHeaderEx.Designer.cs">
+      <DependentUpon>ColumnHeaderEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LabelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="list\ListViewCustomEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="list\ListViewCustomEx.Designer.cs">
+      <DependentUpon>ListViewCustomEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="list\ListViewEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="list\ListViewEx.Designer.cs">
+      <DependentUpon>ListViewEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoadingCircle.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LoadingCircleToolStripMenuItem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MACAddressControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PanelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="button\RibbonButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RibbonLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="StartEndTimeControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TableLayoutPanelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TableLayoutPanelEx.Designer.cs">
+      <DependentUpon>TableLayoutPanelEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="tab_control\CustomTabButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="tab_control\CustomTabButton.Designer.cs">
+      <DependentUpon>CustomTabButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TextBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="button\ColorButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="button\ColorButton.Designer.cs">
+      <DependentUpon>ColorButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="text\CedeFocusEventArgs.cs" />
+    <Compile Include="text\DecimalValue.cs" />
+    <Compile Include="text\FieldChangedEventArgs.cs" />
+    <Compile Include="text\FieldControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="text\FieldValidatedEventArgs.cs" />
+    <Compile Include="text\FlexFieldControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="text\FlexFieldControlDesigner.cs" />
+    <Compile Include="text\HexadecimalValue.cs" />
+    <Compile Include="text\IValueFormatter.cs" />
+    <Compile Include="text\NativeMethods.cs" />
+    <Compile Include="text\SeparatorControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="text\SeparatorMouseEventArgs.cs" />
+    <Compile Include="time\ucTimeLine.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="time\ucTimeLine.Designer.cs">
+      <DependentUpon>ucTimeLine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="time\ucTimeSet1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="time\ucTimeSet1.Designer.cs">
+      <DependentUpon>ucTimeSet1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="time\ucTimeSet2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="time\ucTimeSet2.Designer.cs">
+      <DependentUpon>ucTimeSet2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WaterMarkText.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="list\CustomHorizontalScrollbar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="WebCamCapture.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="WebCamCapture.Designer.cs">
+      <DependentUpon>WebCamCapture.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AeroButton.resx">
+      <DependentUpon>AeroButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="animator\DoubleBitmapForm.resx">
+      <DependentUpon>DoubleBitmapForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="button\ImageButton.resx">
+      <DependentUpon>ImageButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ComboBoxEx.resx">
+      <DependentUpon>ComboBoxEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\PopupHelpCtrl.resx">
+      <DependentUpon>PopupHelpCtrl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CheckBoxEx.resx">
+      <DependentUpon>CheckBoxEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ColorComboBox.resx">
+      <DependentUpon>ColorComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomComboBox.resx">
+      <DependentUpon>CustomComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PictureBoxEx.resx">
+      <DependentUpon>PictureBoxEx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="popup\PopupHelpForm.resx">
+      <DependentUpon>PopupHelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tab_control\CustomTabControl.resx">
+      <DependentUpon>CustomTabControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="list\CustomVerticalScrollbar.resx">
+      <DependentUpon>CustomVerticalScrollbar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="list\ColumnHeaderEx.resx">
+      <DependentUpon>ColumnHeaderEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LabelEx.resx">
+      <DependentUpon>LabelEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="list\ListViewCustomEx.resx">
+      <DependentUpon>ListViewCustomEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="list\ListViewEx.resx">
+      <DependentUpon>ListViewEx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="list\CustomHorizontalScrollbar.resx">
+      <DependentUpon>CustomHorizontalScrollbar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tab_control\CustomTabButton.resx">
+      <DependentUpon>CustomTabButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="button\ColorButton.resx">
+      <DependentUpon>ColorButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TextBoxEx.resx">
+      <DependentUpon>TextBoxEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="time\ucTimeLine.resx">
+      <DependentUpon>ucTimeLine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="time\ucTimeSet1.resx">
+      <DependentUpon>ucTimeSet1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="time\ucTimeSet2.resx">
+      <DependentUpon>ucTimeSet2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WebCamCapture.resx">
+      <DependentUpon>WebCamCapture.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_checkbox_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bt_checkbox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\combo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\combo_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_question.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num_colon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_1_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_2_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day1_3_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_1_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_2_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_day2_3_click.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_0.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\num2_9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\unis.common\unis.common.csproj">
+      <Project>{bfe4ec0e-0c8c-446b-8289-2b6013ca3e3f}</Project>
+      <Name>unis.common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\unis.datamodel\unis.datamodel.csproj">
+      <Project>{c4ddabce-4428-4692-a214-54016a0333a5}</Project>
+      <Name>unis.datamodel</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_hThumbMiddle3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_vThumbLightMiddle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\scroll_hThumbLightMiddle.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

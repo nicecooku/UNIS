@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="initial-scale=1.0, user-scalable=no">
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <style>
+      /* Always set the map height explicitly to define the size of the div
+       * element that contains the map. */
+      #map {
+        height: 100%;
+      }
+      /* Optional: Makes the sample page fill the window. */
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <script async defer
+    src="http://maps.googleapis.com/maps/api/js?key=AIzaSyBi2smj3ol5V64bmBm3Z-f_dBhgW9DmXIk&sensor=false">
+    </script>
+  </head>
+  <body>
+    <div id="map"></div>
+    <script>
+      function codeLatLng(x, y) {
+
+	var uluru = new google.maps.LatLng(x, y);
+        var map = new google.maps.Map(document.getElementById('map'), {
+          zoom: 16,
+          center: uluru
+        });
+
+
+        var infowindow = new google.maps.InfoWindow({
+          maxWidth: 200
+        });
+
+        var marker = new google.maps.Marker({
+          position: uluru,
+          map: map,
+          title: 'Position'
+        });
+        marker.addListener('click', function() {
+          infowindow.open(map, marker);
+        });
+      }
+    </script>
+  </body>
+</html>

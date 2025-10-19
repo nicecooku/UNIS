@@ -1,0 +1,33 @@
+Microsoft Developer Studio Workspace File, Format Version 6.00
+# WARNING: DO NOT EDIT OR DELETE THIS WORKSPACE FILE!
+
+###############################################################################
+
+Project: "UNISRes_Tahoma"=.\UNISRes_Tahoma.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+    begin source code control
+    "$/Project/UNIS4_사용금지/Source/MakeResource/UNISRes_Tahoma", AIZAAAAA
+    ..\..\..\..\..\..\vss_sw\project\unis\source\makeresource\unisres_tahoma
+    end source code control
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Global:
+
+Package=<5>
+{{{
+}}}
+
+Package=<3>
+{{{
+}}}
+
+###############################################################################
+

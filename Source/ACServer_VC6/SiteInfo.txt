@@ -1,0 +1,54 @@
+/**********************************************************************************************
+// 외부 DB 인증 기록 출력 사이트 설명
+// 외부 DB 전송 Process 구현 시 이곳에 사이트 정보 추가해 주시기 바랍니다.
+
+// UNIS.INI 추가 사항
+
+[Export Database Info]
+ExportNum=1
+
+[Export Database 1]
+IsUsed=1
+OdbcName=UNIS_PeopleCount
+DBMS=Oracle
+LogonID=pdaprd
+LogonPW=lgfprd99
+SiteName=LG Fashion
+SiteCode=0001
+
+// Export DBMS와의 연결을 체크하기위한 쿼리이므로 부하가 안걸리는걸루 하여야 함.
+QueryForCheck=select count(*) from TB_PPCNT10 where PC10_DATE='20100204' 
+
+
+***********************************************************************************************/
+
+[LgFashion]
+SiteName=LgFashion
+SiteCode=1
+Developer=이재우
+Purpose=LgFashion People Count
+Date=2010.02.04
+// 구현 함수
+BOOL ExportData_LgFashion(long TerminalID, BASIC_LOG_DATA* pBasicData);
+BOOL ExportDataFromList_LgFashion(LGFASHION_EXPORT_DATA *pExportData);
+
+[동양공전]
+SiteName=동양공전
+SiteCode=2
+Developer=김광석
+Purpose=동양공전 학사관리 연동
+Date=2010.02.12
+
+[NIKE]
+SiteName=나이키 코리아
+SiteCode=3
+Developer=이재우
+Purpose=People Count
+Date=2010.07
+
+[강원랜드]
+SiteName=강원랜드
+SiteCode=4
+Developer=이재우
+Purpose=People Count 잔존인원을 계산하여 티켓 판매여부를 판단.(LCD 연동)
+Date=2011.03

@@ -1,0 +1,540 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="..\Common\UCMultiLang\excel9.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\MySocket.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\Cryptography\Seed256\SEED256.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\UCMultiLang\SpreadSheet.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\TimeZoneInformation\TimeZoneInformation.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\UCMultiLang\UCMultiLang.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\UDBClient\UDBClient.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ImageLib\JPEG.CPP">
+      <Filter>ImageLib</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ImageLib\Jpegfile.cpp">
+      <Filter>ImageLib</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\adler32.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\compress.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\deflate.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\infblock.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\infcodes.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\inffast.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\inflate.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\inftrees.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\infutil.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\trees.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\uncompr.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ZipCompress\zutil.c">
+      <Filter>ZipCompress</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\SMTP\Base64.cpp">
+      <Filter>SMTP</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\SMTP\SMTPSender.cpp">
+      <Filter>SMTP</Filter>
+    </ClCompile>
+    <ClCompile Include="AccessCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AccessGroupShift.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ACServer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AuthThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Branch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CheckThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientSocket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientSocketPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CmdDownThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConvertString.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Custom_ShopriteAccess.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Customize.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DBFunction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DDNSSocket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ExportData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HttpManagerEx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="json\jsoncpp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MailThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MobileKeyProcessor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MobileKeySynch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MobileKeySyncThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgOutThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NTService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NTServiceThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OdbcObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PacketData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RFID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SocketThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SocketThreadForClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TempLogThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Terminal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TerminalSocket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TerminalSocketPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Thread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TransThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Util.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="w3c.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WorkerThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Inc\CommonDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UCMultiLang\excel9.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\MySocket.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Inc\PeopleCountDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Inc\PeopleCountWebDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\Cryptography\Seed256\SEED256.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UCMultiLang\SpreadSheet.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\TimeZoneInformation\TimeZoneInformation.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UCMultiLang\UCMultiLang.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UCMultiLang\UCMultiLangDef.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UCSocketClient\UCSocketClientType.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UDBClient\UDBClient.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\UDBClient\UDBDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\NVR\UnionDbApi.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\NVR\UnionDefs.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\NVR\UnionNvtApi.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\NVR\UnionNvcApi.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ImageLib\JCONFIG.H">
+      <Filter>ImageLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ImageLib\JMORECFG.H">
+      <Filter>ImageLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ImageLib\JPEG.H">
+      <Filter>ImageLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ImageLib\Jpegfile.h">
+      <Filter>ImageLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ImageLib\JPEGLIB.H">
+      <Filter>ImageLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\deflate.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\GZipHelper.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\infblock.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\infcodes.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\inffast.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\inffixed.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\inftrees.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\infutil.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\trees.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\zutil.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\zlib.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ZipCompress\zconf.h">
+      <Filter>ZipCompress</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\SMTP\Base64.h">
+      <Filter>SMTP</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\SMTP\SMTPSender.h">
+      <Filter>SMTP</Filter>
+    </ClInclude>
+    <ClInclude Include="AccessCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AccessGroupShift.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ACServer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AppVersion.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AuthThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Branch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CheckThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientSocket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientSocketPool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CmdDownThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConvertString.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Custom_ShopriteAccess.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Customize.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Database.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DBFunction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Inc\DDNS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DDNSSocket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ExportData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HttpManagerEx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MailThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryPool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MobileKeyProcessor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MobileKeySynch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MobileKeySyncThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgOutThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NTService.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NTServiceThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NTServmsg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OdbcObject.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PacketData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Predefine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RFID.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SocketThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SocketThreadForClient.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TempLogThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Terminal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TerminalSocket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TerminalSocketPool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Thread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TransThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="w3c.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WorkerThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryLeakFinder.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\Common\ImageLib\JpegLib.lib">
+      <Filter>ImageLib</Filter>
+    </Library>
+    <Library Include="..\..\Lib\hid.lib">
+      <Filter>USBLock</Filter>
+    </Library>
+    <Library Include="..\..\Lib\l_mega.lib">
+      <Filter>USBLock</Filter>
+    </Library>
+    <Library Include="..\..\Lib\SETUPAPI.LIB">
+      <Filter>USBLock</Filter>
+    </Library>
+    <Library Include="..\..\Lib\whc.lib">
+      <Filter>USBLock</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\ACServer.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\ACServer1.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\AceAccess.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\icon_close.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\icon_dis.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\icon_con.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\icon_logon.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="..\AceAccess\res\icon_open.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Common\Cryptography\Seed256\SEED.tab">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="res\ACServer.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="History.txt" />
+    <Text Include="SiteInfo.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>{8dcb79a8-bf4f-4140-a6e8-6c70933a09e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{f1a8eefc-0aae-4783-bb4c-3b444de3651f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImageLib">
+      <UniqueIdentifier>{f5cf1321-73c3-4fd6-9f0a-7c1a8744540a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{77a55229-10ae-4f39-8525-94cd469a9f55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SMTP">
+      <UniqueIdentifier>{4491639b-0fb6-48ac-b3a1-52464e4589c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4a19c0a0-4352-4122-983f-f6c36f66dbec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="USBLock">
+      <UniqueIdentifier>{21ed7357-a6f0-46a1-bfb2-9d991ff98bee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ZipCompress">
+      <UniqueIdentifier>{e2e7f022-afd9-41bc-9ab8-e6a650233b57}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ACServer.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

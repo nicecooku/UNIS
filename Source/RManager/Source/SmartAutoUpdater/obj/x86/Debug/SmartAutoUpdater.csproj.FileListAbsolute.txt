@@ -1,0 +1,9 @@
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\SmartAutoUpdater.exe.config
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\SmartAutoUpdater.exe
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\SmartAutoUpdater.pdb
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.csprojResolveAssemblyReference.cache
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.UpdateFm.resources
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.Properties.Resources.resources
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.csproj.GenerateResource.Cache
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.exe
+D:\Project\UNIS\표준버전\Source\RManager\Source\SmartAutoUpdater\obj\x86\Debug\SmartAutoUpdater.pdb

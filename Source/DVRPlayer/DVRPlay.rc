@@ -1,0 +1,328 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\DVRPlay.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\DVRPlay.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DVRPLAY_DLG DIALOGEX 0, 0, 446, 338
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_TOPMOST | WS_EX_APPWINDOW
+CAPTION "DVRPlayer"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_STATIC_SCREEN,"Static",SS_BLACKRECT,48,40,123,66
+    CONTROL         "",IDC_SEARCH_TIME_STATIC,"Static",SS_BLACKRECT,3,311,249,9
+    EDITTEXT        IDC_TIME,171,322,88,14,ES_AUTOHSCROLL | WS_DISABLED
+    PUSHBUTTON      "<<",IDC_MEDIA_FB_BUTTON,5,322,25,14
+    PUSHBUTTON      "<",IDC_MEIDA_PB_BUTTON,38,322,25,14
+    PUSHBUTTON      "||",IDC_MEDIA_PAUSE_BUTTON,71,322,25,14
+    PUSHBUTTON      ">",IDC_MEDIA_PF_BUTTON,104,322,25,14
+    PUSHBUTTON      ">>",IDC_MEDIA_FF_BUTTON,137,322,25,14
+    PUSHBUTTON      "&Close",IDC_BT_CLOSE,378,322,50,14
+    PUSHBUTTON      "&Live",IDC_BT_LIVE,321,321,50,14
+END
+
+IDD_DVRLIVE_DLG DIALOGEX 0, 0, 739, 449
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Live View"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_STATIC_SCREEN,"Static",SS_BLACKRECT,25,204,86,45
+    CONTROL         "",IDC_EVENT,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,445,135,92,130
+    EDITTEXT        IDC_TIME,445,115,92,14,ES_AUTOHSCROLL | WS_DISABLED
+    PUSHBUTTON      "1",IDC_CH01_BUTTON,150,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "2",IDC_CH02_BUTTON,175,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "3",IDC_CH03_BUTTON,200,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "4",IDC_CH04_BUTTON,225,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "5",IDC_CH05_BUTTON,250,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "6",IDC_CH06_BUTTON,275,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "7",IDC_CH07_BUTTON,300,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "8",IDC_CH08_BUTTON,325,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "9",IDC_CH09_BUTTON,350,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "10",IDC_CH10_BUTTON,375,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "11",IDC_CH11_BUTTON,150,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "12",IDC_CH12_BUTTON,175,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "13",IDC_CH13_BUTTON,200,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "14",IDC_CH14_BUTTON,225,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "15",IDC_CH15_BUTTON,250,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "16",IDC_CH16_BUTTON,275,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "17",IDC_CH17_BUTTON,300,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "18",IDC_CH18_BUTTON,325,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "19",IDC_CH19_BUTTON,350,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "20",IDC_CH20_BUTTON,375,351,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "1",IDC_LAYOUT_1x1_BUTTON,13,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "4",IDC_LAYOUT_2x2_BUTTON,38,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "9",IDC_LAYOUT_3x3_BUTTON,63,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "16",IDC_LAYOUT_4x4_BUTTON,88,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "^",IDC_PTZ_UP,475,9,30,17
+    PUSHBUTTON      "<",IDC_PTZ_LEFT,445,26,30,17
+    PUSHBUTTON      ">",IDC_PTZ_RIGHT,505,26,30,17
+    PUSHBUTTON      "v",IDC_PTZ_DOWN,475,42,30,17
+    PUSHBUTTON      "F+",IDC_PTZ_FOCUSP,496,67,26,17
+    PUSHBUTTON      "F-",IDC_PTZ_FOCUSM,496,86,26,17
+    PUSHBUTTON      "Z+",IDC_PTZ_ZOOMP,457,67,26,17
+    PUSHBUTTON      "Z-",IDC_PTZ_ZOOMM,457,86,26,17
+    EDITTEXT        IDC_PTZ_CAM,615,393,102,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    PUSHBUTTON      "Connect",IDC_VIEWER_CONNECT,555,351,50,14,NOT WS_VISIBLE
+    PUSHBUTTON      "Disconnet",IDC_VIEWER_DISCONNECT,623,351,50,14,NOT WS_VISIBLE
+    PUSHBUTTON      "Hdd",IDC_SDINFO,558,373,50,14,NOT WS_VISIBLE
+    EDITTEXT        IDC_SD_INFO,623,371,51,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    EDITTEXT        IDC_VIEWER_IP,495,351,40,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    EDITTEXT        IDC_VIEWER_PORT,497,370,40,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    EDITTEXT        IDC_VIEWER_ID,497,392,40,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    EDITTEXT        IDC_VIEWER_PW,497,414,40,14,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    LTEXT           "IPAddress",IDC_TXT_ADDR,421,353,34,8,NOT WS_VISIBLE
+    LTEXT           "Port",IDC_TXT_PORT,423,371,14,8,NOT WS_VISIBLE
+    LTEXT           "ID",IDC_TXT_ID,423,393,8,8,NOT WS_VISIBLE
+    LTEXT           "Password",IDC_TXT_PW,427,420,32,8,NOT WS_VISIBLE
+    PUSHBUTTON      "20",IDC_LAYOUT_5x5_BUTTON,113,330,20,14,NOT WS_VISIBLE
+    PUSHBUTTON      "&Close",IDC_BT_CLOSE,445,285,92,14
+    PUSHBUTTON      "&Max View",IDC_BT_MAX,445,268,92,14
+END
+
+IDD_DLG_MSG DIALOGEX 0, 0, 254, 33
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CTEXT           "Message",IDC_STATIC_TEXT,7,7,240,19
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DVRPLAY_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 3
+        RIGHTMARGIN, 439
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 335
+    END
+
+    IDD_DVRLIVE_DLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 732
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 442
+    END
+
+    IDD_DLG_MSG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 247
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 26
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_SEARCH_SLIDER_BG    BITMAP                  "res\\slider_nor.bmp"
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 영어(미국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About DVRPlay"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "DVRPlay, Version 1.0",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2014",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "OK",IDOK,113,41,50,14,WS_GROUP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "DVRPlay.exe"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "DVRPlay.exe"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "&About DVRPlay..."
+END
+
+#endif    // 영어(미국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\DVRPlay.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

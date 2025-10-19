@@ -1,0 +1,175 @@
+﻿빌드 시작: 2019-08-06 오전 10:12:33
+     1>2 노드의 "D:\Project\UNIS\표준버전\Source\CmdProcess\CmdProcess.vcxproj" 프로젝트(Build 대상)입니다.
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\CL.exe /c /I./ /I../../inc /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _AC7000_MULTI /D _AC7000 /D _VC80_UPGRADE=0x0600 /D _MBCS /D _AFXDLL /D _CRT_SECURE_NO_WARNINGS /D _WINSOCK_DEPRECATED_NO_WARNINGS /D _CRT_NON_CONFORMING_SWPRINTFS /D NO_WARN_MBCS_MFC_DEPRECATION /Gm /EHsc /RTC1 /MDd /GS /Gy- /fp:precise /Zc:wchar_t /Zc:forScope /Yc"stdafx.h" /Fp".\Debug\CmdProcess.pch" /Fo".\Debug\\" /Fd".\Debug\vc120.pdb" /FR".\Debug\\" /Gd /TP /analyze- /errorReport:prompt StdAfx.cpp
+         StdAfx.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\CL.exe /c /I./ /I../../inc /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _AC7000_MULTI /D _AC7000 /D _VC80_UPGRADE=0x0600 /D _MBCS /D _AFXDLL /D _CRT_SECURE_NO_WARNINGS /D _WINSOCK_DEPRECATED_NO_WARNINGS /D _CRT_NON_CONFORMING_SWPRINTFS /D NO_WARN_MBCS_MFC_DEPRECATION /Gm /EHsc /RTC1 /MDd /GS /Gy- /fp:precise /Zc:wchar_t /Zc:forScope /Fo".\Debug\\" /Fd".\Debug\vc120.pdb" /FR".\Debug\\" /Gd /TP /analyze- /errorReport:prompt ..\Common\Cryptography\AES256\Rijndael.cpp ..\Common\Cryptography\SEED256\SEED256.cpp ..\Common\MySocket.cpp ..\Common\UCSocketClient\UCSocketClient.cpp ..\Common\UDBClient\UDBClient.cpp CheckThread.cpp ClientSocket.cpp CmdDownThread.cpp CmdProcess.cpp DBFunction.cpp ListenSocket.cpp MainFrame.cpp MsgOutThread.cpp NTService.cpp NTServiceThread.cpp PacketData.cpp SocketThread.cpp Terminal.cpp TerminalSocket.cpp TerminalSocketPool.cpp Thread.cpp User.cpp Util.cpp
+         Util.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(45): warning C4244: '인수' : 'long'에서 'BYTE'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(813): warning C4244: '=' : 'WORD'에서 'BYTE'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(833): warning C4244: '=' : 'WORD'에서 'BYTE'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(1365): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(1866): warning C4244: '=' : 'long'에서 'BYTE'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2034): warning C4244: '=' : 'UCBioAPI_UINT32'에서 'SHORT'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2040): warning C4244: '=' : 'UCBioAPI_UINT32'에서 'SHORT'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2042): warning C4244: '=' : 'long'에서 'BYTE'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2106): warning C4244: '=' : 'long'에서 'SHORT'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2316): warning C4244: '=' : 'long'에서 'SHORT'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2443): warning C4244: '=' : 'long'에서 'short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2549): warning C4244: '=' : 'LONGLONG'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2554): warning C4244: 'return' : 'LONGLONG'에서 'double'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\util.cpp(2996): warning C4996: 'stricmp': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _stricmp. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\include\string.h(253) : 'stricmp' 선언을 참조하십시오.
+         User.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\user.cpp(754): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\user.cpp(808): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+         Thread.cpp
+         TerminalSocketPool.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         TerminalSocket.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         Terminal.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(213): warning C4800: 'BOOL' : 'true' 또는 'false'로 bool 값을 강제하고 있습니다(성능 경고).
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(295): warning C4244: '=' : 'long'에서 'short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(425): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(489): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(707): warning C4800: 'BOOL' : 'true' 또는 'false'로 bool 값을 강제하고 있습니다(성능 경고).
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(880): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\terminal.cpp(929): warning C4244: '=' : 'unsigned long'에서 'unsigned short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+         SocketThread.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         PacketData.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         NTServiceThread.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         NTService.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         MsgOutThread.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         MainFrame.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(141): warning C4996: 'stricmp': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _stricmp. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\include\string.h(253) : 'stricmp' 선언을 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(143): warning C4996: 'stricmp': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _stricmp. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\include\string.h(253) : 'stricmp' 선언을 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(231): warning C4996: 'GetVersionExA': deprecated로 선언되었습니다.
+                 c:\program files (x86)\windows kits\8.1\include\um\sysinfoapi.h(433) : 'GetVersionExA' 선언을 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(367): warning C4101: 'a' :참조되지 않은 지역 변수입니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(472): warning C4805: '==' : 연산에 'BOOL' 형식과 'bool' 형식을 함께 사용하는 것은 안전하지 않습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(918): warning C4101: 'dwLen' :참조되지 않은 지역 변수입니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(1152): warning C4244: '=' : 'long'에서 'short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\mainframe.cpp(1246): warning C4172: 지역 변수 또는 임시 변수의 주소를 반환하고 있습니다.
+         ListenSocket.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         DBFunction.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         CmdProcess.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\cmdprocess.cpp(75): warning C4996: 'CWinApp::Enable3dControls': CWinApp::Enable3dControls is no longer needed. You should remove this call.
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\afxwin.h(5178) : 'CWinApp::Enable3dControls' 선언을 참조하십시오.
+         CmdDownThread.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\cmddownthread.cpp(279): warning C4101: 'regTime' :참조되지 않은 지역 변수입니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\cmddownthread.cpp(279): warning C4101: 'officeCode' :참조되지 않은 지역 변수입니다.
+     1>d:\project\unis\표준버전\source\cmdprocess\cmddownthread.cpp(279): warning C4101: 'accessGroup' :참조되지 않은 지역 변수입니다.
+         ClientSocket.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         CheckThread.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+     1>d:\project\unis\표준버전\source\cmdprocess\checkthread.cpp(251): warning C4244: '=' : 'long'에서 'short'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+         UDBClient.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         UCSocketClient.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>d:\project\unis\표준버전\source\common\udbclient\udbdefine.h(32): warning C4005: 'DB_UNKNOWN' : 매크로 재정의
+                 c:\program files (x86)\microsoft visual studio 12.0\vc\atlmfc\include\ocdb.h(232) : 'DB_UNKNOWN'의 이전 정의를 참조하십시오.
+         코드를 생성하고 있습니다...
+         컴파일하고 있습니다...
+         MySocket.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         SEED256.cpp
+         Rijndael.cpp
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1306): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1317): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1328): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1349): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1360): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+     1>d:\project\unis\표준버전\source\common\cryptography\aes256\rijndael.cpp(1372): warning C4018: '<' : signed 또는 unsigned가 일치하지 않습니다.
+         코드를 생성하고 있습니다...
+       ResourceCompile:
+         C:\Program Files (x86)\Windows Kits\8.1\bin\x86\rc.exe /D _DEBUG /D _VC80_UPGRADE=0x0600 /D _AFXDLL /l"0x0412" /nologo /fo".\Debug\CmdProcess.res" CmdProcess.rc 
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:".\Debug\CmdProcess.exe" /INCREMENTAL /NOLOGO /LIBPATH:../../lib wsock32.lib UCBioBSP.lib WSEngine.lib /NODEFAULTLIB:libc.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:"C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\Include\Manifest\dpiaware.manifest" /DEBUG /PDB:".\Debug\CmdProcess.pdb" /SUBSYSTEM:WINDOWS /STACK:"10485760" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\Debug\CmdProcess.lib" /MACHINE:X86 /SAFESEH .\Debug\CmdProcess.res
+         .\Debug\Rijndael.obj
+         .\Debug\SEED256.obj
+         .\Debug\MySocket.obj
+         .\Debug\UCSocketClient.obj
+         .\Debug\UDBClient.obj
+         .\Debug\CheckThread.obj
+         .\Debug\ClientSocket.obj
+         .\Debug\CmdDownThread.obj
+         .\Debug\CmdProcess.obj
+         .\Debug\DBFunction.obj
+         .\Debug\ListenSocket.obj
+         .\Debug\MainFrame.obj
+         .\Debug\MsgOutThread.obj
+         .\Debug\NTService.obj
+         .\Debug\NTServiceThread.obj
+         .\Debug\PacketData.obj
+         .\Debug\SocketThread.obj
+         .\Debug\StdAfx.obj
+         .\Debug\Terminal.obj
+         .\Debug\TerminalSocket.obj
+         .\Debug\TerminalSocketPool.obj
+         .\Debug\Thread.obj
+         .\Debug\User.obj
+         .\Debug\Util.obj
+     1>Rijndael.obj : warning LNK4075: '/EDITANDCONTINUE'이(가) '/SAFESEH' 사양으로 인해 무시됩니다.
+         CmdProcess.vcxproj -> D:\Project\UNIS\표준버전\Source\CmdProcess\.\Debug\CmdProcess.exe
+       BscMake:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\bscmake.exe /nologo /o".\Debug\CmdProcess.bsc" .\Debug\Rijndael.sbr .\Debug\SEED256.sbr .\Debug\MySocket.sbr .\Debug\UCSocketClient.sbr .\Debug\UDBClient.sbr .\Debug\CheckThread.sbr .\Debug\ClientSocket.sbr .\Debug\CmdDownThread.sbr .\Debug\CmdProcess.sbr .\Debug\DBFunction.sbr .\Debug\ListenSocket.sbr .\Debug\MainFrame.sbr .\Debug\MsgOutThread.sbr .\Debug\NTService.sbr .\Debug\NTServiceThread.sbr .\Debug\PacketData.sbr .\Debug\SocketThread.sbr .\Debug\StdAfx.sbr .\Debug\Terminal.sbr .\Debug\TerminalSocket.sbr .\Debug\TerminalSocketPool.sbr .\Debug\Thread.sbr .\Debug\User.sbr .\Debug\Util.sbr
+     1>"D:\Project\UNIS\표준버전\Source\CmdProcess\CmdProcess.vcxproj" 프로젝트를 빌드했습니다(Build 대상).
+
+빌드했습니다.
+
+경과 시간: 00:00:41.81

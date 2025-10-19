@@ -1,0 +1,5 @@
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\unis.loader.dll
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\unis.loader.pdb
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.loader\obj\x86\Debug\unis.loader.csprojResolveAssemblyReference.cache
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.loader\obj\x86\Debug\unis.loader.dll
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.loader\obj\x86\Debug\unis.loader.pdb

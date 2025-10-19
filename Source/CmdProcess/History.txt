@@ -1,0 +1,9 @@
+# v1.2.0.0
+  -Modify(이재우) : 기존에 UNIS_Server에서 처리하던 tChangedInfo 프로세스를 UNIS_CmdProcess에서 처리하도록 수정함.
+  -Fixed(이재우) : 사용자 일괄 배치 시 DB와 Broadcast 간 동기화 오류 수정
+  
+  v1.3.1.0
+  -Modify(강용천, 2016-12-29) : USER_DATA Packet Partition 추가 및 Command 생성 시 partition값 적용.
+  
+  v1.3.2.0
+  -Modify(강용천, 2017-3-24) : 단말기 사용자 자동 동기화 시 현재 연결된 단말기만 동기화 커맨드 생성할지 옵션화

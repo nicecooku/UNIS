@@ -1,0 +1,111 @@
+Sample Token ADD:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<EVENT>
+<plasectrxGatewayDN>cn=e3a755988b1e46bb,ou=gateways,dc=plasec</plasectrxGatewayDN>
+<cn>791b246e641e401c</cn>
+<plasectrxRecdate>20170406102731-0400</plasectrxRecdate>
+<plasectrxPaneldate>20170406102731-0400</plasectrxPaneldate>
+<plasectrxRecdateUTC>20170406142731Z</plasectrxRecdateUTC>
+<plasectrxPaneldateUTC>20170406142731Z</plasectrxPaneldateUTC>
+<plasectrxEvtypename>User audit</plasectrxEvtypename>
+<plasectrxBackgroundColor>#FFFFFF</plasectrxBackgroundColor>
+<plasectrxForegroundColor>#000000</plasectrxForegroundColor>
+<plasectrxAckBackgroundColor>#FFFFFF</plasectrxAckBackgroundColor>
+<plasectrxAckForegroundColor>#000000</plasectrxAckForegroundColor>
+<plasectrxEventname>Record added</plasectrxEventname>
+<plasectrxPanelname></plasectrxPanelname>
+<plasectrxSourcename>Token 654321, Bannon, Race, G</plasectrxSourcename>
+<plasectrxPointaddress>         2</plasectrxPointaddress>
+<plasectrxPointDN>cn=2,ou=points,dc=plasec</plasectrxPointDN>
+<plasectrxEvtypeaddress>        13</plasectrxEvtypeaddress>
+<plasectrxSourceDN>cn=3,ou=tokens,cn=0539e15f79eb4c67,ou=identities,dc=plasec</plasectrxSourceDN>
+<plasectrxSourcetype>         3</plasectrxSourcetype>
+<plasectrxOperatorname>Administrator, System</plasectrxOperatorname>
+<plasectrxPri>       200</plasectrxPri>
+<plasectrxMsg>plasecToken</plasectrxMsg>
+<plasectrxIdentityDN>cn=0,ou=identities,dc=plasec</plasectrxIdentityDN>
+<plasectrxCardno>             654321</plasectrxCardno>
+<plasectrxLname>Administrator</plasectrxLname>
+<plasectrxFname>System</plasectrxFname>
+<plasectrxHasCamera>0</plasectrxHasCamera>
+<plasectrxHasNotes>0</plasectrxHasNotes>
+<plasectrxHasSoftTriggerSet>0</plasectrxHasSoftTriggerSet>
+<plasectrxShowVideo>0</plasectrxShowVideo>
+<plasectrxSeqno>0</plasectrxSeqno>
+<plasectrxIsAlarm>1</plasectrxIsAlarm>
+</EVENT>
+
+Sample token Update (Change status):
+<?xml version="1.0" encoding="UTF-8"?>
+<EVENT>
+<plasectrxGatewayDN>cn=e3a755988b1e46bb,ou=gateways,dc=plasec</plasectrxGatewayDN>
+<cn>c0e47feddc1044eb</cn>
+<plasectrxRecdate>20170406103133-0400</plasectrxRecdate>
+<plasectrxPaneldate>20170406103132-0400</plasectrxPaneldate>
+<plasectrxRecdateUTC>20170406143133Z</plasectrxRecdateUTC>
+<plasectrxPaneldateUTC>20170406143132Z</plasectrxPaneldateUTC>
+<plasectrxEvtypename>User audit</plasectrxEvtypename>
+<plasectrxBackgroundColor>#FFFFFF</plasectrxBackgroundColor>
+<plasectrxForegroundColor>#000000</plasectrxForegroundColor>
+<plasectrxAckBackgroundColor>#FFFFFF</plasectrxAckBackgroundColor>
+<plasectrxAckForegroundColor>#000000</plasectrxAckForegroundColor>
+<plasectrxEventname>Record updated</plasectrxEventname>
+<plasectrxPanelname></plasectrxPanelname>
+<plasectrxSourcename>Token 654321, Bannon, Race, G</plasectrxSourcename>
+<plasectrxPointaddress>         3</plasectrxPointaddress>
+<plasectrxPointDN>cn=3,ou=points,dc=plasec</plasectrxPointDN>
+<plasectrxEvtypeaddress>        13</plasectrxEvtypeaddress>
+<plasectrxSourceDN>cn=3,ou=tokens,cn=0539e15f79eb4c67,ou=identities,dc=plasec</plasectrxSourceDN>
+<plasectrxSourcetype>         3</plasectrxSourcetype>
+<plasectrxOperatorname>Administrator, System</plasectrxOperatorname>
+<plasectrxPri>        40</plasectrxPri>
+<plasectrxMsg>plasecToken</plasectrxMsg>
+<plasectrxIdentityDN>cn=0,ou=identities,dc=plasec</plasectrxIdentityDN>
+<plasectrxCardno>             654321</plasectrxCardno>
+<plasectrxLname>Administrator</plasectrxLname>
+<plasectrxFname>System</plasectrxFname>
+<plasectrxHasCamera>0</plasectrxHasCamera>
+<plasectrxHasNotes>0</plasectrxHasNotes>
+<plasectrxHasSoftTriggerSet>0</plasectrxHasSoftTriggerSet>
+<plasectrxShowVideo>0</plasectrxShowVideo>
+<plasectrxSeqno>0</plasectrxSeqno>
+<plasectrxIsAlarm>1</plasectrxIsAlarm>
+</EVENT>
+
+Sample Token Delete:
+<?xml version="1.0" encoding="UTF-8"?>
+<EVENT>
+<plasectrxGatewayDN>cn=e3a755988b1e46bb,ou=gateways,dc=plasec</plasectrxGatewayDN>
+<cn>9a2d9ed34cd24144</cn>
+<plasectrxRecdate>20170406103641-0400</plasectrxRecdate>
+<plasectrxPaneldate>20170406103640-0400</plasectrxPaneldate>
+<plasectrxRecdateUTC>20170406143641Z</plasectrxRecdateUTC>
+<plasectrxPaneldateUTC>20170406143640Z</plasectrxPaneldateUTC>
+<plasectrxEvtypename>User audit</plasectrxEvtypename>
+<plasectrxBackgroundColor>#208594</plasectrxBackgroundColor>
+<plasectrxForegroundColor>#ffffff</plasectrxForegroundColor>
+<plasectrxAckBackgroundColor>#2e657c</plasectrxAckBackgroundColor>
+<plasectrxAckForegroundColor>#ffffff</plasectrxAckForegroundColor>
+<plasectrxEventname>Record deleted</plasectrxEventname>
+<plasectrxPanelname></plasectrxPanelname>
+<plasectrxSourcename>Token 654321, Bannon, Race, G</plasectrxSourcename>
+<plasectrxPointaddress>         4</plasectrxPointaddress>
+<plasectrxPointDN>cn=4,ou=points,dc=plasec</plasectrxPointDN>
+<plasectrxEvtypeaddress>        13</plasectrxEvtypeaddress>
+<plasectrxSourceDN>cn=3,ou=tokens,cn=0539e15f79eb4c67,ou=identities,dc=plasec</plasectrxSourceDN>
+<plasectrxSourcetype>         3</plasectrxSourcetype>
+<plasectrxOperatorname>Administrator, System</plasectrxOperatorname>
+<plasectrxPri>        20</plasectrxPri>
+<plasectrxMsg>plasecToken</plasectrxMsg>
+<plasectrxIdentityDN>cn=0,ou=identities,dc=plasec</plasectrxIdentityDN>
+<plasectrxCardno>             654321</plasectrxCardno>
+<plasectrxLname>Administrator</plasectrxLname>
+<plasectrxFname>System</plasectrxFname>
+<plasectrxHasCamera>0</plasectrxHasCamera>
+<plasectrxHasNotes>0</plasectrxHasNotes>
+<plasectrxHasSoftTriggerSet>0</plasectrxHasSoftTriggerSet>
+<plasectrxShowVideo>0</plasectrxShowVideo>
+<plasectrxSeqno>0</plasectrxSeqno>
+<plasectrxIsAlarm>1</plasectrxIsAlarm>
+</EVENT>

@@ -1,0 +1,92 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: ImkeySerialManager - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x412 /fo"Release/ImkeySerialManager.res" /d "NDEBUG" "D:\02.SVN_Source\unis\Source\ImkeySerialManager\ImkeySerialManager.rc"" 
+Creating temporary file "C:\Users\joymrk\AppData\Local\Temp\RSP2EB4.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /I "./" /I "../../inc" /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\json\jsoncpp.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\CheckThread.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\DBFunction.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\HttpManagerEx.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\ImkeySerialManager.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\MainFrame.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\MobileKeyProcessor.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\MsgOutThread.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\NTService.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\NTServiceThread.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\Thread.cpp"
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\Util.cpp"
+"D:\02.SVN_Source\unis\Source\Common\MySocket.cpp"
+"D:\02.SVN_Source\unis\Source\Common\Cryptography\SEED256\SEED256.cpp"
+"D:\02.SVN_Source\unis\Source\Common\UCSocketClient\UCSocketClient.cpp"
+"D:\02.SVN_Source\unis\Source\Common\UDBClient\UDBClient.cpp"
+]
+Creating command line "cl.exe @C:\Users\joymrk\AppData\Local\Temp\RSP2EB4.tmp" 
+Creating temporary file "C:\Users\joymrk\AppData\Local\Temp\RSP2EB5.tmp" with contents
+[
+/nologo /MT /W3 /GX /O2 /I "./" /I "../../inc" /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Release/ImkeySerialManager.pch" /Yc"stdafx.h" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\02.SVN_Source\unis\Source\ImkeySerialManager\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\joymrk\AppData\Local\Temp\RSP2EB5.tmp" 
+Creating temporary file "C:\Users\joymrk\AppData\Local\Temp\RSP2EB6.tmp" with contents
+[
+wsock32.lib WSEngine.lib /nologo /subsystem:windows /incremental:no /pdb:"Release/ImkeySerialManager.pdb" /machine:I386 /out:"Release/ImkeySerialManager.exe" /libpath:"../../lib" 
+.\Release\jsoncpp.obj
+.\Release\CheckThread.obj
+.\Release\DBFunction.obj
+.\Release\HttpManagerEx.obj
+.\Release\ImkeySerialManager.obj
+.\Release\MainFrame.obj
+.\Release\MobileKeyProcessor.obj
+.\Release\MsgOutThread.obj
+.\Release\NTService.obj
+.\Release\NTServiceThread.obj
+.\Release\StdAfx.obj
+.\Release\Thread.obj
+.\Release\Util.obj
+.\Release\MySocket.obj
+.\Release\SEED256.obj
+.\Release\UCSocketClient.obj
+.\Release\UDBClient.obj
+.\Release\ImkeySerialManager.res
+]
+Creating command line "link.exe @C:\Users\joymrk\AppData\Local\Temp\RSP2EB6.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+StdAfx.cpp
+Compiling...
+jsoncpp.cpp
+CheckThread.cpp
+DBFunction.cpp
+HttpManagerEx.cpp
+D:\02.SVN_Source\unis\Source\ImkeySerialManager\HttpManagerEx.cpp(479) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+ImkeySerialManager.cpp
+MainFrame.cpp
+MobileKeyProcessor.cpp
+D:\02.SVN_Source\unis\Source\ImkeySerialManager\MobileKeyProcessor.cpp(105) : warning C4102: 'TOKEN' : unreferenced label
+MsgOutThread.cpp
+NTService.cpp
+NTServiceThread.cpp
+Thread.cpp
+Util.cpp
+MySocket.cpp
+SEED256.cpp
+UCSocketClient.cpp
+UDBClient.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+ImkeySerialManager.exe - 0 error(s), 2 warning(s)
+</pre>
+</body>
+</html>

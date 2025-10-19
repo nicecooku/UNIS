@@ -1,0 +1,8 @@
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\UNIS_RManager.exe.config
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\UNIS_RManager.exe
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\UNIS_RManager.pdb
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.manager\obj\x86\Debug\unis.manager.csprojResolveAssemblyReference.cache
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.manager\obj\x86\Debug\unis.manager.Properties.Resources.resources
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.manager\obj\x86\Debug\unis.manager.csproj.GenerateResource.Cache
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.manager\obj\x86\Debug\UNIS_RManager.exe
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.manager\obj\x86\Debug\UNIS_RManager.pdb

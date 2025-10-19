@@ -1,0 +1,28 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: MegaLockTest - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\joymrk\AppData\Local\Temp\RSP9A34.tmp" with contents
+[
+/nologo /subsystem:windows /incremental:no /pdb:"Release/MegaLockTest.pdb" /machine:I386 /out:"../Bin/MegaLockTest.exe" 
+.\Release\MegaLockTest.obj
+.\Release\MegaLockTestDlg.obj
+.\Release\StdAfx.obj
+.\Release\MegaLockTest.res
+\02.SVN_Source\unis\Source\RManager\Source\MegaLock\Release\MegaLock.lib
+]
+Creating command line "link.exe @C:\Users\joymrk\AppData\Local\Temp\RSP9A34.tmp"
+<h3>Output Window</h3>
+Linking...
+
+
+
+<h3>Results</h3>
+MegaLockTest.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

@@ -1,0 +1,8 @@
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\bin\Debug\RNativeLibTest.exe.config
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\bin\Debug\RNativeLibTest.exe
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\bin\Debug\RNativeLibTest.pdb
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\obj\Debug\RNativeLibTest.csprojResolveAssemblyReference.cache
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\obj\Debug\RNativeLibTest.Properties.Resources.resources
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\obj\Debug\RNativeLibTest.csproj.GenerateResource.Cache
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\obj\Debug\RNativeLibTest.exe
+D:\SVN\Project\UNIS4\Source\RNativeLibTest\RNativeLibTest\obj\Debug\RNativeLibTest.pdb

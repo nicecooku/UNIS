@@ -1,0 +1,70 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: UDBServer - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPC297.tmp" with contents
+[
+/nologo /MD /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_AFXDLL" /FR"Release/" /Fo"Release/" /Fd"Release/" /FD /c 
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\ClientSocket.cpp"
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\ListenSocket.cpp"
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\MainFrm.cpp"
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\UDBFunc.cpp"
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\UDBServer.cpp"
+"D:\VSS_SW\Project\UNIS\Source\UDBServer\Util.cpp"
+"D:\VSS_SW\Project\UNIS\Source\Common\MySocket.cpp"
+]
+Creating command line "cl.exe @C:\Users\jwlee\AppData\Local\Temp\RSPC297.tmp" 
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPC298.tmp" with contents
+[
+/nologo /subsystem:windows /incremental:no /pdb:"Release/UDBServer.pdb" /machine:I386 /out:"../../Bin/UDBServer.exe" 
+.\Release\ClientSocket.obj
+.\Release\ListenSocket.obj
+.\Release\MainFrm.obj
+.\Release\NTService.obj
+.\Release\StdAfx.obj
+.\Release\UDBFunc.obj
+.\Release\UDBServer.obj
+.\Release\Util.obj
+.\Release\MySocket.obj
+.\Release\UDBServer.res
+]
+Creating command line "link.exe @C:\Users\jwlee\AppData\Local\Temp\RSPC298.tmp"
+<h3>Output Window</h3>
+Compiling...
+ClientSocket.cpp
+ListenSocket.cpp
+MainFrm.cpp
+UDBFunc.cpp
+UDBServer.cpp
+Util.cpp
+MySocket.cpp
+D:\VSS_SW\Project\UNIS\Source\Common\MySocket.cpp(501) : warning C4101: 'szMsg' : unreferenced local variable
+Generating Code...
+Linking...
+Creating temporary file "C:\Users\jwlee\AppData\Local\Temp\RSPCB41.tmp" with contents
+[
+/nologo /o"Release/UDBServer.bsc" 
+.\Release\StdAfx.sbr
+.\Release\ClientSocket.sbr
+.\Release\ListenSocket.sbr
+.\Release\MainFrm.sbr
+.\Release\NTService.sbr
+.\Release\UDBFunc.sbr
+.\Release\UDBServer.sbr
+.\Release\Util.sbr
+.\Release\MySocket.sbr]
+Creating command line "bscmake.exe @C:\Users\jwlee\AppData\Local\Temp\RSPCB41.tmp"
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+UDBServer.exe - 0 error(s), 1 warning(s)
+</pre>
+</body>
+</html>

@@ -1,0 +1,4 @@
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\unis.datamodel.dll
+D:\Project\UNIS\표준버전\Source\RManager\bin\x86\Debug\unis.datamodel.pdb
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.datamodel\obj\x86\Debug\unis.datamodel.dll
+D:\Project\UNIS\표준버전\Source\RManager\Source\unis.datamodel\obj\x86\Debug\unis.datamodel.pdb
